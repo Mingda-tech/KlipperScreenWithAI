@@ -240,7 +240,7 @@ msgid "Elapsed:"
 msgstr "Preteklo:"
 
 msgid "Emergency Stop"
-msgstr ""
+msgstr "Zaustavitev v sili"
 
 msgid "Enable screen power management"
 msgstr ""
@@ -640,9 +640,6 @@ msgid "Package will be updated"
 
 msgstr "Paket bo posodobljen"
 
-
-
-
 msgid "Part Fan"
 msgstr "Ventilator za dele"
 
@@ -960,15 +957,9 @@ msgid "commit"
 
 msgstr ""
 
-
-
-
 msgid "day"
 
 msgstr ""
-
-
-
 
 msgid "g"
 msgstr ""
@@ -976,9 +967,6 @@ msgstr ""
 msgid "hour"
 
 msgstr "Ura"
-
-
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "makri, ki uporabljajo 'rename_existing' so skriti"
@@ -989,9 +977,6 @@ msgstr "makri z imenom, ki se začne z '_', so skriti"
 msgid "minute"
 
 msgstr "minuta"
-
-
-
 
 msgid "mm"
 msgstr "mm"
@@ -1011,9 +996,6 @@ msgstr ""
 msgid "second"
 
 msgstr ""
-
-
-
 
 #~ msgid "Mesh calibrate"
 #~ msgstr "Umeritev mreže"
@@ -1970,7 +1952,6 @@ msgstr "Kalibracijska kamera ni najdena."
 msgid "No camera URL available."
 msgstr "URL kamere ni na voljo."
 
-
 msgid "User Manual"
 msgstr "Uporabniški priročnik"
 
@@ -2013,10 +1994,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Nevarnost: nizka raven vode v sistemu vodnega hlajenja!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Odprite zgornji pokrov naprave, nato pa s kleščami za rezanje prerežite kabelske vezice v notranjosti naprave."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Pritisnite gumb za dvig osi Z, da dvignete os Z, nato pa odstranite penasto oblazinjenje in škatlo z orodjem ob spodnjem delu ohišja naprave."
@@ -2197,3 +2176,516 @@ msgstr "Naprava je zaklenjena"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Ta tiskalnik je zaklenil skrbnik.\nObrnite se na skrbnika."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minuta"
+
+msgid "15 minutes"
+msgstr "15 minut"
+
+msgid "2 minutes"
+msgstr "2 minuti"
+
+msgid "30 minutes"
+msgstr "30 minut"
+
+msgid "4-6 digit PIN"
+msgstr "4–6-mestni PIN"
+
+msgid "5 minutes"
+msgstr "5 minut"
+
+msgid "60 minutes"
+msgstr "60 minut"
+
+msgid "Automatic screen lock"
+msgstr "Samodejno zaklepanje zaslona"
+
+msgid "Backspace"
+msgstr "Izbriši znak"
+
+msgid "Change PIN"
+msgstr "Spremeni PIN"
+
+msgid "Continue"
+msgstr "Nadaljuj"
+
+msgid "Disable PIN lock"
+msgstr "Onemogoči zaklepanje s PIN-om"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Zahteve za zaustavitev v sili ni bilo mogoče poslati. Preverite povezavo in poskusite znova."
+
+msgid "Emergency stop request sent."
+msgstr "Zahteva za zaustavitev v sili je poslana."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Vnesite nov 4–6-mestni PIN."
+
+msgid "Enter current PIN."
+msgstr "Vnesite trenutni PIN."
+
+msgid "Enter the new PIN again."
+msgstr "Znova vnesite novi PIN."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Za odklepanje vnesite svoj 4–6-mestni PIN."
+
+msgid "Incorrect PIN."
+msgstr "Napačen PIN."
+
+msgid "Lock Screen"
+msgstr "Zakleni zaslon"
+
+msgid "Lock now"
+msgstr "Zakleni zdaj"
+
+msgid "Lock settings saved."
+msgstr "Nastavitve zaklepanja so shranjene."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "Konfiguracija PIN-a ni veljavna. Za ponastavitev se obrnite na skrbnika."
+
+msgid "PIN lock disabled."
+msgstr "Zaklepanje s PIN-om je onemogočeno."
+
+msgid "PIN lock enabled."
+msgstr "Zaklepanje s PIN-om je omogočeno."
+
+msgid "PIN settings changed. Start again."
+msgstr "Nastavitve PIN-a so se spremenile. Začnite znova."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN-a se ne ujemata. Poskusite znova."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Tiskalnik ni povezan. Zahteve za zaustavitev v sili ni bilo mogoče poslati."
+
+msgid "Saving PIN..."
+msgstr "Shranjevanje PIN-a..."
+
+msgid "Screen Lock"
+msgstr "Zaklepanje zaslona"
+
+msgid "Screen locked"
+msgstr "Zaslon je zaklenjen"
+
+msgid "Set PIN"
+msgstr "Nastavi PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Poskusite znova čez %d s."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Nastavitev zaklepanja ni mogoče shraniti. Preverite dovoljenja za dostop do konfiguracije in poskusite znova."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "PIN-a ni mogoče preveriti. Poskusite znova."
+
+msgid "Unlock"
+msgstr "Odkleni"
+
+msgid "Verifying PIN..."
+msgstr "Preverjanje PIN-a..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Če je nastavljen PIN, se zaslon zaklene ob vsakem zagonu."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Tiskanje se nadaljuje, ko je zaslon zaklenjen."
+
+msgid "Lock after inactivity."
+msgstr "Zakleni ob nedejavnosti."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Korak %(current)d od %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Obstaja nedokončana posodobitev. Za nadaljevanje osvežite stanje."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Poteka druga posodobitev. Počakajte, da se konča."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Preverjanje podpisa in celovitosti datotek."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Izberite paket posodobitve"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Komponenta: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Spremembe nastavitev"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Kopiranje s pogona USB ni bilo dokončano."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Kopiranje paketa posodobitve"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Stanja posodobitve ni bilo mogoče prebrati"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Ne izklopite tiskalnika. Po zapisu bo vdelana programska oprema preverjena."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Koda napake: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Pred posodobitvijo končajte tiskanje, začasno ustavljeno opravilo ali umerjanje."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Vdelana programska oprema"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Vstavite pogon USB in pritisnite »Preišči USB«."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Namestim to posodobitev? Programi in vdelana programska oprema, navedeni v paketu, bodo posodobljeni. Tiskalnik pustite vklopljen."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Namesti posodobitev"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Namestitev starejše različice ni dovoljena."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Nameščanje posodobitve"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Pogona USB ne odklopite, dokler kopiranje ni končano."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Tiskalnik pustite vklopljen in za nadaljevanje pritisnite »Obnovi posodobitev«."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Tiskalnik pustite vklopljen med preverjanjem posodobljenih programov."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Tiskalnik pustite vklopljen. Zaslon se lahko znova zažene."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Iskanje datotek .mdu na priključenih pogonih USB."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Paket posodobitve ni najden"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Datoteke ali imeniki posodobitve brez povezave imajo nevarno lastništvo ali dovoljenja."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Priprava posodobitve brez povezave ni uspela. Preverite namestitev in dovoljenja programa zaslona."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Čas za pripravo posodobitve brez povezave je potekel. Zaslon bo poskusil znova."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Storitve posodobitve brez povezave ni bilo mogoče zagnati. Namestite pomožni program in preverite njegova dovoljenja za izvajanje."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Storitev posodobitve brez povezave je odpovedala. Osvežite stanje."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Storitev posodobitve brez povezave je vrnila neveljaven odgovor. Preverite namestitev."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Podpora za posodobitev brez povezave ni nameščena ali je ni mogoče zagnati."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Pred ponovnim poskusom odprite Podrobnosti in preverite vzrok."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Čas za preverjanje paketa je potekel. Preverite pomnilniški medij in poskusite znova."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Datoteko .mdu postavite v korenski imenik pogona USB ali mapo MINGDA-Update in ponovno preiščite."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Počakajte na branje stanja trenutnega opravila."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Priprava ni končana. Za ponovni poskus pritisnite »Osveži stanje«."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Priprava čaka"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Priprava posodobitve z USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Za ponovni poskus pritisnite »Osveži stanje«."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programi"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Branje stanja posodobitve"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Paket posodobitve je preverjen"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Obnovim prekinjeno posodobitev? Tiskalnik pustite vklopljen do konca obnovitve."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Obnovi posodobitev"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Potrebna je obnovitev"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Osveži stanje"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Izdaja: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "Programa SWUpdate ni bilo mogoče zagnati. Preverite namestitev posodobitvenega mehanizma."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate je zavrnil paket. Preverite podpis, protokol skripta in datoteke."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate je sporočil napako pri namestitvi. Preverite stanje obnovitve."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Preišči USB"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Znova preiščite in izberite drug paket posodobitve."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Preiskovanje pogonov USB"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Izberite datoteko, ki jo želite kopirati v tiskalnik in preveriti."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Podpis in datoteke so preverjeni. Sistem in plošče bodo preverjeni po potrditvi."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Mehanizem SWUpdate ni združljiv ali je bil spremenjen. Znova namestite preverjeni mehanizem."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "Pogon USB je bil odstranjen pred koncem kopiranja."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Paket na pogonu USB se je spremenil. Znova preiščite pogon."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Priloženih virov za posodobitev brez povezave ni bilo mogoče preveriti."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Pred posodobitvijo morate registrirati nameščeno različico."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Stanje tiskalnika se je po preverjanju spremenilo. Znova pripravite paket."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Stanja tiskalnika ni mogoče potrditi. Preverite lokalno povezavo."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Obnovitveni skript ni uspel. Potrebna je servisna pomoč."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Zaslon samodejno pripravlja to funkcijo. Počakajte."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Uporabnik programa zaslona potrebuje dovoljenja brez gesla za pripravo posodobitev brez povezave."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Zaslon bo poskusil znova, ko bodo tiskalnik in obstoječa posodobitvena opravila pripravljeni."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Posodobitev je preverjena. Tiskalnik lahko uporabljate."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Postopek posodobitve se je ustavil. Preverite stanje obnovitve."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Čas za posodobitev je potekel. Tiskalnika ne uporabljajte do konca obnovitve."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Posodobljeni program zaslona se ni pravilno zagnal."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Za to posodobitev ni dovolj notranjega prostora za shranjevanje."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Paket se ne ujema z registrirano izdajo."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Paket zahteva drugačno obliko posodobitve ali protokol skripta."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Paket zahteva ročno obnovitev. Obrnite se na servisno podporo."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Ta izdaja zaslona nima izvajalnega okolja za posodobitve za to arhitekturo CPU."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "V tej izdaji zaslona manjkajo viri za posodobitev brez povezave."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "V tej izdaji zaslona manjka ključ za preverjanje posodobitev."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Paket posodobitve zaslona nima veljavnega obnovitvenega skripta."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "To posodobitveno opravilo uporablja nepodprt mehanizem. Obrnite se na servisno podporo."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Pred posodobitvijo izklopite gretje in pustite tiskalnik, da se ohladi."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "Posodobitev z USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "Posodobitev z USB ni na voljo"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Nepodprto stanje posodobitve. Zaslon in pomožni program posodobite skupaj."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Posodobitev je preklicana"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Posodobitev je končana"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Posodobi s pogona USB"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Posodobitev ni dokončana"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Poteka posodobitve ni mogoče potrditi. Pred ponovnim poskusom preverite stanje obnovitve."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Čas za odgovor posodobitvene storitve je potekel. Pred ponovnim poskusom osvežite stanje."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Posodabljanje vdelane programske opreme"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Preverjanje rezultata"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Preverjanje paketa posodobitve"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Posodobitve v trenutnem stanju ni mogoče preklicati. Osvežite stanje."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Namestitev je končana. Nadaljujte posodobitev, da dokončate shranjevanje rezultata."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Nameščene spremembe niso bile razveljavljene. Obnovitvene datoteke so ohranjene. Pred uporabo preverite tiskalnik."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Prekličem to neuspešno posodobitev? Opravilo se bo končalo brez razveljavitve nameščenih sprememb. Obnovitvene datoteke bodo ohranjene. Pred uporabo preverite tiskalnik."

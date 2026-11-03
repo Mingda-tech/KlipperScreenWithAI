@@ -471,7 +471,7 @@ msgid "Network"
 msgstr "רשת"
 
 msgid "Never"
-msgstr ""
+msgstr "לעולם לא"
 
 msgid "New"
 msgstr "חדש"
@@ -1935,7 +1935,6 @@ msgstr "לא נמצאה מצלמת כיול."
 msgid "No camera URL available."
 msgstr "אין כתובת URL זמינה למצלמה."
 
-
 msgid "User Manual"
 msgstr "מדריך למשתמש"
 
@@ -1977,10 +1976,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "סכנה: מפלס המים במערכת הקירור במים נמוך!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "פתחו את המכסה העליון של המכונה, ולאחר מכן השתמשו בקאטר שטוח כדי לחתוך את אזיקוני הכבלים שבתוך המכונה."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "לחצו על לחצן הרמת ציר Z כדי להרים את ציר Z, ולאחר מכן הסירו את ריפוד הקצף ואת ארגז הכלים הנמצאים סביב החלק התחתון של שלדת המכונה."
@@ -2161,3 +2158,516 @@ msgstr "המכשיר נעול"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "מדפסת זו ננעלה על ידי מנהל מערכת.\nיש לפנות למנהל המערכת."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "דקה אחת"
+
+msgid "15 minutes"
+msgstr "15 דקות"
+
+msgid "2 minutes"
+msgstr "2 דקות"
+
+msgid "30 minutes"
+msgstr "30 דקות"
+
+msgid "4-6 digit PIN"
+msgstr "קוד PIN בן 4–6 ספרות"
+
+msgid "5 minutes"
+msgstr "5 דקות"
+
+msgid "60 minutes"
+msgstr "60 דקות"
+
+msgid "Automatic screen lock"
+msgstr "נעילת מסך אוטומטית"
+
+msgid "Backspace"
+msgstr "מחיקת ספרה"
+
+msgid "Change PIN"
+msgstr "שינוי PIN"
+
+msgid "Disable PIN lock"
+msgstr "השבתת נעילת PIN"
+
+msgid "Emergency Stop"
+msgstr "עצירת חירום"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "לא ניתן לשלוח בקשת עצירת חירום. יש לבדוק את החיבור ולנסות שוב."
+
+msgid "Emergency stop request sent."
+msgstr "נשלחה בקשת עצירת חירום."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "יש להזין קוד PIN חדש בן 4–6 ספרות."
+
+msgid "Enter current PIN."
+msgstr "יש להזין את קוד ה-PIN הנוכחי."
+
+msgid "Enter the new PIN again."
+msgstr "יש להזין שוב את קוד ה-PIN החדש."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "לביטול הנעילה, יש להזין קוד PIN בן 4–6 ספרות."
+
+msgid "Incorrect PIN."
+msgstr "קוד ה-PIN שגוי."
+
+msgid "Lock Screen"
+msgstr "נעילת המסך"
+
+msgid "Lock now"
+msgstr "נעילה כעת"
+
+msgid "Lock settings saved."
+msgstr "הגדרות הנעילה נשמרו."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "הגדרות ה-PIN אינן תקינות. יש לפנות למנהל המערכת לאיפוס."
+
+msgid "PIN lock disabled."
+msgstr "נעילת PIN מושבתת."
+
+msgid "PIN lock enabled."
+msgstr "נעילת PIN מופעלת."
+
+msgid "PIN settings changed. Start again."
+msgstr "הגדרות ה-PIN השתנו. יש להתחיל מחדש."
+
+msgid "PINs do not match. Try again."
+msgstr "קודי ה-PIN אינם תואמים. יש לנסות שוב."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "המדפסת אינה מחוברת. לא ניתן לשלוח בקשת עצירת חירום."
+
+msgid "Saving PIN..."
+msgstr "קוד ה-PIN נשמר..."
+
+msgid "Screen Lock"
+msgstr "נעילת מסך"
+
+msgid "Screen locked"
+msgstr "המסך נעול"
+
+msgid "Set PIN"
+msgstr "הגדרת PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "יש לנסות שוב בעוד %d שניות."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "לא ניתן לשמור את הגדרות הנעילה. יש לבדוק את הרשאות התצורה ולנסות שוב."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "לא ניתן לאמת את קוד ה-PIN. יש לנסות שוב."
+
+msgid "Unlock"
+msgstr "ביטול נעילה"
+
+msgid "Verifying PIN..."
+msgstr "קוד ה-PIN נבדק..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "לאחר הגדרת PIN, המסך יינעל בכל הפעלה."
+
+msgid "Printing continues while the screen is locked."
+msgstr "ההדפסה נמשכת גם כשהמסך נעול."
+
+msgid "Lock after inactivity."
+msgstr "נעילה לאחר חוסר פעילות."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "שלב %(current)d מתוך %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "קיים עדכון שלא הושלם. יש לרענן את המצב כדי להמשיך."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "עדכון אחר מתבצע. יש להמתין לסיומו."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "בדיקת החתימה ושלמות הקבצים."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "בחירת חבילת עדכון"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "רכיב: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "שינויי תצורה"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "ההעתקה מכונן ה-USB לא הושלמה."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "העתקת חבילת העדכון"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "לא ניתן לקרוא את מצב העדכון"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "פרטים"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "אין לכבות את המדפסת. הקושחה תיבדק לאחר הכתיבה."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "קוד שגיאה: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "אין לעדכן בזמן הדפסה, השהיית הדפסה או כיול."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "קושחה"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "יש לחבר כונן USB וללחוץ על „סריקת כונן USB”."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "להתקין עדכון זה? התוכנות והקושחה שבחבילה יעודכנו. יש להשאיר את המדפסת פועלת."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "התקנת העדכון"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "התקנת גרסה ישנה יותר אינה מותרת."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "התקנת העדכון מתבצעת"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "יש להשאיר את כונן ה-USB מחובר עד לסיום ההעתקה."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "יש להשאיר את המדפסת פועלת וללחוץ על „שחזור העדכון” כדי להמשיך."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "יש להשאיר את המדפסת פועלת בזמן בדיקת התוכנות המעודכנות."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "יש להשאיר את המדפסת פועלת. ייתכן שהמסך יופעל מחדש."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "חיפוש קובצי .mdu בכונני USB מחוברים."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "לא נמצאה חבילת עדכון"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "הבעלות או הרשאות הגישה לקבצים או לתיקיות של העדכון הלא מקוון אינן בטוחות."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "לא ניתן להשלים את הכנת העדכון הלא מקוון. יש לבדוק את התקנת תוכנת המסך והרשאותיה."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "תם הזמן הקצוב להכנת העדכון הלא מקוון. המסך ינסה שוב."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "לא ניתן להפעיל את שירות העדכון הלא מקוון; יש להתקין את תוכנית העזר ולבדוק את הרשאותיה"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "שירות העדכון הלא מקוון נכשל; יש לרענן את המצב"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "שירות העדכון הלא מקוון החזיר תשובה לא תקינה; יש לבדוק את התקנתו"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "התמיכה בעדכון לא מקוון אינה מותקנת או שלא ניתן להפעילה"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "לפני ניסיון נוסף יש לפתוח את „פרטים” ולבדוק את הסיבה."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "תם הזמן הקצוב לבדיקת החבילה. יש לבדוק את התקן האחסון ולנסות שוב."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "יש לשים קובץ .mdu בתיקיית השורש של כונן ה-USB או בתיקיית MINGDA-Update ולסרוק שוב."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "יש להמתין לקריאת מצב המשימה הנוכחית."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "ההכנה לא הושלמה. יש ללחוץ על „רענון מצב” כדי לנסות שוב."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "ההכנה ממתינה"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "הכנת עדכון מ-USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "יש ללחוץ על „רענון מצב” כדי לנסות שוב."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "תוכנות"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "קריאת מצב העדכון"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "מוכן להתקנה"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "לשחזר את העדכון שנקטע? יש להשאיר את המדפסת פועלת עד לסיום השחזור."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "שחזור העדכון"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "נדרש שחזור"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "רענון מצב"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "גרסה: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "לא ניתן להפעיל את SWUpdate. יש לבדוק את התקנת מנגנון העדכון."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate דחה חבילה זו. יש לבדוק את החתימה, פרוטוקול הסקריפט והקבצים."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate דיווח על כשל בהתקנה. יש לבדוק את מצב השחזור."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "סריקת כונן USB"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "יש לסרוק שוב כדי לבחור חבילת עדכון אחרת."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "סריקת כונני USB"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "יש לבחור קובץ להעתקה למדפסת ולבדיקה."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "החתימה והקבצים נבדקו. המערכת והלוחות ייבדקו לאחר האישור."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "מנגנון SWUpdate אינו תואם או שהשתנה. יש להתקין מחדש את המנגנון המאומת."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "כונן ה-USB נותק לפני סיום ההעתקה."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "החבילה בכונן ה-USB השתנתה. יש לסרוק את הכונן שוב."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "המשאבים המצורפים לעדכון הלא מקוון לא עברו את הבדיקה."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "יש לרשום את הגרסה המותקנת לפני העדכון."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "המדפסת השתנתה לאחר הבדיקה. יש להכין את החבילה שוב."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "לא ניתן לאשר את מצב המדפסת. יש לבדוק את החיבור המקומי."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "סקריפט השחזור נכשל. נדרש סיוע של התמיכה הטכנית."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "המסך מכין תכונה זו אוטומטית. יש להמתין."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "משתמש תוכנת המסך זקוק להרשאה ללא סיסמה כדי להכין עדכונים לא מקוונים."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "המסך ינסה שוב כשהמדפסת ומשימות העדכון הקיימות יהיו מוכנות."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "העדכון נבדק. ניתן להשתמש במדפסת."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "תהליך העדכון נעצר. יש לבדוק את מצב השחזור."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "תם הזמן הקצוב לעדכון. אין להשתמש במדפסת עד לסיום השחזור."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "תוכנת המסך המעודכנת לא הופעלה כראוי."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "אין די שטח אחסון פנימי לעדכון זה."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "חבילה זו אינה תואמת לגרסה הרשומה."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "חבילה זו דורשת פורמט עדכון או פרוטוקול סקריפט אחרים."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "חבילה זו דורשת שחזור ידני. יש לפנות לתמיכה הטכנית."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "גרסת תוכנת מסך זו אינה כוללת סביבת עדכון לארכיטקטורת מעבד זו."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "בגרסת תוכנת מסך זו חסרים משאבי עדכון לא מקוון."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "בגרסת תוכנת מסך זו חסר מפתח אימות העדכון."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "חבילת עדכון מסך זו אינה כוללת סקריפט שחזור תקין."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "משימת עדכון זו משתמשת במנגנון לא נתמך. יש לפנות לתמיכה הטכנית."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "יש לכבות את החימום ולתת למדפסת להתקרר לפני העדכון."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "עדכון מ-USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "עדכון מ-USB אינו זמין"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "מצב עדכון לא נתמך; יש לעדכן יחד את תוכנת המסך ותוכנית העזר"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "העדכון בוטל"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "העדכון הושלם"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "עדכון מכונן USB"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "העדכון לא הושלם"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "לא ניתן לאשר את התקדמות העדכון. יש לבדוק את מצב השחזור לפני ניסיון נוסף."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "תם הזמן הקצוב לשירות העדכון; יש לרענן את המצב לפני ניסיון נוסף"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "עדכון הקושחה"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "אימות התוצאה"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "אימות חבילת העדכון"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "לא ניתן לבטל את העדכון במצב הנוכחי. יש לרענן את המצב."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "ההתקנה הסתיימה. יש לחדש את שחזור העדכון כדי להשלים את שמירת התוצאה."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "השינויים שהותקנו לא בוטלו. קובצי השחזור נשמרו. יש לבדוק את המדפסת לפני השימוש."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "לבטל את העדכון שנכשל? המשימה תסתיים ללא ביטול השינויים שהותקנו. קובצי השחזור יישמרו. יש לבדוק את המדפסת לפני השימוש."

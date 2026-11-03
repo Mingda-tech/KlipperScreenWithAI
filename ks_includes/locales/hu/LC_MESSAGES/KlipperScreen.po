@@ -192,7 +192,7 @@ msgid "Checking for updates, please wait..."
 msgstr "Frissítések keresése, kérlek, várj..."
 
 msgid "Clear"
-msgstr "Tisztítás"
+msgstr "Törlés"
 
 msgid "Close"
 msgstr "Bezárás"
@@ -542,7 +542,6 @@ msgid "Package will be updated"
 
 msgstr "A csomag frissítésre kerül"
 
-
 msgid "Part Fan"
 msgstr "Tárgyhűtő"
 
@@ -818,14 +817,12 @@ msgid "commit"
 
 msgstr "ajánlás"
 
-
 msgid "dBm"
 msgstr "dBm"
 
 msgid "hour"
 
 msgstr "óra"
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "a 'rename_existing' használó makrók el vannak rejtve"
@@ -836,7 +833,6 @@ msgstr "a '_' jellel kezdődő nevű makrók el vannak rejtve"
 msgid "minute"
 
 msgstr "perc"
-
 
 msgid "mm"
 msgstr "mm"
@@ -1719,7 +1715,6 @@ msgstr "Kalibrációs kamera nem található."
 msgid "No camera URL available."
 msgstr "Nincs elérhető kamera-URL."
 
-
 msgid "User Manual"
 msgstr "Felhasználói kézikönyv"
 
@@ -1762,10 +1757,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Veszély: Alacsony vízszint a vízhűtő rendszerben!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Nyissa fel a gép felső fedelét, majd egy oldalcsípőfogóval vágja el a gép belsejében található kábelkötegelőket."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Nyomja meg a Z-tengely emelésére szolgáló gombot a Z-tengely felemeléséhez, majd távolítsa el a gépváz alja körül található habszivacs párnázást és a szerszámosdobozt."
@@ -1946,3 +1939,519 @@ msgstr "Az eszköz zárolva"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Ezt a nyomtatót egy rendszergazda zárolta.\nForduljon a rendszergazdához."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 perc"
+
+msgid "15 minutes"
+msgstr "15 perc"
+
+msgid "2 minutes"
+msgstr "2 perc"
+
+msgid "30 minutes"
+msgstr "30 perc"
+
+msgid "4-6 digit PIN"
+msgstr "4–6 számjegyű PIN-kód"
+
+msgid "5 minutes"
+msgstr "5 perc"
+
+msgid "60 minutes"
+msgstr "60 perc"
+
+msgid "Automatic screen lock"
+msgstr "Automatikus képernyőzár"
+
+msgid "Backspace"
+msgstr "Karakter törlése"
+
+msgid "Change PIN"
+msgstr "PIN-kód módosítása"
+
+msgid "Continue"
+msgstr "Folytatás"
+
+msgid "Disable PIN lock"
+msgstr "PIN-kódos zárolás kikapcsolása"
+
+msgid "Emergency Stop"
+msgstr "Vészleállítás"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "A vészleállítási kérést nem sikerült elküldeni. Ellenőrizze a kapcsolatot, majd próbálja újra."
+
+msgid "Emergency stop request sent."
+msgstr "Vészleállítási kérés elküldve."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Adjon meg egy új, 4–6 számjegyű PIN-kódot."
+
+msgid "Enter current PIN."
+msgstr "Adja meg a jelenlegi PIN-kódot."
+
+msgid "Enter the new PIN again."
+msgstr "Adja meg újra az új PIN-kódot."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "A feloldáshoz adja meg a 4–6 számjegyű PIN-kódját."
+
+msgid "Incorrect PIN."
+msgstr "Helytelen PIN-kód."
+
+msgid "Lock Screen"
+msgstr "Képernyő zárolása"
+
+msgid "Lock now"
+msgstr "Zárolás most"
+
+msgid "Lock settings saved."
+msgstr "Zárolási beállítások mentve."
+
+msgid "PIN"
+msgstr "PIN-kód"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "A PIN-kód beállításai érvénytelenek. Kérje a rendszergazdától az alaphelyzetbe állítást."
+
+msgid "PIN lock disabled."
+msgstr "PIN-kódos zárolás kikapcsolva."
+
+msgid "PIN lock enabled."
+msgstr "PIN-kódos zárolás bekapcsolva."
+
+msgid "PIN settings changed. Start again."
+msgstr "A PIN-kód beállításai megváltoztak. Kezdje újra."
+
+msgid "PINs do not match. Try again."
+msgstr "A PIN-kódok nem egyeznek. Próbálja újra."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "A nyomtató nem érhető el. A vészleállítási kérést nem sikerült elküldeni."
+
+msgid "Saving PIN..."
+msgstr "PIN-kód mentése..."
+
+msgid "Screen Lock"
+msgstr "Képernyőzár"
+
+msgid "Screen locked"
+msgstr "Képernyő zárolva"
+
+msgid "Set PIN"
+msgstr "PIN-kód beállítása"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Próbálja újra %d másodperc múlva."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "A zárolási beállítások nem menthetők. Ellenőrizze a konfiguráció hozzáférési jogosultságait, majd próbálja újra."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "A PIN-kód nem ellenőrizhető. Próbálja újra."
+
+msgid "Unlock"
+msgstr "Feloldás"
+
+msgid "Verifying PIN..."
+msgstr "PIN-kód ellenőrzése..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Ha be van állítva PIN-kód, a képernyő minden indításkor zárolódik."
+
+msgid "Printing continues while the screen is locked."
+msgstr "A nyomtatás zárolt képernyő mellett is folytatódik."
+
+msgid "Lock after inactivity."
+msgstr "Zárolás inaktivitás után."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "%(current)d. lépés (összesen: %(total)d)"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Befejezetlen frissítés található. A folytatáshoz frissítse az állapotot."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Egy másik frissítés fut. Várja meg a befejezését."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Az aláírás és a fájlok épségének ellenőrzése."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Frissítőcsomag kiválasztása"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Összetevő: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Konfigurációváltozások"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Az USB-meghajtóról történő másolás nem fejeződött be."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Frissítőcsomag másolása"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "A frissítés állapota nem olvasható"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Részletek"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Ne kapcsolja ki a nyomtatót. A firmware ellenőrzése az írás után történik."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Hibakód: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "A frissítéskor a nyomtató nem nyomtathat, nem lehet szüneteltetve, és nem végezhet kalibrálást."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Firmware"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Csatlakoztasson egy USB-meghajtót, majd nyomja meg az „USB-meghajtó keresése” gombot."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Telepíti ezt a frissítést? A csomagban felsorolt programok és firmware frissülnek. Hagyja bekapcsolva a nyomtatót."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Frissítés telepítése"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Régebbi verzió telepítése nem engedélyezett."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Frissítés telepítése folyamatban"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Hagyja csatlakoztatva az USB-meghajtót a másolás befejezéséig."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Hagyja bekapcsolva a nyomtatót, és a folytatáshoz nyomja meg a „Frissítés helyreállítása” gombot."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Hagyja bekapcsolva a nyomtatót a frissített programok ellenőrzése alatt."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Hagyja bekapcsolva a nyomtatót. A képernyő újraindulhat."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr ".mdu fájlok keresése a csatlakoztatott USB-meghajtókon."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Nem található frissítőcsomag"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Az offline frissítés fájljainak vagy mappáinak tulajdonosa vagy jogosultságai nem biztonságosak."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Az offline frissítés előkészítése nem fejezhető be. Ellenőrizze a képernyőszoftver telepítését és jogosultságait."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Az offline frissítés előkészítése túllépte az időkorlátot. A képernyő újrapróbálkozik."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Az offline frissítési szolgáltatás nem indult el; telepítse a segédprogramot, és ellenőrizze a jogosultságait"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Az offline frissítési szolgáltatás hibát jelzett; frissítse az állapotot"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Az offline frissítési szolgáltatás érvénytelen választ adott; ellenőrizze a telepítését"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Az offline frissítés támogatása nincs telepítve, vagy nem indítható"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Újabb próbálkozás előtt nyissa meg a „Részletek” részt az ok ellenőrzéséhez."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "A csomagellenőrzés túllépte az időkorlátot. Ellenőrizze az adathordozót, és próbálja újra."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Helyezzen egy .mdu fájlt az USB-meghajtó gyökérkönyvtárába vagy a MINGDA-Update mappába, majd keressen újra."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Várjon az aktuális feladat állapotának beolvasására."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Az előkészítés még nem fejeződött be. Az újrapróbáláshoz nyomja meg az „Állapot frissítése” gombot."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Előkészítés várakozik"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "USB-frissítés előkészítése"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Az újrapróbáláshoz nyomja meg az „Állapot frissítése” gombot."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programok"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "A frissítés állapotának beolvasása"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Telepítésre kész"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Helyreállítja a megszakított frissítést? Hagyja bekapcsolva a nyomtatót a helyreállítás végéig."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Frissítés helyreállítása"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Helyreállítás szükséges"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Állapot frissítése"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Kiadás: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "Az SWUpdate nem indítható. Ellenőrizze a frissítési motor telepítését."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "Az SWUpdate elutasította a csomagot. Ellenőrizze az aláírást, a szkriptprotokollt és a fájlokat."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "Az SWUpdate telepítési hibát jelzett. Ellenőrizze a helyreállítás állapotát."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "USB-meghajtó keresése"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Keressen újra másik frissítőcsomag kiválasztásához."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "USB-meghajtók keresése"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Válasszon fájlt a nyomtatóra másoláshoz és ellenőrzéshez."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Az aláírás és a fájlok ellenőrizve. A rendszer és a vezérlőpanelek ellenőrzése a jóváhagyás után történik."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Az SWUpdate motor nem kompatibilis vagy megváltozott. Telepítse újra az ellenőrzött motort."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "Az USB-meghajtót a másolás befejezése előtt eltávolították."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Az USB-meghajtón lévő csomag megváltozott. Keressen újra a meghajtón."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "A mellékelt offline frissítési erőforrások ellenőrzése sikertelen."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Frissítés előtt regisztrálni kell a telepített verziót."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "A nyomtató megváltozott az ellenőrzés óta. Készítse elő újra a csomagot."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "A nyomtató állapota nem erősíthető meg. Ellenőrizze a helyi kapcsolatot."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "A helyreállítási szkript hibát jelzett. Szervizsegítség szükséges."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "A képernyő automatikusan előkészíti a funkciót. Kérjük, várjon."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "A képernyő felhasználójának jelszó nélküli jogosultság kell az offline frissítések előkészítéséhez."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "A képernyő újrapróbálkozik, amikor a nyomtató és a meglévő frissítési feladatok készen állnak."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "A frissítés ellenőrzése kész. A nyomtató használható."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "A frissítési folyamat leállt. Ellenőrizze a helyreállítás állapotát."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "A frissítés túllépte az időkorlátot. A helyreállítás végéig ne használja a nyomtatót."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "A frissített képernyőszoftver nem indult el megfelelően."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Nincs elegendő belső tárhely ehhez a frissítéshez."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "A csomag nem felel meg a regisztrált kiadásnak."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "A csomag más frissítési formátumot vagy szkriptprotokollt igényel."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "A csomag kézi helyreállítást igényel. Forduljon a szervizhez."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Ehhez a CPU-architektúrához nincs frissítési futtatókörnyezet ebben a képernyőkiadásban."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Ebből a képernyőkiadásból hiányoznak az offline frissítés erőforrásai."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Ebből a képernyőkiadásból hiányzik a frissítések ellenőrzőkulcsa."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "A képernyő frissítőcsomagja nem tartalmaz érvényes helyreállítási szkriptet."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "A frissítési feladat nem támogatott motort használ. Forduljon a szervizhez."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Frissítés előtt kapcsolja ki a fűtést, és hagyja lehűlni a nyomtatót."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB-frissítés"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB-frissítés nem érhető el"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Nem támogatott frissítési állapot; együtt frissítse a képernyőt és a segédprogramot"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Frissítés megszakítva"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Frissítés befejezve"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Frissítés USB-meghajtóról"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "A frissítés nem fejeződött be"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "A frissítés előrehaladása nem erősíthető meg. Újabb próbálkozás előtt ellenőrizze a helyreállítás állapotát."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "A frissítési szolgáltatás túllépte az időkorlátot; újabb próbálkozás előtt frissítse az állapotot"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Firmware frissítése"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Eredmény ellenőrzése"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Frissítőcsomag ellenőrzése"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "A frissítés a jelenlegi állapotban nem szakítható meg. Frissítse az állapotot."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "A telepítés befejeződött. Folytassa a frissítést az eredmény mentésének befejezéséhez."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "A telepített módosítások nem lettek visszavonva. A helyreállítási fájlok megmaradtak. Használat előtt ellenőrizze a nyomtatót."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Megszakítja ezt a sikertelen frissítést? A feladat befejeződik a telepített módosítások visszavonása nélkül. A helyreállítási fájlok megmaradnak. Használat előtt ellenőrizze a nyomtatót."

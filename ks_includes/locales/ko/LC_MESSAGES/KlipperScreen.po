@@ -111,7 +111,7 @@ msgid "Are you sure do you want to exclude the object?"
 msgstr "개체를 제외하시겠습니까?"
 
 msgid "Are you sure you want to run Emergency Stop?"
-msgstr "비상정지 시키겠습니까?"
+msgstr "긴급 정지를 실행하시겠습니까?"
 
 msgid "Are you sure you wish to cancel this print?"
 msgstr "출력을 취소하시겠습니까?"
@@ -513,7 +513,7 @@ msgid "Network"
 msgstr "네트워크"
 
 msgid "Never"
-msgstr "결코"
+msgstr "사용 안 함"
 
 msgid "New"
 msgstr "신규"
@@ -1812,7 +1812,6 @@ msgstr "보정 카메라를 찾을 수 없습니다."
 msgid "No camera URL available."
 msgstr "사용 가능한 카메라 URL이 없습니다."
 
-
 msgid "User Manual"
 msgstr "사용자 설명서"
 
@@ -1854,10 +1853,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "위험: 수랭 시스템의 수위가 낮습니다!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "장비의 상단 커버를 연 다음 플러시 커터를 사용하여 장비 내부의 케이블 타이를 자르십시오."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Z축 상승 버튼을 눌러 Z축을 올린 다음 장비 섀시 하단 주변에 있는 폼 완충재와 공구 상자를 제거하십시오."
@@ -2038,3 +2035,516 @@ msgstr "장치가 잠겼습니다"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "관리자가 이 프린터를 잠갔습니다.\n관리자에게 문의하세요."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1분"
+
+msgid "15 minutes"
+msgstr "15분"
+
+msgid "2 minutes"
+msgstr "2분"
+
+msgid "30 minutes"
+msgstr "30분"
+
+msgid "4-6 digit PIN"
+msgstr "4~6자리 PIN"
+
+msgid "5 minutes"
+msgstr "5분"
+
+msgid "60 minutes"
+msgstr "60분"
+
+msgid "Automatic screen lock"
+msgstr "자동 화면 잠금"
+
+msgid "Backspace"
+msgstr "한 자리 지우기"
+
+msgid "Change PIN"
+msgstr "PIN 변경"
+
+msgid "Disable PIN lock"
+msgstr "PIN 잠금 끄기"
+
+msgid "Emergency Stop"
+msgstr "긴급 정지"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "긴급 정지 요청을 보내지 못했습니다. 연결을 확인하고 다시 시도하세요."
+
+msgid "Emergency stop request sent."
+msgstr "긴급 정지 요청을 보냈습니다."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "새 4~6자리 PIN을 입력하세요."
+
+msgid "Enter current PIN."
+msgstr "현재 PIN을 입력하세요."
+
+msgid "Enter the new PIN again."
+msgstr "새 PIN을 다시 입력하세요."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "잠금을 해제하려면 4~6자리 PIN을 입력하세요."
+
+msgid "Incorrect PIN."
+msgstr "PIN이 올바르지 않습니다."
+
+msgid "Lock Screen"
+msgstr "화면 잠금"
+
+msgid "Lock now"
+msgstr "지금 잠그기"
+
+msgid "Lock settings saved."
+msgstr "잠금 설정을 저장했습니다."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "PIN 설정이 잘못되었습니다. 관리자에게 초기화를 요청하세요."
+
+msgid "PIN lock disabled."
+msgstr "PIN 잠금이 꺼져 있습니다."
+
+msgid "PIN lock enabled."
+msgstr "PIN 잠금이 켜져 있습니다."
+
+msgid "PIN settings changed. Start again."
+msgstr "PIN 설정이 변경되었습니다. 처음부터 다시 시작하세요."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN이 일치하지 않습니다. 다시 시도하세요."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "프린터가 오프라인입니다. 긴급 정지 요청을 보내지 못했습니다."
+
+msgid "Saving PIN..."
+msgstr "PIN 저장 중..."
+
+msgid "Screen Lock"
+msgstr "화면 잠금"
+
+msgid "Screen locked"
+msgstr "화면이 잠겼습니다"
+
+msgid "Set PIN"
+msgstr "PIN 설정"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "%d초 후에 다시 시도하세요."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "잠금 설정을 저장할 수 없습니다. 설정 쓰기 권한을 확인하고 다시 시도하세요."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "PIN을 확인할 수 없습니다. 다시 시도하세요."
+
+msgid "Unlock"
+msgstr "잠금 해제"
+
+msgid "Verifying PIN..."
+msgstr "PIN 확인 중..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "PIN을 설정하면 시작할 때마다 화면이 잠깁니다."
+
+msgid "Printing continues while the screen is locked."
+msgstr "화면이 잠겨 있어도 출력은 계속됩니다."
+
+msgid "Lock after inactivity."
+msgstr "일정 시간 사용하지 않으면 잠깁니다."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "%(total)d단계 중 %(current)d단계"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "완료되지 않은 업데이트가 있습니다. 상태를 새로 고쳐 계속하세요."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "다른 업데이트가 진행 중입니다. 완료될 때까지 기다리세요."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "서명과 파일 무결성을 확인하고 있습니다."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "업데이트 패키지 선택"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "구성 요소: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "설정 변경 사항"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "USB 드라이브에서 파일 복사를 완료하지 못했습니다."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "업데이트 패키지 복사 중"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "업데이트 상태를 읽을 수 없습니다"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "상세 정보"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "프린터 전원을 끄지 마세요. 기록 후 펌웨어를 검증합니다."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "오류 코드: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "인쇄, 일시 정지 또는 보정을 마친 후 업데이트하세요."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "펌웨어"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "USB 드라이브를 삽입한 후 USB 드라이브 검색을 누르세요."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "이 업데이트를 설치할까요? 패키지에 나열된 프로그램과 펌웨어를 업데이트합니다. 프린터 전원을 켜 두세요."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "업데이트 설치"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "이전 버전은 설치할 수 없습니다."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "업데이트 설치 중"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "복사가 끝날 때까지 USB 드라이브를 연결해 두세요."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "프린터 전원을 켜 둔 상태에서 업데이트 복구를 눌러 계속하세요."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "업데이트된 프로그램을 확인하는 동안 프린터 전원을 켜 두세요."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "프린터 전원을 켜 두세요. 화면이 다시 시작될 수 있습니다."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "연결된 USB 드라이브에서 .mdu 파일을 찾고 있습니다."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "업데이트 패키지를 찾지 못했습니다"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "오프라인 업데이트 파일 또는 디렉터리의 소유권이나 권한이 안전하지 않습니다."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "오프라인 업데이트 준비를 완료하지 못했습니다. 화면 프로그램 설치와 권한을 확인하세요."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "오프라인 업데이트 준비 시간이 초과되었습니다. 화면에서 다시 시도합니다."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "오프라인 업데이트 서비스를 시작하지 못했습니다. 실행 도우미를 설치하고 실행 권한을 확인하세요."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "오프라인 업데이트 서비스에 오류가 발생했습니다. 상태를 새로 고치세요."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "오프라인 업데이트 서비스가 잘못된 응답을 반환했습니다. 설치 상태를 확인하세요."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "오프라인 업데이트 기능이 설치되지 않았거나 시작할 수 없습니다."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "다시 시도하기 전에 상세 정보에서 원인을 확인하세요."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "패키지 검증 시간이 초과되었습니다. 저장 장치를 확인하고 다시 시도하세요."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "USB 루트 또는 MINGDA-Update 폴더에 .mdu 파일을 넣고 다시 검색하세요."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "현재 작업 상태를 읽을 때까지 기다리세요."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "준비가 완료되지 않았습니다. 상태 새로 고침을 눌러 다시 시도하세요."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "준비 대기 중"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "USB 업데이트 준비 중"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "상태 새로 고침을 눌러 다시 시도하세요."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "프로그램"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "업데이트 상태 읽는 중"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "업데이트 패키지 검증 완료"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "중단된 업데이트를 복구할까요? 복구가 끝날 때까지 프린터 전원을 켜 두세요."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "업데이트 복구"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "복구 필요"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "상태 새로 고침"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "릴리스: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate를 시작하지 못했습니다. 엔진 설치 상태를 확인하세요."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate가 이 패키지를 거부했습니다. 서명, 스크립트 프로토콜 및 파일을 확인하세요."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate에서 설치 실패를 보고했습니다. 복구 상태를 확인하세요."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "USB 드라이브 검색"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "다른 업데이트 패키지를 선택하려면 다시 검색하세요."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "USB 드라이브 검색 중"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "파일을 선택하면 프린터로 복사한 후 검증합니다."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "서명과 파일 검증을 마쳤습니다. 확인 후 시스템과 보드를 검사합니다."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "SWUpdate 엔진이 호환되지 않거나 변경되었습니다. 검증된 엔진을 다시 설치하세요."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "복사가 끝나기 전에 USB 드라이브를 분리했습니다."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "USB의 패키지가 변경되었습니다. 드라이브를 다시 검색하세요."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "포함된 오프라인 업데이트 리소스를 검증하지 못했습니다."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "업데이트 전에 설치된 버전을 등록해야 합니다."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "검증 이후 프린터 상태가 변경되었습니다. 패키지를 다시 준비하세요."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "프린터 상태를 확인할 수 없습니다. 로컬 연결을 확인하세요."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "복구 스크립트가 실패했습니다. 서비스 지원이 필요합니다."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "화면에서 이 기능을 자동으로 준비하고 있습니다. 잠시 기다리세요."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "화면 실행 사용자에게 오프라인 업데이트 준비를 위한 암호 없는 실행 권한이 필요합니다."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "프린터와 기존 업데이트 작업이 준비되면 화면에서 다시 시도합니다."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "업데이트 검증을 마쳤습니다. 프린터를 사용할 수 있습니다."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "업데이트 프로세스가 중지되었습니다. 복구 상태를 확인하세요."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "업데이트 시간이 초과되었습니다. 복구가 완료될 때까지 프린터를 사용하지 마세요."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "업데이트된 화면 프로그램이 정상적으로 시작되지 않았습니다."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "이 업데이트를 위한 내부 저장 공간이 부족합니다."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "이 패키지는 등록된 릴리스와 일치하지 않습니다."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "이 패키지에는 다른 업데이트 형식 또는 스크립트 프로토콜이 필요합니다."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "이 패키지는 수동 복구가 필요합니다. 서비스 지원에 문의하세요."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "이 화면 버전에는 해당 CPU 아키텍처용 업데이트 실행 환경이 없습니다."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "이 화면 버전에 오프라인 업데이트 리소스가 없습니다."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "이 화면 버전에 업데이트 검증 키가 없습니다."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "이 화면 업데이트 패키지에 유효한 복구 스크립트가 없습니다."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "이 업데이트 작업은 지원되지 않는 엔진을 사용합니다. 서비스 지원에 문의하세요."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "업데이트 전에 가열을 끄고 프린터를 식히세요."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB 업데이트"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB 업데이트 사용 불가"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "지원되지 않는 업데이트 상태입니다. 화면 프로그램과 실행 도우미를 함께 업데이트하세요."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "업데이트 취소됨"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "업데이트 완료"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "USB 드라이브로 업데이트"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "업데이트 미완료"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "업데이트 진행 상태를 확인할 수 없습니다. 다시 시도하기 전에 복구 상태를 확인하세요."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "업데이트 서비스 응답 시간이 초과되었습니다. 다시 시도하기 전에 상태를 새로 고치세요."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "펌웨어 업데이트 중"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "결과 검증 중"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "업데이트 패키지 검증 중"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "현재 상태에서는 업데이트를 취소할 수 없습니다. 상태를 새로 고치세요."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "설치가 완료되었습니다. 업데이트 복구를 실행하여 결과 저장을 마치세요."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "설치된 변경 사항은 되돌려지지 않았습니다. 복구 파일이 보관되었습니다. 사용 전에 프린터를 확인하세요."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "실패한 업데이트를 취소할까요? 설치된 변경 사항을 되돌리지 않고 작업을 종료합니다. 복구 파일은 보관됩니다. 사용 전에 프린터를 확인하세요."

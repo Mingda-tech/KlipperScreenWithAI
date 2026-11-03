@@ -143,7 +143,7 @@ msgid "Checking for updates, please wait..."
 msgstr ""
 
 msgid "Clear"
-msgstr ""
+msgstr "Ryd"
 
 msgid "Close"
 msgstr "Luk"
@@ -464,7 +464,7 @@ msgid "Network"
 msgstr "Netværk"
 
 msgid "Never"
-msgstr ""
+msgstr "Aldrig"
 
 msgid "New"
 msgstr "Ny"
@@ -490,7 +490,6 @@ msgstr "PSK for"
 msgid "Package will be updated"
 
 msgstr "Pakken vil blive opdateret"
-
 
 msgid "Part Fan"
 msgstr ""
@@ -767,14 +766,12 @@ msgid "commit"
 
 msgstr "ændring"
 
-
 msgid "dBm"
 msgstr "dBm"
 
 msgid "hour"
 
 msgstr "time"
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr ""
@@ -784,7 +781,6 @@ msgstr ""
 
 msgid "minute"
 msgstr "minut"
-
 
 msgid "mm"
 msgstr "mm"
@@ -1412,6 +1408,7 @@ msgstr "Genoptag_værktøj:%s pause_årsag:%s"
 
 msgid "Copy Print"
 msgstr "Kopier print"
+
 msgid "Mirror Print"
 msgstr "Spejlvendt print"
 
@@ -1752,7 +1749,6 @@ msgstr "Ingen kalibreringskamera fundet."
 msgid "No camera URL available."
 msgstr "Ingen kamera-URL tilgængelig."
 
-
 msgid "User Manual"
 msgstr "Brugervejledning"
 
@@ -1795,10 +1791,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Fare: Lav vandstand i vandkølingssystemet!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Åbn maskinens topdæksel, og brug derefter en skævbider til at klippe kabelbinderne inde i maskinen over."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Tryk på knappen til at hæve Z-aksen for at hæve Z-aksen, og fjern derefter skumpolstringen og værktøjskassen omkring bunden af maskinens kabinet."
@@ -1979,3 +1973,519 @@ msgstr "Enheden er låst"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Denne printer er blevet låst af en administrator.\nKontakt administratoren."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minut"
+
+msgid "15 minutes"
+msgstr "15 minutter"
+
+msgid "2 minutes"
+msgstr "2 minutter"
+
+msgid "30 minutes"
+msgstr "30 minutter"
+
+msgid "4-6 digit PIN"
+msgstr "PIN-kode på 4-6 cifre"
+
+msgid "5 minutes"
+msgstr "5 minutter"
+
+msgid "60 minutes"
+msgstr "60 minutter"
+
+msgid "Automatic screen lock"
+msgstr "Automatisk skærmlås"
+
+msgid "Backspace"
+msgstr "Slet sidste ciffer"
+
+msgid "Change PIN"
+msgstr "Skift PIN-kode"
+
+msgid "Disable PIN lock"
+msgstr "Deaktiver PIN-lås"
+
+msgid "Emergency Stop"
+msgstr "Nødstop"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Nødstop kunne ikke sendes. Kontroller forbindelsen, og prøv igen."
+
+msgid "Emergency stop request sent."
+msgstr "Anmodning om nødstop sendt."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Indtast en ny PIN-kode på 4-6 cifre."
+
+msgid "Enter current PIN."
+msgstr "Indtast den nuværende PIN-kode."
+
+msgid "Enter the new PIN again."
+msgstr "Indtast den nye PIN-kode igen."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Indtast din PIN-kode på 4-6 cifre for at låse op."
+
+msgid "Incorrect PIN."
+msgstr "Forkert PIN-kode."
+
+msgid "Lock Screen"
+msgstr "Lås skærmen"
+
+msgid "Lock now"
+msgstr "Lås nu"
+
+msgid "Lock settings saved."
+msgstr "Låseindstillingerne er gemt."
+
+msgid "PIN"
+msgstr "PIN-kode"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "PIN-konfigurationen er ugyldig. Kontakt administratoren for at nulstille den."
+
+msgid "PIN lock disabled."
+msgstr "PIN-lås er deaktiveret."
+
+msgid "PIN lock enabled."
+msgstr "PIN-lås er aktiveret."
+
+msgid "PIN settings changed. Start again."
+msgstr "PIN-indstillingerne er ændret. Start forfra."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN-koderne er ikke ens. Prøv igen."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Printeren er offline. Nødstop kunne ikke sendes."
+
+msgid "Saving PIN..."
+msgstr "Gemmer PIN-kode..."
+
+msgid "Screen Lock"
+msgstr "Skærmlås"
+
+msgid "Screen locked"
+msgstr "Skærmen er låst"
+
+msgid "Set PIN"
+msgstr "Indstil PIN-kode"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Prøv igen om %d sekunder."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Låseindstillingerne kunne ikke gemmes. Kontroller konfigurationsfilens tilladelser, og prøv igen."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "PIN-koden kunne ikke bekræftes. Prøv igen."
+
+msgid "Unlock"
+msgstr "Lås op"
+
+msgid "Verifying PIN..."
+msgstr "Kontrollerer PIN-kode..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Når en PIN-kode er indstillet, låses skærmen ved hver opstart."
+
+#: ks_includes/widgets/lockscreen.py
+msgid "Printing continues while the screen is locked."
+msgstr "Udskrivningen fortsætter, mens skærmen er låst."
+
+#: panels/lock_settings.py
+msgid "Lock after inactivity."
+msgstr "Lås efter inaktivitet."
+
+#: panels/lock_settings.py
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Trin %(current)d af %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Der findes en uafsluttet opdatering. Opdater status for at fortsætte."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "En anden opdatering kører. Vent, til den er færdig."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Kontrollerer signatur og filintegritet."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Vælg en opdateringspakke"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Komponent: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Konfigurationsændringer"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Kopiering fra USB-drevet blev ikke fuldført."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Kopierer opdateringspakke"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Kunne ikke læse opdateringsstatus"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Detaljer"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Sluk ikke printeren. Firmwaren kontrolleres efter skrivning."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Fejlkode: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Opdater ikke under udskrivning, udskrivningspause eller kalibrering."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Firmware"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Indsæt et USB-drev, og tryk på »Scan USB-drev«."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Installer denne opdatering? Programmer og firmware i pakken opdateres. Lad printeren være tændt."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Installer opdatering"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Installation af en ældre version er ikke tilladt."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Installerer opdatering"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Lad USB-drevet være tilsluttet, indtil kopieringen er færdig."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Lad printeren være tændt, og tryk på »Gendan opdatering« for at fortsætte."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Lad printeren være tændt, mens de opdaterede programmer kontrolleres."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Lad printeren være tændt. Skærmen kan genstarte."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Søger efter .mdu-filer på tilsluttede USB-drev."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Ingen opdateringspakke fundet"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Filer eller mapper til offlineopdatering har usikkert ejerskab eller usikre rettigheder."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Forberedelsen af offlineopdatering kunne ikke fuldføres. Kontroller skærmprogrammets installation og rettigheder."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Forberedelsen af offlineopdatering fik timeout. Skærmen prøver igen."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Offlineopdateringstjenesten kunne ikke starte; installer hjælpeprogrammet, og kontroller dets rettigheder"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Offlineopdateringstjenesten fejlede; opdater status"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Offlineopdateringstjenesten returnerede et ugyldigt svar; kontroller installationen"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Understøttelse af offlineopdatering er ikke installeret eller kan ikke startes"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Åbn »Detaljer« for at kontrollere årsagen, før du prøver igen."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Kontrol af pakken fik timeout. Kontroller lagermediet, og prøv igen."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Placer en .mdu-fil i USB-drevets rodmappe eller i mappen MINGDA-Update, og scan igen."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Vent på status for den aktuelle opgave."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Forberedelsen er ikke færdig. Tryk på »Opdater status« for at prøve igen."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Forberedelse afventer"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Forbereder USB-opdatering"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Tryk på »Opdater status« for at prøve igen."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programmer"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Læser opdateringsstatus"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Klar til installation"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Gendan den afbrudte opdatering? Lad printeren være tændt, indtil gendannelsen er færdig."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Gendan opdatering"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Gendannelse påkrævet"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Opdater status"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Udgave: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate kunne ikke startes. Kontroller installationen af opdateringsmotoren."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate afviste pakken. Kontroller signaturen, scriptprotokollen og filerne."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate rapporterede en installationsfejl. Kontroller gendannelsesstatus."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Scan USB-drev"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Scan igen for at vælge en anden opdateringspakke."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Scanner USB-drev"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Vælg en fil, der skal kopieres til printeren og kontrolleres."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Signatur og filer er kontrolleret. System og printkort kontrolleres efter bekræftelse."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "SWUpdate-motoren er inkompatibel eller ændret. Geninstaller den verificerede motor."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "USB-drevet blev fjernet, før kopieringen var færdig."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Pakken på USB-drevet er ændret. Scan drevet igen."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "De medfølgende ressourcer til offlineopdatering bestod ikke kontrollen."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Den installerede version skal registreres før opdatering."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Printeren er ændret efter kontrollen. Forbered pakken igen."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Printerens tilstand kan ikke bekræftes. Kontroller den lokale forbindelse."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Gendannelsesscriptet fejlede. Der kræves hjælp fra service."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Skærmen forbereder automatisk funktionen. Vent venligst."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Skærmbrugeren skal have adgang uden adgangskode for at forberede offlineopdateringer."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Skærmen prøver igen, når printeren og eksisterende opdateringsopgaver er klar."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Opdateringen er kontrolleret. Du kan bruge printeren."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Opdateringsprocessen stoppede. Kontroller gendannelsesstatus."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Opdateringen fik timeout. Brug ikke printeren, før gendannelsen er færdig."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Det opdaterede skærmprogram startede ikke korrekt."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Der er ikke nok intern lagerplads til opdateringen."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Pakken svarer ikke til den registrerede udgave."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Pakken kræver et andet opdateringsformat eller en anden scriptprotokol."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Pakken kræver manuel gendannelse. Kontakt service."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Denne skærmudgave har intet opdateringsmiljø til denne CPU-arkitektur."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Denne skærmudgave mangler ressourcer til offlineopdatering."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Denne skærmudgave mangler nøglen til kontrol af opdateringer."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Denne skærmopdateringspakke har ikke et gyldigt gendannelsesscript."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Opdateringsopgaven bruger en motor, der ikke understøttes. Kontakt service."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Slå varmen fra, og lad printeren køle ned før opdatering."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB-opdatering"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB-opdatering er utilgængelig"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Opdateringsstatus understøttes ikke; opdater skærm og hjælpeprogram sammen"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Opdatering annulleret"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Opdatering fuldført"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Opdater fra USB-drev"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Opdatering ikke fuldført"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Opdateringsforløbet kunne ikke bekræftes. Kontroller gendannelsesstatus, før du prøver igen."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Opdateringstjenesten fik timeout; opdater status, før du prøver igen"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Opdaterer firmware"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Kontrollerer resultatet"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Kontrollerer opdateringspakke"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Opdateringen kan ikke annulleres i den aktuelle tilstand. Opdater status."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Installationen er færdig. Genoptag opdateringen for at færdiggøre lagringen af resultatet."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Installerede ændringer er ikke blevet fortrudt. Gendannelsesfiler er bevaret. Kontrollér printeren før brug."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Annuller denne mislykkede opdatering? Opgaven afsluttes uden at fortryde installerede ændringer. Gendannelsesfiler bevares. Kontrollér printeren før brug."

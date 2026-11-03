@@ -63,7 +63,7 @@ msgid "Are you sure do you want to exclude the object?"
 msgstr "Bạn có chắc chắn muốn loại bỏ vật này không?"
 
 msgid "Are you sure you want to run Emergency Stop?"
-msgstr "Bạn có chắc chắn muốn chạy Dừng Khẩn cấp không?"
+msgstr "Bạn có chắc muốn dừng khẩn cấp không?"
 
 msgid "Are you sure you wish to cancel this print?"
 msgstr "Bạn có chắc chắn muốn hủy in này không?"
@@ -1954,7 +1954,6 @@ msgstr "Không tìm thấy camera hiệu chuẩn."
 msgid "No camera URL available."
 msgstr "Không có URL camera khả dụng."
 
-
 msgid "User Manual"
 msgstr "Hướng dẫn sử dụng"
 
@@ -1997,10 +1996,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Nguy hiểm: Mực nước trong hệ thống làm mát bằng nước thấp!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Mở nắp trên của máy, sau đó dùng kìm cắt sát để cắt các dây rút bên trong máy."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Vui lòng nhấn nút nâng trục Z để nâng trục Z, sau đó lấy lớp đệm xốp và hộp dụng cụ nằm quanh phần đáy khung máy ra."
@@ -2181,3 +2178,516 @@ msgstr "Thiết bị đã bị khóa"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Máy in này đã bị quản trị viên khóa.\nVui lòng liên hệ với quản trị viên."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 phút"
+
+msgid "15 minutes"
+msgstr "15 phút"
+
+msgid "2 minutes"
+msgstr "2 phút"
+
+msgid "30 minutes"
+msgstr "30 phút"
+
+msgid "4-6 digit PIN"
+msgstr "PIN gồm 4–6 chữ số"
+
+msgid "5 minutes"
+msgstr "5 phút"
+
+msgid "60 minutes"
+msgstr "60 phút"
+
+msgid "Automatic screen lock"
+msgstr "Tự động khóa màn hình"
+
+msgid "Backspace"
+msgstr "Xóa một số"
+
+msgid "Change PIN"
+msgstr "Đổi PIN"
+
+msgid "Continue"
+msgstr "Tiếp tục"
+
+msgid "Disable PIN lock"
+msgstr "Tắt khóa PIN"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Không thể gửi yêu cầu dừng khẩn cấp. Hãy kiểm tra kết nối và thử lại."
+
+msgid "Emergency stop request sent."
+msgstr "Đã gửi yêu cầu dừng khẩn cấp."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Nhập PIN mới gồm 4–6 chữ số."
+
+msgid "Enter current PIN."
+msgstr "Nhập PIN hiện tại."
+
+msgid "Enter the new PIN again."
+msgstr "Nhập lại PIN mới."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Nhập PIN gồm 4–6 chữ số để mở khóa."
+
+msgid "Incorrect PIN."
+msgstr "PIN không đúng."
+
+msgid "Lock Screen"
+msgstr "Khóa màn hình"
+
+msgid "Lock now"
+msgstr "Khóa ngay"
+
+msgid "Lock settings saved."
+msgstr "Đã lưu cài đặt khóa."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "Cấu hình PIN không hợp lệ. Hãy liên hệ quản trị viên để đặt lại."
+
+msgid "PIN lock disabled."
+msgstr "Khóa PIN đã tắt."
+
+msgid "PIN lock enabled."
+msgstr "Khóa PIN đã bật."
+
+msgid "PIN settings changed. Start again."
+msgstr "Cài đặt PIN đã thay đổi. Hãy bắt đầu lại."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN không khớp. Hãy thử lại."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Máy in ngoại tuyến. Không thể gửi yêu cầu dừng khẩn cấp."
+
+msgid "Saving PIN..."
+msgstr "Đang lưu PIN..."
+
+msgid "Screen Lock"
+msgstr "Khóa màn hình"
+
+msgid "Screen locked"
+msgstr "Màn hình đã khóa"
+
+msgid "Set PIN"
+msgstr "Đặt PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Hãy thử lại sau %d giây."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Không thể lưu cài đặt khóa. Hãy kiểm tra quyền cấu hình và thử lại."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "Không thể xác minh PIN. Hãy thử lại."
+
+msgid "Unlock"
+msgstr "Mở khóa"
+
+msgid "Verifying PIN..."
+msgstr "Đang xác minh PIN..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Khi đã đặt PIN, màn hình sẽ khóa sau mỗi lần khởi động."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Quá trình in vẫn tiếp tục khi màn hình bị khóa."
+
+msgid "Lock after inactivity."
+msgstr "Khóa khi không có thao tác."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Bước %(current)d trên %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Có bản cập nhật chưa hoàn tất. Hãy làm mới trạng thái để tiếp tục."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Đang có bản cập nhật khác chạy. Hãy chờ đến khi hoàn tất."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Đang kiểm tra chữ ký và tính toàn vẹn của tệp."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Chọn gói cập nhật"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Thành phần: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Thay đổi cấu hình"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Chưa sao chép xong từ ổ USB."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Đang sao chép gói cập nhật"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Không đọc được trạng thái cập nhật"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Chi tiết"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Không tắt máy in. Phần mềm điều khiển sẽ được xác minh sau khi ghi."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Mã lỗi: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Hãy kết thúc việc in, tác vụ đang tạm dừng hoặc hiệu chuẩn trước khi cập nhật."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Phần mềm điều khiển"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Cắm ổ USB rồi nhấn Quét ổ USB."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Cài đặt bản cập nhật này? Các chương trình và phần mềm điều khiển trong gói sẽ được cập nhật. Hãy giữ máy in bật nguồn."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Cài đặt bản cập nhật"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Không được phép cài đặt phiên bản cũ hơn."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Đang cài đặt bản cập nhật"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Giữ ổ USB kết nối cho đến khi sao chép xong."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Giữ máy in bật nguồn rồi nhấn Khôi phục cập nhật để tiếp tục."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Giữ máy in bật nguồn trong khi kiểm tra các chương trình đã cập nhật."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Giữ máy in bật nguồn. Màn hình có thể khởi động lại."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Đang tìm tệp .mdu trên các ổ USB đã kết nối."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Không tìm thấy gói cập nhật"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Tệp hoặc thư mục cập nhật ngoại tuyến có chủ sở hữu hay quyền truy cập không an toàn."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Không chuẩn bị xong bản cập nhật ngoại tuyến. Hãy kiểm tra việc cài đặt và quyền truy cập của phần mềm màn hình."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Đã hết thời gian chuẩn bị cập nhật ngoại tuyến. Màn hình sẽ thử lại."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Không khởi động được dịch vụ cập nhật ngoại tuyến. Hãy cài chương trình hỗ trợ và kiểm tra quyền thực thi."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Dịch vụ cập nhật ngoại tuyến gặp lỗi. Hãy làm mới trạng thái."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Dịch vụ cập nhật ngoại tuyến trả về phản hồi không hợp lệ. Hãy kiểm tra việc cài đặt."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Chức năng cập nhật ngoại tuyến chưa được cài đặt hoặc không khởi động được."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Mở Chi tiết để kiểm tra nguyên nhân trước khi thử lại."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Đã hết thời gian xác minh gói. Hãy kiểm tra thiết bị lưu trữ rồi thử lại."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Đặt tệp .mdu trong thư mục gốc của ổ USB hoặc thư mục MINGDA-Update rồi quét lại."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Hãy chờ đọc trạng thái tác vụ hiện tại."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Chưa chuẩn bị xong. Nhấn Làm mới trạng thái để thử lại."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Đang chờ chuẩn bị"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Đang chuẩn bị cập nhật qua USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Nhấn Làm mới trạng thái để thử lại."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Chương trình"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Đang đọc trạng thái cập nhật"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Đã xác minh gói cập nhật"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Khôi phục bản cập nhật bị gián đoạn? Hãy giữ máy in bật nguồn cho đến khi khôi phục xong."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Khôi phục cập nhật"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Cần khôi phục"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Làm mới trạng thái"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Bản phát hành: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "Không khởi động được SWUpdate. Hãy kiểm tra việc cài đặt công cụ cập nhật."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate từ chối gói này. Hãy kiểm tra chữ ký, giao thức tập lệnh và các tệp."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate báo lỗi cài đặt. Hãy kiểm tra trạng thái khôi phục."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Quét ổ USB"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Quét lại để chọn gói cập nhật khác."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Đang quét các ổ USB"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Chọn tệp để sao chép vào máy in và xác minh."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Đã xác minh chữ ký và các tệp. Hệ thống và bo mạch sẽ được kiểm tra sau khi xác nhận."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Công cụ SWUpdate không tương thích hoặc đã bị thay đổi. Hãy cài lại công cụ đã được xác minh."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "Ổ USB đã bị rút trước khi sao chép xong."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Gói trên ổ USB đã thay đổi. Hãy quét lại ổ USB."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Không xác minh được các tài nguyên cập nhật ngoại tuyến đi kèm."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Cần đăng ký phiên bản đang cài đặt trước khi cập nhật."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Trạng thái máy in đã thay đổi sau khi xác minh. Hãy chuẩn bị lại gói."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Không xác nhận được trạng thái máy in. Hãy kiểm tra kết nối cục bộ."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Tập lệnh khôi phục gặp lỗi. Cần hỗ trợ kỹ thuật."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Màn hình đang tự động chuẩn bị chức năng này. Vui lòng chờ."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Tài khoản chạy màn hình cần quyền không yêu cầu mật khẩu để chuẩn bị cập nhật ngoại tuyến."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Màn hình sẽ thử lại khi máy in và các tác vụ cập nhật hiện có sẵn sàng."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Đã xác minh bản cập nhật. Bạn có thể sử dụng máy in."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Tiến trình cập nhật đã dừng. Hãy kiểm tra trạng thái khôi phục."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Đã hết thời gian cập nhật. Không sử dụng máy in cho đến khi khôi phục hoàn tất."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Phần mềm màn hình sau cập nhật không khởi động đúng cách."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Không đủ dung lượng lưu trữ bên trong cho bản cập nhật này."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Gói này không khớp với bản phát hành đã đăng ký."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Gói này cần định dạng cập nhật hoặc giao thức tập lệnh khác."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Gói này cần được khôi phục thủ công. Hãy liên hệ bộ phận hỗ trợ kỹ thuật."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Phiên bản phần mềm màn hình này không có môi trường thực thi cập nhật cho kiến trúc CPU này."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Phiên bản phần mềm màn hình này thiếu tài nguyên cập nhật ngoại tuyến."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Phiên bản phần mềm màn hình này thiếu khóa xác minh cập nhật."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Gói cập nhật màn hình này không có tập lệnh khôi phục hợp lệ."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Tác vụ cập nhật này dùng công cụ không được hỗ trợ. Hãy liên hệ bộ phận hỗ trợ kỹ thuật."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Tắt gia nhiệt và để máy in nguội trước khi cập nhật."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "Cập nhật qua USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "Không thể cập nhật qua USB"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Trạng thái cập nhật không được hỗ trợ. Hãy cập nhật phần mềm màn hình và chương trình hỗ trợ cùng lúc."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Đã hủy cập nhật"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Cập nhật hoàn tất"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Cập nhật từ ổ USB"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Cập nhật chưa hoàn tất"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Không xác nhận được tiến độ cập nhật. Hãy kiểm tra trạng thái khôi phục trước khi thử lại."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Dịch vụ cập nhật phản hồi quá thời gian cho phép. Hãy làm mới trạng thái trước khi thử lại."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Đang cập nhật phần mềm điều khiển"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Đang xác minh kết quả"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Đang xác minh gói cập nhật"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Không thể hủy cập nhật ở trạng thái hiện tại. Hãy làm mới trạng thái."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Cài đặt đã hoàn tất. Hãy khôi phục cập nhật để hoàn tất việc lưu kết quả."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Các thay đổi đã cài đặt chưa được hoàn tác. Các tệp khôi phục đã được giữ lại. Kiểm tra máy in trước khi sử dụng."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Hủy bản cập nhật bị lỗi này? Tác vụ sẽ kết thúc mà không hoàn tác các thay đổi đã cài đặt. Các tệp khôi phục sẽ được giữ lại. Kiểm tra máy in trước khi sử dụng."

@@ -62,7 +62,7 @@ msgid "Are you sure do you want to exclude the object?"
 msgstr ""
 
 msgid "Are you sure you want to run Emergency Stop?"
-msgstr ""
+msgstr "Are you sure you want to run Emergency Stop?"
 
 msgid "Are you sure you wish to cancel this print?"
 msgstr ""
@@ -119,7 +119,7 @@ msgid "Can't set above the maximum:"
 msgstr ""
 
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel"
 
 msgid "Cancel Print"
 msgstr ""
@@ -143,7 +143,7 @@ msgid "Checking for updates, please wait..."
 msgstr ""
 
 msgid "Clear"
-msgstr ""
+msgstr "Clear"
 
 msgid "Close"
 msgstr "Close"
@@ -461,7 +461,7 @@ msgid "Network"
 msgstr ""
 
 msgid "Never"
-msgstr ""
+msgstr "Never"
 
 msgid "New"
 msgstr ""
@@ -487,7 +487,6 @@ msgstr ""
 msgid "Package will be updated"
 
 msgstr ""
-
 
 msgid "Part Fan"
 msgstr ""
@@ -598,7 +597,7 @@ msgid "Retrying"
 msgstr ""
 
 msgid "Save"
-msgstr ""
+msgstr "Save"
 
 msgid "Save Config"
 msgstr ""
@@ -942,6 +941,7 @@ msgstr ""
 
 msgid "Shut down after printing completes"
 msgstr ""
+
 msgid "Voice Notify"
 msgstr ""
 
@@ -1371,6 +1371,7 @@ msgstr ""
 
 msgid "Copy Print"
 msgstr ""
+
 msgid "Mirror Print"
 msgstr ""
 
@@ -1711,7 +1712,6 @@ msgstr "No calibration camera found."
 msgid "No camera URL available."
 msgstr "No camera URL available."
 
-
 msgid "User Manual"
 msgstr "User Manual"
 
@@ -1754,10 +1754,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Danger: Water-cooling system has low water level!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
@@ -1938,3 +1936,428 @@ msgstr "Device locked"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "This printer has been locked by an administrator.\nPlease contact the administrator."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minute"
+
+msgid "15 minutes"
+msgstr "15 minutes"
+
+msgid "2 minutes"
+msgstr "2 minutes"
+
+msgid "30 minutes"
+msgstr "30 minutes"
+
+msgid "4-6 digit PIN"
+msgstr "4-6 digit PIN"
+
+msgid "5 minutes"
+msgstr "5 minutes"
+
+msgid "60 minutes"
+msgstr "60 minutes"
+
+msgid "Automatic screen lock"
+msgstr "Automatic screen lock"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Change PIN"
+msgstr "Change PIN"
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Disable PIN lock"
+msgstr "Disable PIN lock"
+
+msgid "Emergency Stop"
+msgstr "Emergency Stop"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Emergency stop could not be sent. Check the connection and try again."
+
+msgid "Emergency stop request sent."
+msgstr "Emergency stop request sent."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Enter a new 4-6 digit PIN."
+
+msgid "Enter current PIN."
+msgstr "Enter current PIN."
+
+msgid "Enter the new PIN again."
+msgstr "Enter the new PIN again."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Enter your 4-6 digit PIN to unlock."
+
+msgid "Incorrect PIN."
+msgstr "Incorrect PIN."
+
+msgid "Lock Screen"
+msgstr "Lock Screen"
+
+msgid "Lock now"
+msgstr "Lock now"
+
+msgid "Lock settings saved."
+msgstr "Lock settings saved."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "PIN configuration is invalid. Contact the administrator to reset it."
+
+msgid "PIN lock disabled."
+msgstr "PIN lock disabled."
+
+msgid "PIN lock enabled."
+msgstr "PIN lock enabled."
+
+msgid "PIN settings changed. Start again."
+msgstr "PIN settings changed. Start again."
+
+msgid "PINs do not match. Try again."
+msgstr "PINs do not match. Try again."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Printer is offline. Emergency stop could not be sent."
+
+msgid "Saving PIN..."
+msgstr "Saving PIN..."
+
+msgid "Screen Lock"
+msgstr "Screen Lock"
+
+msgid "Screen locked"
+msgstr "Screen locked"
+
+msgid "Set PIN"
+msgstr "Set PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Try again in %d seconds."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Unable to save lock settings. Check configuration permissions and try again."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "Unable to verify PIN. Try again."
+
+msgid "Unlock"
+msgstr "Unlock"
+
+msgid "Verifying PIN..."
+msgstr "Verifying PIN..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "With a PIN set, the screen locks at every startup."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Printing continues while the screen is locked."
+
+msgid "Lock after inactivity."
+msgstr "Lock after inactivity."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Step %(current)d of %(total)d"
+
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "An unfinished update exists. Refresh the status to continue."
+
+msgid "Another update is running. Wait for it to finish."
+msgstr "Another update is running. Wait for it to finish."
+
+msgid "Configuration changes"
+msgstr "Configuration changes"
+
+msgid "Copying from the USB drive did not finish."
+msgstr "Copying from the USB drive did not finish."
+
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Finish printing, pausing or calibration before updating."
+
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+
+msgid "Install update"
+msgstr "Install update"
+
+msgid "Installing an older version is not allowed."
+msgstr "Installing an older version is not allowed."
+
+msgid "Offline update service failed; refresh the status"
+msgstr "Offline update service failed; refresh the status"
+
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Offline update service returned an invalid response; check its installation"
+
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Offline update support is not installed or cannot be started"
+
+msgid "Programs"
+msgstr "Programs"
+
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+
+msgid "Release: %s"
+msgstr "Release: %s"
+
+msgid "Scan USB drive"
+msgstr "Scan USB drive"
+
+msgid "The USB drive was removed before copying finished."
+msgstr "The USB drive was removed before copying finished."
+
+msgid "The USB package changed. Scan the drive again."
+msgstr "The USB package changed. Scan the drive again."
+
+msgid "The installed version must be registered before updating."
+msgstr "The installed version must be registered before updating."
+
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "The printer changed after verification. Prepare the package again."
+
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "The printer state cannot be confirmed. Check the local connection."
+
+msgid "The update process stopped. Review the recovery status."
+msgstr "The update process stopped. Review the recovery status."
+
+msgid "The updated screen did not start correctly."
+msgstr "The updated screen did not start correctly."
+
+msgid "There is not enough internal storage for this update."
+msgstr "There is not enough internal storage for this update."
+
+msgid "This package does not match the registered release."
+msgstr "This package does not match the registered release."
+
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Turn off heating and let the printer cool before updating."
+
+msgid "USB Update"
+msgstr "USB Update"
+
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Unsupported update status; update the screen and helper together"
+
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Update service timed out; refresh the status before trying again"
+
+msgid "Firmware"
+msgstr "Firmware"
+
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate could not be started. Check the engine installation."
+
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate rejected this package. Check its signature, script protocol and files."
+
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Package verification timed out. Check the storage device and retry."
+
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate reported an installation failure. Review the recovery status."
+
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "The update timed out. Keep the printer out of service until recovery is complete."
+
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Update progress could not be confirmed. Review the recovery status before retrying."
+
+msgid "This package requires a different update format or script protocol."
+msgstr "This package requires a different update format or script protocol."
+
+msgid "This package requires manual recovery. Contact service support."
+msgstr "This package requires manual recovery. Contact service support."
+
+msgid "The recovery script failed. Service assistance is required."
+msgstr "The recovery script failed. Service assistance is required."
+
+msgid "This screen update package has no valid recovery script."
+msgstr "This screen update package has no valid recovery script."
+
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "This update task uses an unsupported engine. Contact service support."
+
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Offline update service could not start; install the helper and check its authorization"
+
+msgid "This screen release is missing offline update resources."
+msgstr "This screen release is missing offline update resources."
+
+msgid "The bundled offline update resources failed verification."
+msgstr "The bundled offline update resources failed verification."
+
+msgid "This screen release is missing the update verification key."
+msgstr "This screen release is missing the update verification key."
+
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "This screen release has no update runtime for this CPU architecture."
+
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "The screen user needs passwordless permission to prepare offline updates."
+
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Offline update preparation could not finish. Check the screen installation and permissions."
+
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Offline update preparation timed out. The screen will retry."
+
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Offline update files or directories have unsafe ownership or permissions."
+
+msgid "Checking the signature and file integrity."
+msgstr "Checking the signature and file integrity."
+
+msgid "Choose an update package"
+msgstr "Choose an update package"
+
+#, python-format
+msgid "Component: %s"
+msgstr "Component: %s"
+
+msgid "Copying update package"
+msgstr "Copying update package"
+
+msgid "Could not read update status"
+msgstr "Could not read update status"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Do not turn off the printer. Firmware will be verified after writing."
+
+#, python-format
+msgid "Error code: %s"
+msgstr "Error code: %s"
+
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Insert a USB drive, then press Scan USB drive."
+
+msgid "Installing update"
+msgstr "Installing update"
+
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Keep the USB drive connected until copying finishes."
+
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Keep the printer powered on and press Recover update to continue."
+
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Keep the printer powered on while the updated programs are checked."
+
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Keep the printer powered on. The screen may restart."
+
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Looking for .mdu files on connected USB drives."
+
+msgid "No update package found"
+msgstr "No update package found"
+
+msgid "Open Details to check the cause before trying again."
+msgstr "Open Details to check the cause before trying again."
+
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+
+msgid "Please wait for the current task status."
+msgstr "Please wait for the current task status."
+
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Preparation is not complete. Press Refresh status to retry."
+
+msgid "Preparation on hold"
+msgstr "Preparation on hold"
+
+msgid "Preparing USB update"
+msgstr "Preparing USB update"
+
+msgid "Press Refresh status to retry."
+msgstr "Press Refresh status to retry."
+
+msgid "Reading update status"
+msgstr "Reading update status"
+
+msgid "Ready to install"
+msgstr "Ready to install"
+
+msgid "Recover update"
+msgstr "Recover update"
+
+msgid "Recovery required"
+msgstr "Recovery required"
+
+msgid "Refresh status"
+msgstr "Refresh status"
+
+msgid "Scan again to choose another update package."
+msgstr "Scan again to choose another update package."
+
+msgid "Scanning USB drives"
+msgstr "Scanning USB drives"
+
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Select a file to copy it to the printer and verify it."
+
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Signature and files verified. System and board checks run after confirmation."
+
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "The screen is preparing this feature automatically. Please wait."
+
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "The screen will retry when the printer and existing update tasks are ready."
+
+msgid "The update has been verified. You can use the printer."
+msgstr "The update has been verified. You can use the printer."
+
+msgid "USB update unavailable"
+msgstr "USB update unavailable"
+
+msgid "Update cancelled"
+msgstr "Update cancelled"
+
+msgid "Update complete"
+msgstr "Update complete"
+
+msgid "Update from a USB drive"
+msgstr "Update from a USB drive"
+
+msgid "Update not completed"
+msgstr "Update not completed"
+
+msgid "Updating firmware"
+msgstr "Updating firmware"
+
+msgid "Verifying the result"
+msgstr "Verifying the result"
+
+msgid "Verifying update package"
+msgstr "Verifying update package"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "This update cannot be cancelled in its current state. Refresh the status."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Installation has finished. Recover the update to finish saving its result."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."

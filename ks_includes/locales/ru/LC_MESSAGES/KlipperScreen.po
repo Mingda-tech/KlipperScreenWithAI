@@ -500,8 +500,6 @@ msgid "Package will be updated"
 
 msgstr "Пакет будет обновлен"
 
-
-
 msgid "Part Fan"
 msgstr "Вентилятор обдува детали"
 
@@ -777,16 +775,12 @@ msgid "commit"
 
 msgstr "изменение"
 
-
-
 msgid "dBm"
 msgstr "дБм"
 
 msgid "hour"
 
 msgstr "час"
-
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "макросы, использующие rename_existing, скрыты"
@@ -797,8 +791,6 @@ msgstr "макросы с именем, начинающиеся с '_', скр�
 msgid "minute"
 
 msgstr "минута"
-
-
 
 msgid "mm"
 msgstr "мм"
@@ -1917,7 +1909,6 @@ msgstr "Калибровочная камера не найдена."
 msgid "No camera URL available."
 msgstr "URL камеры недоступен."
 
-
 msgid "User Manual"
 msgstr "Руководство пользователя"
 
@@ -1960,10 +1951,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Опасность: низкий уровень воды в системе водяного охлаждения!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Откройте верхнюю крышку принтера, затем с помощью кусачек перережьте кабельные стяжки внутри принтера."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Нажмите кнопку подъёма оси Z, чтобы поднять ось Z, затем извлеките пенопластовые прокладки и ящик с инструментами, расположенные в нижней части корпуса принтера."
@@ -2144,3 +2133,516 @@ msgstr "Устройство заблокировано"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Этот принтер заблокирован администратором.\nОбратитесь к администратору."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 минута"
+
+msgid "15 minutes"
+msgstr "15 минут"
+
+msgid "2 minutes"
+msgstr "2 минуты"
+
+msgid "30 minutes"
+msgstr "30 минут"
+
+msgid "4-6 digit PIN"
+msgstr "ПИН-код из 4–6 цифр"
+
+msgid "5 minutes"
+msgstr "5 минут"
+
+msgid "60 minutes"
+msgstr "60 минут"
+
+msgid "Automatic screen lock"
+msgstr "Автоматическая блокировка экрана"
+
+msgid "Backspace"
+msgstr "Удалить символ"
+
+msgid "Change PIN"
+msgstr "Изменить ПИН-код"
+
+msgid "Disable PIN lock"
+msgstr "Отключить блокировку по ПИН-коду"
+
+msgid "Emergency Stop"
+msgstr "Аварийная остановка"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Не удалось отправить запрос на аварийную остановку. Проверьте соединение и повторите попытку."
+
+msgid "Emergency stop request sent."
+msgstr "Запрос на аварийную остановку отправлен."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Введите новый ПИН-код из 4–6 цифр."
+
+msgid "Enter current PIN."
+msgstr "Введите текущий ПИН-код."
+
+msgid "Enter the new PIN again."
+msgstr "Введите новый ПИН-код ещё раз."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Для разблокировки введите свой ПИН-код из 4–6 цифр."
+
+msgid "Incorrect PIN."
+msgstr "Неверный ПИН-код."
+
+msgid "Lock Screen"
+msgstr "Заблокировать экран"
+
+msgid "Lock now"
+msgstr "Заблокировать сейчас"
+
+msgid "Lock settings saved."
+msgstr "Настройки блокировки сохранены."
+
+msgid "PIN"
+msgstr "ПИН-код"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "Конфигурация ПИН-кода недействительна. Обратитесь к администратору для её сброса."
+
+msgid "PIN lock disabled."
+msgstr "Блокировка по ПИН-коду отключена."
+
+msgid "PIN lock enabled."
+msgstr "Блокировка по ПИН-коду включена."
+
+msgid "PIN settings changed. Start again."
+msgstr "Настройки ПИН-кода изменились. Начните заново."
+
+msgid "PINs do not match. Try again."
+msgstr "ПИН-коды не совпадают. Повторите попытку."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Принтер не в сети. Не удалось отправить запрос на аварийную остановку."
+
+msgid "Saving PIN..."
+msgstr "Сохранение ПИН-кода..."
+
+msgid "Screen Lock"
+msgstr "Блокировка экрана"
+
+msgid "Screen locked"
+msgstr "Экран заблокирован"
+
+msgid "Set PIN"
+msgstr "Задать ПИН-код"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Повторите попытку через %d сек."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Не удалось сохранить настройки блокировки. Проверьте права доступа к конфигурации и повторите попытку."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "Не удалось проверить ПИН-код. Повторите попытку."
+
+msgid "Unlock"
+msgstr "Разблокировать"
+
+msgid "Verifying PIN..."
+msgstr "Проверка ПИН-кода..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Если задан ПИН-код, экран блокируется при каждом запуске."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Печать продолжается, пока экран заблокирован."
+
+msgid "Lock after inactivity."
+msgstr "Блокировать при бездействии."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Шаг %(current)d из %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Есть незавершённое обновление. Обновите статус, чтобы продолжить."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Выполняется другое обновление. Дождитесь его завершения."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Проверка подписи и целостности файлов."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Выберите пакет обновления"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Компонент: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Изменения конфигурации"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Копирование с USB-накопителя не завершено."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Копирование пакета обновления"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Не удалось прочитать статус обновления"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Подробности"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Не выключайте принтер. После записи прошивка будет проверена."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Код ошибки: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Перед обновлением завершите печать, приостановленное задание или калибровку."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Прошивка"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Вставьте USB-накопитель и нажмите «Сканировать USB»."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Установить это обновление? Программы и прошивки, указанные в пакете, будут обновлены. Не выключайте принтер."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Установить обновление"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Установка более старой версии запрещена."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Установка обновления"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Не отключайте USB-накопитель до завершения копирования."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Не выключайте принтер и нажмите «Восстановить обновление», чтобы продолжить."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Не выключайте принтер, пока проверяются обновлённые программы."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Не выключайте принтер. Экран может перезапуститься."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Поиск файлов .mdu на подключённых USB-накопителях."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Пакет обновления не найден"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "У файлов или каталогов автономного обновления небезопасные права доступа либо владелец."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Не удалось подготовить автономное обновление. Проверьте установку программы экрана и права доступа."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Время подготовки автономного обновления истекло. Экран повторит попытку."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Не удалось запустить службу автономного обновления. Установите вспомогательную программу и проверьте её права запуска."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Сбой службы автономного обновления. Обновите статус."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Служба автономного обновления вернула неверный ответ. Проверьте её установку."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Поддержка автономного обновления не установлена или не запускается."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Перед повторной попыткой откройте подробности и проверьте причину."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Время проверки пакета истекло. Проверьте накопитель и повторите попытку."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Поместите файл .mdu в корневой каталог USB-накопителя или папку MINGDA-Update и повторите сканирование."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Дождитесь чтения статуса текущего задания."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Подготовка не завершена. Нажмите «Обновить статус», чтобы повторить попытку."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Подготовка ожидает"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Подготовка обновления с USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Нажмите «Обновить статус», чтобы повторить попытку."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Программы"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Чтение статуса обновления"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Пакет обновления проверен"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Восстановить прерванное обновление? Не выключайте принтер до завершения восстановления."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Восстановить обновление"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Требуется восстановление"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Обновить статус"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Выпуск: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "Не удалось запустить SWUpdate. Проверьте установку механизма обновления."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate отклонил пакет. Проверьте подпись, протокол скрипта и файлы."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate сообщил об ошибке установки. Проверьте статус восстановления."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Сканировать USB"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Повторите сканирование, чтобы выбрать другой пакет обновления."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Сканирование USB-накопителей"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Выберите файл для копирования на принтер и проверки."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Подпись и файлы проверены. Проверка системы и плат начнётся после подтверждения."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Механизм SWUpdate несовместим или изменён. Переустановите проверенный механизм."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "USB-накопитель отключён до завершения копирования."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Пакет на USB-накопителе изменился. Повторите сканирование."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Не удалось проверить встроенные ресурсы автономного обновления."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Перед обновлением необходимо зарегистрировать установленную версию."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Состояние принтера изменилось после проверки. Подготовьте пакет заново."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Не удаётся подтвердить состояние принтера. Проверьте локальное соединение."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Сбой скрипта восстановления. Требуется помощь сервисной службы."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Экран автоматически подготавливает эту функцию. Подождите."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Пользователю программы экрана нужны права без пароля для подготовки автономных обновлений."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Экран повторит попытку, когда принтер и существующие задания обновления будут готовы."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Обновление проверено. Принтер можно использовать."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Процесс обновления остановился. Проверьте статус восстановления."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Время обновления истекло. Не используйте принтер до завершения восстановления."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Обновлённая программа экрана запустилась неправильно."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Недостаточно места во внутренней памяти для этого обновления."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Пакет не соответствует зарегистрированному выпуску."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Для пакета требуется другой формат обновления или протокол скрипта."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Для пакета требуется ручное восстановление. Обратитесь в сервисную службу."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "В этой версии экрана нет среды выполнения обновлений для данной архитектуры CPU."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "В этой версии экрана отсутствуют ресурсы автономного обновления."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "В этой версии экрана отсутствует ключ проверки обновлений."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Пакет обновления экрана не содержит подходящего скрипта восстановления."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Задание обновления использует неподдерживаемый механизм. Обратитесь в сервисную службу."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Перед обновлением выключите нагрев и дайте принтеру остыть."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "Обновление с USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "Обновление с USB недоступно"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Неподдерживаемый статус обновления. Обновите программу экрана и вспомогательную программу вместе."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Обновление отменено"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Обновление завершено"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Обновить с USB-накопителя"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Обновление не завершено"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Не удалось подтвердить ход обновления. Перед повторной попыткой проверьте статус восстановления."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Время ответа службы обновления истекло. Перед повторной попыткой обновите статус."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Обновление прошивки"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Проверка результата"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Проверка пакета обновления"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Обновление нельзя отменить в текущем состоянии. Обновите статус."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Установка завершена. Возобновите обновление, чтобы завершить сохранение результата."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Установленные изменения не отменены. Файлы восстановления сохранены. Проверьте принтер перед использованием."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Отменить неудачное обновление? Задача будет завершена без отмены установленных изменений. Файлы восстановления будут сохранены. Проверьте принтер перед использованием."

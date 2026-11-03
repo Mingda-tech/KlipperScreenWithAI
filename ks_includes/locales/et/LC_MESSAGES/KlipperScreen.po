@@ -63,7 +63,7 @@ msgid "Are you sure do you want to exclude the object?"
 msgstr "Kas olete kindel, et soovite objekti välistada?"
 
 msgid "Are you sure you want to run Emergency Stop?"
-msgstr "Kas olete kindel, et soovite käivitada hädapidurduse?"
+msgstr "Kas soovite kindlasti teha hädaseiskamise?"
 
 msgid "Are you sure you wish to cancel this print?"
 msgstr "Kas olete kindel, et soovite selle printimise tühistada?"
@@ -234,7 +234,7 @@ msgid "Elapsed:"
 msgstr "Möödunud:"
 
 msgid "Emergency Stop"
-msgstr "Hädapidur"
+msgstr "Hädaseiskamine"
 
 msgid "Enable screen power management"
 msgstr "Luba ekraani energiakontroll"
@@ -634,7 +634,6 @@ msgid "Package will be updated"
 
 msgstr "Pakett uuendatakse"
 
-
 msgid "Part Fan"
 msgstr "Osaventilaator"
 
@@ -952,11 +951,9 @@ msgid "commit"
 
 msgstr "toiming"
 
-
 msgid "day"
 
 msgstr "päev"
-
 
 msgid "g"
 msgstr "g"
@@ -964,7 +961,6 @@ msgstr "g"
 msgid "hour"
 
 msgstr "tund"
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "Makrod, mis kasutavad 'rename_existing' on peidetud"
@@ -975,7 +971,6 @@ msgstr "Makrod, mille nimi algab '_' on peidetud"
 msgid "minute"
 
 msgstr "minut"
-
 
 msgid "mm"
 msgstr "mm"
@@ -995,7 +990,6 @@ msgstr "s"
 msgid "second"
 
 msgstr "sekund"
-
 
 #~ msgid "Are you sure you want to stop the calibration?"
 #~ msgstr "Kas olete kindel, et soovite kalibreerimise peatada?"
@@ -1897,7 +1891,6 @@ msgstr "Kaamera URL pole saadaval."
 msgid "Need reboot, relaunch immediately?"
 msgstr "Vajalik on taaskäivitamine, kas käivitada kohe uuesti?"
 
-
 msgid "User Manual"
 msgstr "Kasutusjuhend"
 
@@ -1940,10 +1933,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Oht: vesijahutussüsteemi veetase on madal!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Avage masina ülemine kate ja lõigake seejärel lõiketangidega läbi masina sees olevad kaablivitsad."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Vajutage Z-telje tõstmise nuppu, et Z-telg üles tõsta, seejärel eemaldage masina korpuse alaosa ümber olev vahtpolster ja tööriistakast."
@@ -2124,3 +2115,519 @@ msgstr "Seade on lukustatud"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Administraator on selle printeri lukustanud.\nVõtke ühendust administraatoriga."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minut"
+
+msgid "15 minutes"
+msgstr "15 minutit"
+
+msgid "2 minutes"
+msgstr "2 minutit"
+
+msgid "30 minutes"
+msgstr "30 minutit"
+
+msgid "4-6 digit PIN"
+msgstr "4–6-kohaline PIN"
+
+msgid "5 minutes"
+msgstr "5 minutit"
+
+msgid "60 minutes"
+msgstr "60 minutit"
+
+msgid "Automatic screen lock"
+msgstr "Ekraani automaatne lukustamine"
+
+msgid "Backspace"
+msgstr "Kustuta märk"
+
+msgid "Change PIN"
+msgstr "Muuda PIN-i"
+
+msgid "Continue"
+msgstr "Jätka"
+
+msgid "Disable PIN lock"
+msgstr "Keela PIN-lukk"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Hädaseiskamise taotlust ei saanud saata. Kontrollige ühendust ja proovige uuesti."
+
+msgid "Emergency stop request sent."
+msgstr "Hädaseiskamise taotlus on saadetud."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Sisestage uus 4–6-kohaline PIN."
+
+msgid "Enter current PIN."
+msgstr "Sisestage praegune PIN."
+
+msgid "Enter the new PIN again."
+msgstr "Sisestage uus PIN uuesti."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Avamiseks sisestage oma 4–6-kohaline PIN."
+
+msgid "Incorrect PIN."
+msgstr "Vale PIN."
+
+msgid "Lock Screen"
+msgstr "Lukusta ekraan"
+
+msgid "Lock now"
+msgstr "Lukusta kohe"
+
+msgid "Lock settings saved."
+msgstr "Lukustuse seaded on salvestatud."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "PIN-i konfiguratsioon on vigane. Lähtestamiseks võtke ühendust administraatoriga."
+
+msgid "PIN lock disabled."
+msgstr "PIN-lukk on keelatud."
+
+msgid "PIN lock enabled."
+msgstr "PIN-lukk on lubatud."
+
+msgid "PIN settings changed. Start again."
+msgstr "PIN-i seaded on muutunud. Alustage uuesti."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN-id ei ühti. Proovige uuesti."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Printer on võrguühenduseta. Hädaseiskamise taotlust ei saanud saata."
+
+msgid "Saving PIN..."
+msgstr "PIN-i salvestamine..."
+
+msgid "Screen Lock"
+msgstr "Ekraanilukk"
+
+msgid "Screen locked"
+msgstr "Ekraan on lukustatud"
+
+msgid "Set PIN"
+msgstr "Määra PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Proovige uuesti %d sekundi pärast."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Lukustuse seadeid ei saa salvestada. Kontrollige konfiguratsiooni juurdepääsuõigusi ja proovige uuesti."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "PIN-i ei saa kontrollida. Proovige uuesti."
+
+msgid "Unlock"
+msgstr "Ava lukk"
+
+msgid "Verifying PIN..."
+msgstr "PIN-i kontrollimine..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Kui PIN on määratud, lukustub ekraan igal käivitamisel."
+
+#: ks_includes/widgets/lockscreen.py
+msgid "Printing continues while the screen is locked."
+msgstr "Printimine jätkub ka lukustatud ekraaniga."
+
+#: panels/lock_settings.py
+msgid "Lock after inactivity."
+msgstr "Lukusta tegevusetuse korral."
+
+#: panels/lock_settings.py
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Samm %(current)d / %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Leiti lõpetamata uuendus. Jätkamiseks värskenda olekut."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Teine uuendus on käimas. Oota selle lõppemiseni."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Kontrollitakse allkirja ja failide terviklust."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Vali uuenduspakett"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Komponent: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Seadistuse muudatused"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "USB-mäluseadmelt kopeerimine ei lõppenud."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Uuenduspaketi kopeerimine"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Uuenduse olekut ei saanud lugeda"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Üksikasjad"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Ära lülita printerit välja. Püsivara kontrollitakse pärast kirjutamist."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Veakood: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Uuendamise ajal ei tohi printer printida, olla pausil ega kalibreerida."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Püsivara"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Sisesta USB-mäluseade ja vajuta „Skanni USB-mäluseadet“."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Kas paigaldada see uuendus? Paketti kuuluvad programmid ja püsivara uuendatakse. Hoia printer sisselülitatuna."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Paigalda uuendus"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Vanema versiooni paigaldamine ei ole lubatud."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Uuenduse paigaldamine"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Hoia USB-mäluseade ühendatuna kuni kopeerimise lõpuni."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Hoia printer sisselülitatuna ja vajuta jätkamiseks „Taasta uuendus“."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Hoia printer sisselülitatuna, kuni uuendatud programme kontrollitakse."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Hoia printer sisselülitatuna. Ekraan võib taaskäivituda."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Ühendatud USB-mäluseadmetelt otsitakse .mdu-faile."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Uuenduspaketti ei leitud"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Võrguühenduseta uuenduse failidel või kaustadel on ebaturvaline omanik või õigused."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Võrguühenduseta uuenduse ettevalmistus ei lõppenud. Kontrolli ekraanitarkvara paigaldust ja õigusi."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Võrguühenduseta uuenduse ettevalmistus aegus. Ekraan proovib uuesti."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Võrguühenduseta uuenduse teenust ei saanud käivitada; paigalda abiprogramm ja kontrolli selle õigusi"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Võrguühenduseta uuenduse teenus nurjus; värskenda olekut"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Võrguühenduseta uuenduse teenus andis vigase vastuse; kontrolli selle paigaldust"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Võrguühenduseta uuendamise tugi puudub või ei käivitu"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Enne uut katset ava põhjuse kontrollimiseks „Üksikasjad“."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Paketi kontroll aegus. Kontrolli mäluseadet ja proovi uuesti."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Pane .mdu-fail USB-mäluseadme juurkausta või kausta MINGDA-Update ja skanni uuesti."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Oota praeguse ülesande oleku lugemist."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Ettevalmistus pole lõppenud. Uuesti proovimiseks vajuta „Värskenda olekut“."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Ettevalmistus ootel"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "USB-uuenduse ettevalmistamine"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Uuesti proovimiseks vajuta „Värskenda olekut“."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programmid"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Uuenduse oleku lugemine"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Paigaldamiseks valmis"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Kas taastada katkestatud uuendus? Hoia printer sisselülitatuna kuni taastamise lõpuni."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Taasta uuendus"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Taastamine vajalik"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Värskenda olekut"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Väljalase: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate ei käivitunud. Kontrolli uuendusmootori paigaldust."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate lükkas paketi tagasi. Kontrolli allkirja, skriptiprotokolli ja faile."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate teatas paigaldusveast. Kontrolli taastamise olekut."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Skanni USB-mäluseadet"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Teise uuenduspaketi valimiseks skanni uuesti."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "USB-mäluseadmete skannimine"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Vali printerisse kopeeritav ja kontrollitav fail."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Allkiri ja failid on kontrollitud. Süsteemi ja juhtplaate kontrollitakse pärast kinnitamist."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "SWUpdate'i mootor on ühildumatu või muutunud. Paigalda kontrollitud mootor uuesti."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "USB-mäluseade eemaldati enne kopeerimise lõppu."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "USB-mäluseadmel olev pakett on muutunud. Skanni seadet uuesti."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Kaasasolevad võrguühenduseta uuenduse ressursid ei läbinud kontrolli."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Enne uuendamist tuleb paigaldatud versioon registreerida."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Printer on pärast kontrollimist muutunud. Valmista pakett uuesti ette."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Printeri olekut ei saa kinnitada. Kontrolli kohalikku ühendust."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Taastamisskript nurjus. Vaja on hooldustoe abi."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Ekraan valmistab selle funktsiooni automaatselt ette. Palun oota."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Ekraani kasutaja vajab võrguühenduseta uuenduste ettevalmistamiseks paroolita õigusi."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Ekraan proovib uuesti, kui printer ja olemasolevad uuendusülesanded on valmis."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Uuendus on kontrollitud. Võid printerit kasutada."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Uuendusprotsess peatus. Kontrolli taastamise olekut."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Uuendus aegus. Ära kasuta printerit enne taastamise lõppu."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Uuendatud ekraanitarkvara ei käivitunud õigesti."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Selle uuenduse jaoks ei ole piisavalt sisemist salvestusruumi."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Pakett ei vasta registreeritud väljalaskele."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Pakett vajab teist uuendusvormingut või skriptiprotokolli."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Pakett vajab käsitsi taastamist. Võta ühendust hooldustoega."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Selle ekraanitarkvara väljalaskega pole selle CPU arhitektuuri uuenduskeskkonda kaasas."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Sellest ekraanitarkvara väljalaskest puuduvad võrguühenduseta uuenduse ressursid."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Sellest ekraanitarkvara väljalaskest puudub uuenduse kontrollvõti."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Ekraani uuenduspaketil puudub kehtiv taastamisskript."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Uuendusülesanne kasutab toetamata mootorit. Võta ühendust hooldustoega."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Lülita kuumutus välja ja lase printeril enne uuendamist jahtuda."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB-uuendus"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB-uuendus pole saadaval"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Toetamata uuendusolek; uuenda ekraanitarkvara ja abiprogrammi koos"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Uuendus tühistatud"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Uuendus lõpetatud"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Uuenda USB-mäluseadmelt"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Uuendus ei lõppenud"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Uuenduse edenemist ei saanud kinnitada. Enne uut katset kontrolli taastamise olekut."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Uuendusteenus aegus; enne uut katset värskenda olekut"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Püsivara uuendamine"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Tulemuse kontrollimine"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Uuenduspaketi kontrollimine"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Praeguses olekus ei saa uuendust tühistada. Värskendage olekut."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Paigaldamine on lõpetatud. Jätkake uuenduse taastamist, et lõpetada tulemuse salvestamine."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Paigaldatud muudatusi ei võetud tagasi. Taastefailid säilitati. Kontrollige printerit enne kasutamist."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Kas tühistada ebaõnnestunud uuendus? Ülesanne lõpetatakse paigaldatud muudatusi tagasi võtmata. Taastefailid säilitatakse. Kontrollige printerit enne kasutamist."

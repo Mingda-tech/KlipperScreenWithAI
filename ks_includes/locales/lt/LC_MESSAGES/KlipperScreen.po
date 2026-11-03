@@ -1728,7 +1728,6 @@ msgstr "Kalibravimo kamera nerasta."
 msgid "No camera URL available."
 msgstr "Nėra pasiekiamo kameros URL."
 
-
 msgid "User Manual"
 msgstr "Naudotojo vadovas"
 
@@ -1771,10 +1770,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Pavojus: vandens aušinimo sistemoje žemas vandens lygis!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Atidarykite viršutinį įrenginio dangtį, tada žnyplėmis nukirpkite įrenginio viduje esančius kabelių dirželius."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Paspauskite Z ašies pakėlimo mygtuką, kad pakeltumėte Z ašį, tada išimkite putplasčio paminkštinimą ir įrankių dėžę, esančius aplink įrenginio korpuso apačią."
@@ -1955,3 +1952,519 @@ msgstr "Įrenginys užrakintas"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Šį spausdintuvą užrakino administratorius.\nKreipkitės į administratorių."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minutė"
+
+msgid "15 minutes"
+msgstr "15 minučių"
+
+msgid "2 minutes"
+msgstr "2 minutės"
+
+msgid "30 minutes"
+msgstr "30 minučių"
+
+msgid "4-6 digit PIN"
+msgstr "4–6 skaitmenų PIN"
+
+msgid "5 minutes"
+msgstr "5 minutės"
+
+msgid "60 minutes"
+msgstr "60 minučių"
+
+msgid "Automatic screen lock"
+msgstr "Automatinis ekrano užrakinimas"
+
+msgid "Backspace"
+msgstr "Ištrinti simbolį"
+
+msgid "Change PIN"
+msgstr "Keisti PIN"
+
+msgid "Continue"
+msgstr "Tęsti"
+
+msgid "Disable PIN lock"
+msgstr "Išjungti užraktą su PIN"
+
+msgid "Emergency Stop"
+msgstr "Avarinis sustabdymas"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Nepavyko išsiųsti avarinio sustabdymo užklausos. Patikrinkite ryšį ir bandykite dar kartą."
+
+msgid "Emergency stop request sent."
+msgstr "Avarinio sustabdymo užklausa išsiųsta."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Įveskite naują 4–6 skaitmenų PIN."
+
+msgid "Enter current PIN."
+msgstr "Įveskite dabartinį PIN."
+
+msgid "Enter the new PIN again."
+msgstr "Dar kartą įveskite naują PIN."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Norėdami atrakinti, įveskite savo 4–6 skaitmenų PIN."
+
+msgid "Incorrect PIN."
+msgstr "Neteisingas PIN."
+
+msgid "Lock Screen"
+msgstr "Užrakinti ekraną"
+
+msgid "Lock now"
+msgstr "Užrakinti dabar"
+
+msgid "Lock settings saved."
+msgstr "Užrakto nuostatos išsaugotos."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "PIN konfigūracija netinkama. Kreipkitės į administratorių, kad ją nustatytų iš naujo."
+
+msgid "PIN lock disabled."
+msgstr "Užraktas su PIN išjungtas."
+
+msgid "PIN lock enabled."
+msgstr "Užraktas su PIN įjungtas."
+
+msgid "PIN settings changed. Start again."
+msgstr "PIN nuostatos pasikeitė. Pradėkite iš naujo."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN nesutampa. Bandykite dar kartą."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Spausdintuvas neprisijungęs. Nepavyko išsiųsti avarinio sustabdymo užklausos."
+
+msgid "Saving PIN..."
+msgstr "Išsaugomas PIN..."
+
+msgid "Screen Lock"
+msgstr "Ekrano užraktas"
+
+msgid "Screen locked"
+msgstr "Ekranas užrakintas"
+
+msgid "Set PIN"
+msgstr "Nustatyti PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Bandykite dar kartą po %d sek."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Nepavyko išsaugoti užrakto nuostatų. Patikrinkite konfigūracijos prieigos teises ir bandykite dar kartą."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "Nepavyko patikrinti PIN. Bandykite dar kartą."
+
+msgid "Unlock"
+msgstr "Atrakinti"
+
+msgid "Verifying PIN..."
+msgstr "Tikrinamas PIN..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Nustačius PIN, ekranas užrakinamas kiekvieną kartą paleidžiant."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Spausdinimas tęsiamas ir užrakinus ekraną."
+
+msgid "Lock after inactivity."
+msgstr "Užrakinti po neveiklos laikotarpio."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "%(current)d žingsnis iš %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Yra neužbaigtas naujinimas. Atnaujinkite būseną, kad tęstumėte."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Vykdomas kitas naujinimas. Palaukite, kol jis bus baigtas."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Tikrinamas parašas ir failų vientisumas."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Pasirinkite naujinimo paketą"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Komponentas: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Konfigūracijos pakeitimai"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Kopijavimas iš USB laikmenos nebaigtas."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Kopijuojamas naujinimo paketas"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Nepavyko perskaityti naujinimo būsenos"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Išsamiau"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Neišjunkite spausdintuvo. Įrašius bus patikrinta mikroprograma."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Klaidos kodas: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Prieš naujindami užbaikite spausdinimą, pristabdytą darbą ar kalibravimą."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Mikroprograma"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Prijunkite USB laikmeną ir paspauskite „Ieškoti USB laikmenoje“."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Įdiegti šį naujinimą? Bus atnaujintos pakete nurodytos programos ir mikroprogramos. Neišjunkite spausdintuvo."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Įdiegti naujinimą"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Senesnės versijos įdiegti negalima."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Diegiamas naujinimas"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Neatjunkite USB laikmenos, kol kopijavimas nesibaigs."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Neišjunkite spausdintuvo ir paspauskite „Atkurti naujinimą“, kad tęstumėte."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Neišjunkite spausdintuvo, kol tikrinamos atnaujintos programos."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Neišjunkite spausdintuvo. Ekranas gali būti paleistas iš naujo."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Prijungtose USB laikmenose ieškoma .mdu failų."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Naujinimo paketas nerastas"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Nesaugi neprisijungus vykdomo naujinimo failų ar katalogų nuosavybė arba prieigos teisės."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Nepavyko paruošti naujinimo neprisijungus. Patikrinkite ekrano programos diegimą ir prieigos teises."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Naujinimo neprisijungus paruošimo laikas baigėsi. Ekranas bandys dar kartą."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Nepavyko paleisti naujinimo neprisijungus tarnybos. Įdiekite pagalbinę programą ir patikrinkite jos vykdymo teises."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Naujinimo neprisijungus tarnybos klaida. Atnaujinkite būseną."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Naujinimo neprisijungus tarnyba grąžino netinkamą atsakymą. Patikrinkite jos diegimą."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Naujinimo neprisijungus funkcija neįdiegta arba jos nepavyksta paleisti."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Prieš bandydami dar kartą atverkite išsamią informaciją ir patikrinkite priežastį."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Paketo tikrinimo laikas baigėsi. Patikrinkite laikmeną ir bandykite dar kartą."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Įdėkite .mdu failą į USB laikmenos šakninį katalogą arba MINGDA-Update aplanką ir ieškokite dar kartą."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Palaukite, kol bus perskaityta dabartinės užduoties būsena."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Paruošimas nebaigtas. Paspauskite „Atnaujinti būseną“, kad bandytumėte dar kartą."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Paruošimas pristabdytas"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Ruošiamas naujinimas iš USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Paspauskite „Atnaujinti būseną“, kad bandytumėte dar kartą."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programos"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Skaitoma naujinimo būsena"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Naujinimo paketas patikrintas"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Atkurti nutrauktą naujinimą? Neišjunkite spausdintuvo, kol atkūrimas nesibaigs."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Atkurti naujinimą"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Reikia atkurti"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Atnaujinti būseną"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Leidimas: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "Nepavyko paleisti SWUpdate. Patikrinkite naujinimo variklio diegimą."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate atmetė paketą. Patikrinkite jo parašą, scenarijaus protokolą ir failus."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate pranešė apie diegimo klaidą. Patikrinkite atkūrimo būseną."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Ieškoti USB laikmenoje"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Ieškokite dar kartą, kad pasirinktumėte kitą naujinimo paketą."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Ieškoma USB laikmenose"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Pasirinkite failą, kad jis būtų nukopijuotas į spausdintuvą ir patikrintas."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Parašas ir failai patikrinti. Sistema ir plokštės bus tikrinamos po patvirtinimo."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "SWUpdate variklis nesuderinamas arba pakeistas. Iš naujo įdiekite patikrintą variklį."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "USB laikmena atjungta dar nesibaigus kopijavimui."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "USB laikmenoje esantis paketas pasikeitė. Ieškokite laikmenoje dar kartą."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Nepavyko patikrinti pridėtų naujinimo neprisijungus išteklių."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Prieš naujinant reikia užregistruoti įdiegtą versiją."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Po patikrinimo spausdintuvo būsena pasikeitė. Paruoškite paketą dar kartą."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Nepavyksta nustatyti spausdintuvo būsenos. Patikrinkite vietinį ryšį."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Atkūrimo scenarijus nepavyko. Reikia techninės pagalbos."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Ekranas automatiškai ruošia šią funkciją. Palaukite."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Ekrano naudotojui reikia teisės be slaptažodžio paruošti naujinimus neprisijungus."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Ekranas bandys dar kartą, kai spausdintuvas ir esamos naujinimo užduotys bus paruošti."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Naujinimas patikrintas. Galite naudoti spausdintuvą."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Naujinimo procesas sustojo. Patikrinkite atkūrimo būseną."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Naujinimo laikas baigėsi. Nenaudokite spausdintuvo, kol atkūrimas nebus baigtas."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Atnaujinta ekrano programa nepasileido tinkamai."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Šiam naujinimui nepakanka vidinės atminties vietos."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Šis paketas neatitinka užregistruoto leidimo."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Šiam paketui reikia kito naujinimo formato arba scenarijaus protokolo."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Šį paketą reikia atkurti rankiniu būdu. Kreipkitės į techninę pagalbą."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Šiame ekrano leidime nėra šios CPU architektūros naujinimo vykdymo aplinkos."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Šiame ekrano leidime trūksta naujinimo neprisijungus išteklių."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Šiame ekrano leidime trūksta naujinimo patikros rakto."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Šis ekrano naujinimo paketas neturi tinkamo atkūrimo scenarijaus."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Ši naujinimo užduotis naudoja nepalaikomą variklį. Kreipkitės į techninę pagalbą."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Prieš naujindami išjunkite šildymą ir leiskite spausdintuvui atvėsti."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "Naujinimas iš USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "Naujinimas iš USB nepasiekiamas"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Nepalaikoma naujinimo būsena. Atnaujinkite ekrano ir pagalbinę programas kartu."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Naujinimas atšauktas"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Naujinimas baigtas"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Naujinti iš USB laikmenos"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Naujinimas nebaigtas"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Nepavyksta nustatyti naujinimo eigos. Prieš bandydami dar kartą patikrinkite atkūrimo būseną."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Naujinimo tarnybos atsakymo laikas baigėsi. Prieš bandydami dar kartą atnaujinkite būseną."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Naujinama mikroprograma"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Tikrinamas rezultatas"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Tikrinamas naujinimo paketas"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Dabartinės būsenos naujinimo atšaukti negalima. Atnaujinkite būseną."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Diegimas baigtas. Tęskite naujinimo atkūrimą, kad baigtumėte išsaugoti rezultatą."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Įdiegti pakeitimai neatšaukti. Atkūrimo failai išsaugoti. Prieš naudodami patikrinkite spausdintuvą."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Atšaukti šį nepavykusį naujinimą? Užduotis bus baigta neatšaukiant įdiegtų pakeitimų. Atkūrimo failai bus išsaugoti. Prieš naudodami patikrinkite spausdintuvą."

@@ -354,6 +354,8 @@ create_virtualenv
 create_policy
 fix_fbturbo
 add_desktop_file
+# KlipperScreen synchronizes its bundled offline runtime after startup.  This
+# also covers ordinary Moonraker Git updates, which do not run this installer.
 install_network_manager
 if [ -z "$START" ] || [ "$START" -eq 0 ]; then
     echo_ok "KlipperScreen was installed"

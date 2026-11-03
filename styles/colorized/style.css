@@ -17,6 +17,25 @@
 @define-color solarized-cyan #2aa198;
 @define-color solarized-green #859900;
 
+/* Keep shared surfaces and controls in the theme's Solarized palette. */
+@define-color bg @solarized-base03;
+@define-color text @solarized-base3;
+@define-color text-inv @solarized-base03;
+@define-color active @solarized-base02;
+@define-color lines @solarized-base01;
+@define-color echo @solarized-green;
+@define-color warning @solarized-yellow;
+@define-color error @solarized-red;
+
+/* Local lock surfaces use teal accents with readable text at every level. */
+@define-color lock-accent #4abfb4;
+@define-color lock-accent-text @solarized-base03;
+@define-color lock-surface @solarized-base02;
+@define-color lock-key #0b3943;
+@define-color lock-line #315660;
+@define-color lock-muted @solarized-base1;
+@define-color lock-caution-text @solarized-base3;
+
 * {
     color: @solarized-base3;
 }
@@ -128,7 +147,7 @@ menu {
 
 menuitem {
     background-color: @solarized-base03;
-    border-color: @solarized-base1
+    border-color: @solarized-base1;
 }
 
 trough {

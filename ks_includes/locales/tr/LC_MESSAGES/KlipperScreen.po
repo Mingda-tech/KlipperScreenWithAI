@@ -498,7 +498,6 @@ msgid "Package will be updated"
 
 msgstr "Paket yükseltilecek"
 
-
 msgid "Part Fan"
 msgstr "Parça Fan"
 
@@ -774,14 +773,12 @@ msgid "commit"
 
 msgstr "commit"
 
-
 msgid "dBm"
 msgstr "dBm"
 
 msgid "hour"
 
 msgstr "saat"
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "'rename_existing'i kullanan makrolar gizlendi"
@@ -792,7 +789,6 @@ msgstr "adı '_' ile başlayan makrolar gizlendi"
 msgid "minute"
 
 msgstr "dakika"
-
 
 msgid "mm"
 msgstr "mm"
@@ -1828,7 +1824,6 @@ msgstr "Kalibrasyon kamerası bulunamadı."
 msgid "No camera URL available."
 msgstr "Kullanılabilir kamera URL'si yok."
 
-
 msgid "User Manual"
 msgstr "Kullanıcı Kılavuzu"
 
@@ -1871,10 +1866,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Tehlike: Su soğutma sisteminde su seviyesi düşük!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Makinenin üst kapağını açın, ardından makinenin içindeki kablo bağlarını kesmek için yan keski kullanın."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Z eksenini yükseltmek için Z ekseni kaldırma düğmesine basın, ardından makine kasasının alt kısmının çevresindeki köpük dolguyu ve alet kutusunu çıkarın."
@@ -2055,3 +2048,516 @@ msgstr "Cihaz kilitlendi"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Bu yazıcı bir yönetici tarafından kilitlendi.\nLütfen yöneticiyle iletişime geçin."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 dakika"
+
+msgid "15 minutes"
+msgstr "15 dakika"
+
+msgid "2 minutes"
+msgstr "2 dakika"
+
+msgid "30 minutes"
+msgstr "30 dakika"
+
+msgid "4-6 digit PIN"
+msgstr "4-6 haneli PIN"
+
+msgid "5 minutes"
+msgstr "5 dakika"
+
+msgid "60 minutes"
+msgstr "60 dakika"
+
+msgid "Automatic screen lock"
+msgstr "Otomatik ekran kilidi"
+
+msgid "Backspace"
+msgstr "Son haneyi sil"
+
+msgid "Change PIN"
+msgstr "PIN'i değiştir"
+
+msgid "Disable PIN lock"
+msgstr "PIN kilidini devre dışı bırak"
+
+msgid "Emergency Stop"
+msgstr "Acil durdurma"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Acil durdurma isteği gönderilemedi. Bağlantıyı kontrol edip tekrar deneyin."
+
+msgid "Emergency stop request sent."
+msgstr "Acil durdurma isteği gönderildi."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "4-6 haneli yeni bir PIN girin."
+
+msgid "Enter current PIN."
+msgstr "Mevcut PIN'i girin."
+
+msgid "Enter the new PIN again."
+msgstr "Yeni PIN'i tekrar girin."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Kilidi açmak için 4-6 haneli PIN'inizi girin."
+
+msgid "Incorrect PIN."
+msgstr "Yanlış PIN."
+
+msgid "Lock Screen"
+msgstr "Ekranı kilitle"
+
+msgid "Lock now"
+msgstr "Şimdi kilitle"
+
+msgid "Lock settings saved."
+msgstr "Kilit ayarları kaydedildi."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "PIN yapılandırması geçersiz. Sıfırlamak için yöneticiyle iletişime geçin."
+
+msgid "PIN lock disabled."
+msgstr "PIN kilidi devre dışı."
+
+msgid "PIN lock enabled."
+msgstr "PIN kilidi etkin."
+
+msgid "PIN settings changed. Start again."
+msgstr "PIN ayarları değişti. Baştan başlayın."
+
+msgid "PINs do not match. Try again."
+msgstr "PIN'ler eşleşmiyor. Tekrar deneyin."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Yazıcı çevrimdışı. Acil durdurma isteği gönderilemedi."
+
+msgid "Saving PIN..."
+msgstr "PIN kaydediliyor..."
+
+msgid "Screen Lock"
+msgstr "Ekran kilidi"
+
+msgid "Screen locked"
+msgstr "Ekran kilitli"
+
+msgid "Set PIN"
+msgstr "PIN belirle"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "%d saniye sonra tekrar deneyin."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Kilit ayarları kaydedilemedi. Yapılandırma izinlerini kontrol edip tekrar deneyin."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "PIN doğrulanamadı. Tekrar deneyin."
+
+msgid "Unlock"
+msgstr "Kilidi aç"
+
+msgid "Verifying PIN..."
+msgstr "PIN doğrulanıyor..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "PIN ayarlandığında ekran her açılışta kilitlenir."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Ekran kilitliyken yazdırma devam eder."
+
+msgid "Lock after inactivity."
+msgstr "İşlem yapılmadığında kilitle."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Adım %(current)d / %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Tamamlanmamış bir güncelleme var. Devam etmek için durumu yenileyin."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Başka bir güncelleme çalışıyor. Tamamlanmasını bekleyin."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "İmza ve dosya bütünlüğü kontrol ediliyor."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Bir güncelleme paketi seçin"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Bileşen: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Yapılandırma değişiklikleri"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "USB sürücüsünden kopyalama tamamlanmadı."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Güncelleme paketi kopyalanıyor"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Güncelleme durumu okunamadı"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Yazıcıyı kapatmayın. Ürün yazılımı, yazma işleminden sonra doğrulanacaktır."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Hata kodu: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Güncellemeden önce yazdırmayı, duraklatılmış işi veya kalibrasyonu tamamlayın."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Ürün yazılımı"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Bir USB sürücüsü takın, ardından USB sürücüsünü tara düğmesine basın."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Bu güncelleme yüklensin mi? Pakette listelenen programlar ve ürün yazılımı güncellenecek. Yazıcıyı açık tutun."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Güncellemeyi yükle"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Daha eski bir sürümün yüklenmesine izin verilmiyor."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Güncelleme yükleniyor"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Kopyalama bitene kadar USB sürücüsünü bağlı tutun."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Yazıcıyı açık tutun ve devam etmek için Güncellemeyi kurtar düğmesine basın."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Güncellenen programlar kontrol edilirken yazıcıyı açık tutun."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Yazıcıyı açık tutun. Ekran yeniden başlayabilir."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Bağlı USB sürücülerinde .mdu dosyaları aranıyor."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Güncelleme paketi bulunamadı"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Çevrimdışı güncelleme dosya veya dizinlerinin sahiplik ya da erişim izinleri güvenli değil."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Çevrimdışı güncelleme hazırlığı tamamlanamadı. Ekran programının kurulumunu ve izinlerini kontrol edin."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Çevrimdışı güncelleme hazırlığı zaman aşımına uğradı. Ekran yeniden deneyecek."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Çevrimdışı güncelleme hizmeti başlatılamadı. Yardımcı programı yükleyin ve çalıştırma izinlerini kontrol edin."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Çevrimdışı güncelleme hizmeti başarısız oldu. Durumu yenileyin."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Çevrimdışı güncelleme hizmeti geçersiz bir yanıt döndürdü. Kurulumunu kontrol edin."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Çevrimdışı güncelleme desteği yüklü değil veya başlatılamıyor."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Yeniden denemeden önce Ayrıntılar bölümünden nedeni kontrol edin."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Paket doğrulaması zaman aşımına uğradı. Depolama aygıtını kontrol edip yeniden deneyin."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr ".mdu dosyasını USB sürücüsünün kök dizinine veya MINGDA-Update klasörüne koyup yeniden tarayın."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Geçerli işin durumunun okunmasını bekleyin."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Hazırlık tamamlanmadı. Yeniden denemek için Durumu yenile düğmesine basın."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Hazırlık beklemede"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "USB güncellemesi hazırlanıyor"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Yeniden denemek için Durumu yenile düğmesine basın."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programlar"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Güncelleme durumu okunuyor"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Güncelleme paketi doğrulandı"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Kesilen güncelleme kurtarılsın mı? Kurtarma tamamlanana kadar yazıcıyı açık tutun."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Güncellemeyi kurtar"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Kurtarma gerekli"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Durumu yenile"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Sürüm: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate başlatılamadı. Güncelleme motorunun kurulumunu kontrol edin."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate bu paketi reddetti. İmzayı, betik protokolünü ve dosyaları kontrol edin."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate bir kurulum hatası bildirdi. Kurtarma durumunu inceleyin."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "USB sürücüsünü tara"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Başka bir güncelleme paketi seçmek için yeniden tarayın."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "USB sürücüleri taranıyor"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Dosyayı yazıcıya kopyalayıp doğrulamak için seçin."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "İmza ve dosyalar doğrulandı. Sistem ve kartlar onaydan sonra kontrol edilir."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "SWUpdate motoru uyumsuz veya değiştirilmiş. Doğrulanmış motoru yeniden yükleyin."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "Kopyalama tamamlanmadan USB sürücüsü çıkarıldı."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "USB sürücüsündeki paket değişti. Sürücüyü yeniden tarayın."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Paketle gelen çevrimdışı güncelleme kaynakları doğrulanamadı."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Güncellemeden önce kurulu sürüm kaydedilmelidir."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Doğrulamadan sonra yazıcının durumu değişti. Paketi yeniden hazırlayın."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Yazıcının durumu doğrulanamıyor. Yerel bağlantıyı kontrol edin."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Kurtarma betiği başarısız oldu. Servis desteği gerekiyor."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Ekran bu özelliği otomatik olarak hazırlıyor. Lütfen bekleyin."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Ekran kullanıcısının çevrimdışı güncellemeleri hazırlamak için parolasız yetkiye ihtiyacı var."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Yazıcı ve mevcut güncelleme işleri hazır olduğunda ekran yeniden deneyecek."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Güncelleme doğrulandı. Yazıcıyı kullanabilirsiniz."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Güncelleme işlemi durdu. Kurtarma durumunu inceleyin."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Güncelleme zaman aşımına uğradı. Kurtarma tamamlanana kadar yazıcıyı kullanmayın."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Güncellenen ekran programı düzgün başlamadı."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Bu güncelleme için yeterli dahili depolama alanı yok."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Bu paket kayıtlı sürümle eşleşmiyor."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Bu paket farklı bir güncelleme biçimi veya betik protokolü gerektiriyor."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Bu paket elle kurtarma gerektiriyor. Servis desteğiyle iletişime geçin."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Bu ekran sürümünde bu CPU mimarisi için güncelleme çalışma ortamı yok."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Bu ekran sürümünde çevrimdışı güncelleme kaynakları eksik."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Bu ekran sürümünde güncelleme doğrulama anahtarı eksik."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Bu ekran güncelleme paketinde geçerli bir kurtarma betiği yok."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Bu güncelleme işi desteklenmeyen bir motor kullanıyor. Servis desteğiyle iletişime geçin."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Güncellemeden önce ısıtmayı kapatın ve yazıcının soğumasını bekleyin."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB güncellemesi"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB güncellemesi kullanılamıyor"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Desteklenmeyen güncelleme durumu. Ekran ve yardımcı programı birlikte güncelleyin."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Güncelleme iptal edildi"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Güncelleme tamamlandı"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "USB sürücüsünden güncelle"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Güncelleme tamamlanmadı"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Güncelleme ilerlemesi doğrulanamadı. Yeniden denemeden önce kurtarma durumunu kontrol edin."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Güncelleme hizmeti zaman aşımına uğradı. Yeniden denemeden önce durumu yenileyin."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Ürün yazılımı güncelleniyor"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Sonuç doğrulanıyor"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Güncelleme paketi doğrulanıyor"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Güncelleme mevcut durumda iptal edilemiyor. Durumu yenileyin."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Kurulum tamamlandı. Sonucu kaydetmeyi tamamlamak için güncellemeyi kurtarın."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Yüklenen değişiklikler geri alınmadı. Kurtarma dosyaları saklandı. Kullanmadan önce yazıcıyı kontrol edin."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Başarısız güncelleme iptal edilsin mi? Yüklenen değişiklikler geri alınmadan görev sonlandırılır. Kurtarma dosyaları saklanır. Kullanmadan önce yazıcıyı kontrol edin."

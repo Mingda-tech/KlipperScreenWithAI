@@ -501,7 +501,6 @@ msgid "Package will be updated"
 
 msgstr "Paket wird aktualisiert"
 
-
 msgid "Part Fan"
 msgstr "Bauteil Lüfter"
 
@@ -779,14 +778,12 @@ msgid "commit"
 
 msgstr "Änderung"
 
-
 msgid "dBm"
 msgstr "dBm"
 
 msgid "hour"
 
 msgstr "Stunde"
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "Makros, die 'rename_existing' verwenden, sind ausgeblendet"
@@ -797,7 +794,6 @@ msgstr "Makros mit einem Namen, der mit '_' beginnt, sind ausgeblendet"
 msgid "minute"
 
 msgstr "Minute"
-
 
 msgid "mm"
 msgstr "mm"
@@ -1555,6 +1551,7 @@ msgstr "Fortsetzungswerkzeug:%s Pausengrund:%s"
 
 msgid "Copy Print"
 msgstr "Kopieren drucken"
+
 msgid "Mirror Print"
 msgstr "Spiegeldruck"
 
@@ -1895,7 +1892,6 @@ msgstr "Keine Kalibrierungskamera gefunden."
 msgid "No camera URL available."
 msgstr "Keine Kamera-URL verfügbar."
 
-
 msgid "User Manual"
 msgstr "Benutzerhandbuch"
 
@@ -1938,10 +1934,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Gefahr: Niedriger Wasserstand im Wasserkühlsystem!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Öffnen Sie die obere Abdeckung des Geräts und durchtrennen Sie anschließend mit einem Seitenschneider die Kabelbinder im Inneren des Geräts."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Drücken Sie die Taste zum Anheben der Z-Achse, um die Z-Achse anzuheben. Entfernen Sie anschließend die Schaumstoffpolsterung und den Werkzeugkasten im unteren Bereich des Gerätegehäuses."
@@ -2122,3 +2116,519 @@ msgstr "Gerät gesperrt"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Dieser Drucker wurde von einem Administrator gesperrt.\nBitte wenden Sie sich an den Administrator."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 Minute"
+
+msgid "15 minutes"
+msgstr "15 Minuten"
+
+msgid "2 minutes"
+msgstr "2 Minuten"
+
+msgid "30 minutes"
+msgstr "30 Minuten"
+
+msgid "4-6 digit PIN"
+msgstr "4- bis 6-stellige PIN"
+
+msgid "5 minutes"
+msgstr "5 Minuten"
+
+msgid "60 minutes"
+msgstr "60 Minuten"
+
+msgid "Automatic screen lock"
+msgstr "Automatische Bildschirmsperre"
+
+msgid "Backspace"
+msgstr "Letzte Ziffer löschen"
+
+msgid "Change PIN"
+msgstr "PIN ändern"
+
+msgid "Disable PIN lock"
+msgstr "PIN-Sperre deaktivieren"
+
+msgid "Emergency Stop"
+msgstr "Not-Aus"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Not-Aus konnte nicht gesendet werden. Prüfen Sie die Verbindung und versuchen Sie es erneut."
+
+msgid "Emergency stop request sent."
+msgstr "Not-Aus-Anforderung gesendet."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Geben Sie eine neue 4- bis 6-stellige PIN ein."
+
+msgid "Enter current PIN."
+msgstr "Geben Sie die aktuelle PIN ein."
+
+msgid "Enter the new PIN again."
+msgstr "Geben Sie die neue PIN erneut ein."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Geben Sie Ihre 4- bis 6-stellige PIN zum Entsperren ein."
+
+msgid "Incorrect PIN."
+msgstr "Falsche PIN."
+
+msgid "Lock Screen"
+msgstr "Bildschirm sperren"
+
+msgid "Lock now"
+msgstr "Jetzt sperren"
+
+msgid "Lock settings saved."
+msgstr "Sperreinstellungen gespeichert."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "Die PIN-Konfiguration ist ungültig. Wenden Sie sich zum Zurücksetzen an den Administrator."
+
+msgid "PIN lock disabled."
+msgstr "PIN-Sperre deaktiviert."
+
+msgid "PIN lock enabled."
+msgstr "PIN-Sperre aktiviert."
+
+msgid "PIN settings changed. Start again."
+msgstr "Die PIN-Einstellungen wurden geändert. Beginnen Sie erneut."
+
+msgid "PINs do not match. Try again."
+msgstr "Die PINs stimmen nicht überein. Versuchen Sie es erneut."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Der Drucker ist offline. Not-Aus konnte nicht gesendet werden."
+
+msgid "Saving PIN..."
+msgstr "PIN wird gespeichert..."
+
+msgid "Screen Lock"
+msgstr "Bildschirmsperre"
+
+msgid "Screen locked"
+msgstr "Bildschirm gesperrt"
+
+msgid "Set PIN"
+msgstr "PIN festlegen"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Versuchen Sie es in %d Sekunden erneut."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Die Sperreinstellungen konnten nicht gespeichert werden. Prüfen Sie die Zugriffsrechte der Konfigurationsdatei und versuchen Sie es erneut."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "Die PIN konnte nicht überprüft werden. Versuchen Sie es erneut."
+
+msgid "Unlock"
+msgstr "Entsperren"
+
+msgid "Verifying PIN..."
+msgstr "PIN wird überprüft..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Wenn eine PIN festgelegt ist, wird der Bildschirm bei jedem Start gesperrt."
+
+#: ks_includes/widgets/lockscreen.py
+msgid "Printing continues while the screen is locked."
+msgstr "Der Druck läuft bei gesperrtem Bildschirm weiter."
+
+#: panels/lock_settings.py
+msgid "Lock after inactivity."
+msgstr "Bei Inaktivität sperren."
+
+#: panels/lock_settings.py
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Schritt %(current)d von %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Es gibt ein unvollständiges Update. Aktualisieren Sie den Status, um fortzufahren."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Ein anderes Update läuft. Warten Sie, bis es abgeschlossen ist."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Signatur und Dateiintegrität werden geprüft."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Updatepaket auswählen"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Komponente: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Konfigurationsänderungen"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Das Kopieren vom USB-Laufwerk wurde nicht abgeschlossen."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Updatepaket wird kopiert"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Updatestatus konnte nicht gelesen werden"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Details"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Schalten Sie den Drucker nicht aus. Die Firmware wird nach dem Schreiben geprüft."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Fehlercode: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Vor dem Update dürfen weder Druck, Druckpause noch Kalibrierung aktiv sein."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Firmware"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Stecken Sie ein USB-Laufwerk ein und drücken Sie „USB-Laufwerk suchen“."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Dieses Update installieren? Die Programme und Firmware im Paket werden aktualisiert. Lassen Sie den Drucker eingeschaltet."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Update installieren"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Die Installation einer älteren Version ist nicht erlaubt."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Update wird installiert"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Lassen Sie das USB-Laufwerk angeschlossen, bis der Kopiervorgang abgeschlossen ist."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Lassen Sie den Drucker eingeschaltet und drücken Sie „Update wiederherstellen“, um fortzufahren."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Lassen Sie den Drucker eingeschaltet, während die aktualisierten Programme geprüft werden."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Lassen Sie den Drucker eingeschaltet. Der Bildschirm kann neu starten."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Auf angeschlossenen USB-Laufwerken wird nach .mdu-Dateien gesucht."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Kein Updatepaket gefunden"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Dateien oder Verzeichnisse des Offline-Updates haben unsichere Eigentümer oder Zugriffsrechte."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Die Vorbereitung des Offline-Updates konnte nicht abgeschlossen werden. Prüfen Sie Installation und Berechtigungen der Bildschirmsoftware."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Zeitüberschreitung bei der Vorbereitung des Offline-Updates. Der Bildschirm versucht es erneut."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Der Offline-Updatedienst konnte nicht starten; installieren Sie das Hilfsprogramm und prüfen Sie seine Berechtigungen"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Der Offline-Updatedienst ist fehlgeschlagen; aktualisieren Sie den Status"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Der Offline-Updatedienst hat eine ungültige Antwort geliefert; prüfen Sie seine Installation"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Die Offline-Updatefunktion ist nicht installiert oder kann nicht gestartet werden"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Öffnen Sie „Details“, um vor einem neuen Versuch die Ursache zu prüfen."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Zeitüberschreitung bei der Paketprüfung. Prüfen Sie den Datenträger und versuchen Sie es erneut."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Legen Sie eine .mdu-Datei im Hauptverzeichnis des USB-Laufwerks oder im Ordner MINGDA-Update ab und suchen Sie erneut."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Warten Sie auf den Status der aktuellen Aufgabe."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Die Vorbereitung ist nicht abgeschlossen. Drücken Sie „Status aktualisieren“, um es erneut zu versuchen."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Vorbereitung wartet"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "USB-Update wird vorbereitet"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Drücken Sie „Status aktualisieren“, um es erneut zu versuchen."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programme"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Updatestatus wird gelesen"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Bereit zur Installation"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Das unterbrochene Update wiederherstellen? Lassen Sie den Drucker bis zum Abschluss der Wiederherstellung eingeschaltet."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Update wiederherstellen"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Wiederherstellung erforderlich"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Status aktualisieren"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Version: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate konnte nicht gestartet werden. Prüfen Sie die Installation des Updatemoduls."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate hat dieses Paket abgelehnt. Prüfen Sie Signatur, Skriptprotokoll und Dateien."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate hat einen Installationsfehler gemeldet. Prüfen Sie den Wiederherstellungsstatus."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "USB-Laufwerk suchen"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Suchen Sie erneut, um ein anderes Updatepaket auszuwählen."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "USB-Laufwerke werden durchsucht"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Wählen Sie eine Datei aus, um sie auf den Drucker zu kopieren und zu prüfen."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Signatur und Dateien sind geprüft. System und Platinen werden nach der Bestätigung geprüft."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Das SWUpdate-Modul ist inkompatibel oder wurde verändert. Installieren Sie das geprüfte Modul erneut."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "Das USB-Laufwerk wurde vor Abschluss des Kopiervorgangs entfernt."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Das Paket auf dem USB-Laufwerk wurde verändert. Durchsuchen Sie das Laufwerk erneut."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Die mitgelieferten Offline-Updateressourcen haben die Prüfung nicht bestanden."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Die installierte Version muss vor dem Update registriert werden."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Der Drucker wurde nach der Prüfung verändert. Bereiten Sie das Paket erneut vor."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Der Druckerstatus kann nicht bestätigt werden. Prüfen Sie die lokale Verbindung."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Das Wiederherstellungsskript ist fehlgeschlagen. Unterstützung durch den Service ist erforderlich."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Der Bildschirm bereitet diese Funktion automatisch vor. Bitte warten."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Der Bildschirmbenutzer benötigt eine passwortlose Berechtigung zur Vorbereitung von Offline-Updates."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Der Bildschirm versucht es erneut, sobald Drucker und vorhandene Updateaufgaben bereit sind."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Das Update ist geprüft. Sie können den Drucker verwenden."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Der Updatevorgang wurde gestoppt. Prüfen Sie den Wiederherstellungsstatus."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Zeitüberschreitung beim Update. Verwenden Sie den Drucker erst nach abgeschlossener Wiederherstellung."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Die aktualisierte Bildschirmsoftware ist nicht korrekt gestartet."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Für dieses Update ist nicht genügend interner Speicherplatz vorhanden."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Dieses Paket entspricht nicht der registrierten Version."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Dieses Paket erfordert ein anderes Updateformat oder Skriptprotokoll."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Dieses Paket erfordert eine manuelle Wiederherstellung. Wenden Sie sich an den Service."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Diese Bildschirmversion enthält keine Updateumgebung für diese CPU-Architektur."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Dieser Bildschirmversion fehlen die Offline-Updateressourcen."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Dieser Bildschirmversion fehlt der Updateprüfschlüssel."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Dieses Bildschirm-Updatepaket enthält kein gültiges Wiederherstellungsskript."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Diese Updateaufgabe verwendet ein nicht unterstütztes Modul. Wenden Sie sich an den Service."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Schalten Sie die Heizung aus und lassen Sie den Drucker vor dem Update abkühlen."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB-Update"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB-Update nicht verfügbar"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Nicht unterstützter Updatestatus; aktualisieren Sie Bildschirmsoftware und Hilfsprogramm gemeinsam"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Update abgebrochen"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Update abgeschlossen"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Update von USB-Laufwerk"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Update nicht abgeschlossen"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Der Updatefortschritt konnte nicht bestätigt werden. Prüfen Sie vor einem neuen Versuch den Wiederherstellungsstatus."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Zeitüberschreitung beim Updatedienst; aktualisieren Sie vor einem neuen Versuch den Status"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Firmware wird aktualisiert"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Ergebnis wird geprüft"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Updatepaket wird geprüft"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Dieses Update kann im aktuellen Zustand nicht abgebrochen werden. Aktualisieren Sie den Status."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Die Installation ist abgeschlossen. Setzen Sie das Update fort, um das Ergebnis zu speichern."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Installierte Änderungen wurden nicht rückgängig gemacht. Wiederherstellungsdateien wurden aufbewahrt. Prüfen Sie den Drucker vor der Verwendung."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Dieses fehlgeschlagene Update abbrechen? Der Vorgang wird beendet, ohne installierte Änderungen rückgängig zu machen. Wiederherstellungsdateien bleiben erhalten. Prüfen Sie den Drucker vor der Verwendung."

@@ -29,6 +29,10 @@ from ks_includes.printer import Printer
 from ks_includes.widgets.keyboard import Keyboard
 from ks_includes.config import KlipperScreenConfig
 from ks_includes.device_lock import DeviceLockSocketClient, DeviceLockStateReader
+from ks_includes.screen_lock import ScreenLockPolicy, is_valid_pin_hash
+from ks_includes.widgets.lockscreen import LockScreen
+from ks_includes.offline_update_client import OfflineUpdateClient, needs_attention
+from ks_includes.offline_update_runtime import get_offline_update_runtime
 from ks_includes.ai_detection_result import (
     canonical_defect_type,
     current_auto_pause_fault,
@@ -154,6 +158,8 @@ class KlipperScreen(Gtk.Window):
         self._device_lock_ack_inflight = None
         self._device_lock_reader = DeviceLockStateReader()
         self._device_lock_client = DeviceLockSocketClient()
+        self.lock_screen_view = None
+        self.screen_lock_timer = None
         self.ai_detection_dialog = None
         self.ai_detection_last_signature = None
         self.ai_detection_status_request_pending = False
@@ -163,6 +169,11 @@ class KlipperScreen(Gtk.Window):
         configfile = os.path.normpath(os.path.expanduser(args.configfile))
 
         self._config = KlipperScreenConfig(configfile, self)
+        main_config = self._config.get_main_config()
+        self.screen_lock = ScreenLockPolicy(
+            main_config.get("screen_lock_pin_hash", "", raw=True),
+            main_config.get("screen_lock_timeout", "0"),
+        )
         self.lang_ltr = set_text_direction(self._config.get_main_config().get("language", None))
         self.env = Environment(extensions=["jinja2.ext.i18n"], autoescape=True)
         self.env.install_gettext_translations(self._config.get_lang())
@@ -206,7 +217,8 @@ class KlipperScreen(Gtk.Window):
         self.set_icon_from_file(os.path.join(klipperscreendir, "styles", "icon.svg"))
 
         self.base_panel = BasePanel(self, title="Base Panel")
-        self.add(self.base_panel.main_grid)
+        self.lock_screen_view = LockScreen(self)
+        self._refresh_root_content()
         self.show_all()
         if self.show_cursor:
             self.get_window().set_cursor(
@@ -221,6 +233,7 @@ class KlipperScreen(Gtk.Window):
         self.device_lock_poll_timer = GLib.timeout_add_seconds(
             1, self._poll_device_lock_state
         )
+        self.screen_lock_timer = GLib.timeout_add_seconds(1, self._check_screen_lock)
         if self._config.errors:
             self.show_error_modal("Invalid config file", self._config.get_errors())
             # Prevent this dialog from being destroyed
@@ -233,6 +246,198 @@ class KlipperScreen(Gtk.Window):
         self.klippy_config_path = None
         self.klippy_config = None
         self.is_show_manual = True
+        GLib.timeout_add_seconds(2, self._check_offline_update_status)
+
+    def _check_offline_update_status(self):
+        runtime = get_offline_update_runtime(self, GLib)
+        if not getattr(self, '_offline_update_startup_subscribed', False):
+            runtime.subscribe(self._offline_update_runtime_changed)
+            self._offline_update_startup_subscribed = True
+        runtime.ensure()
+        # Existing tasks take priority over synchronization.  Read their status
+        # while a runtime replacement is deferred; never resume a package here.
+        self._read_offline_update_status()
+        return False
+
+    def _offline_update_runtime_changed(self, state):
+        if state['runtimeState'] != 'CHECKING':
+            self._read_offline_update_status()
+
+    def _read_offline_update_status(self):
+        runtime = get_offline_update_runtime(self, GLib)
+        if not runtime.helper_available() or getattr(self, '_offline_update_status_inflight', False):
+            return
+        self._offline_update_status_inflight = True
+
+        def request():
+            try:
+                status = OfflineUpdateClient().request('status')
+            except Exception:
+                logging.info('Offline update status is unavailable at startup')
+                status = None
+            GLib.idle_add(self._offline_update_status_received, status)
+        threading.Thread(target=request, daemon=True).start()
+
+    def _offline_update_status_received(self, status):
+        self._offline_update_status_inflight = False
+        if status is not None:
+            self._show_offline_update_status(status)
+        return False
+
+    def _show_offline_update_status(self, status):
+        if needs_attention(status) and not self._usb_update_open():
+            self.show_panel('usb_update', _('USB Update'))
+        return False
+
+    def _usb_update_open(self):
+        return bool(self._cur_panels and self._cur_panels[-1] == 'usb_update')
+
+    def _restore_printer_state_after_usb(self):
+        self._usb_update_restore_queued = False
+        if (not (getattr(self, '_usb_update_state_deferred', False)
+                 or getattr(self, '_usb_update_startup_deferred', False)) or self._usb_update_open()):
+            return False
+        if not getattr(self, '_usb_update_state_deferred', False):
+            update = self.panels.get('usb_update')
+            if needs_attention(getattr(update, 'status', {})) or getattr(self.printer, 'busy', False):
+                return False
+        self._usb_update_state_deferred = False
+        self._usb_update_startup_deferred = False
+        if not self.printer or not self._cur_panels or self._cur_panels[-1] == 'printer_select':
+            return False
+        # Read the current printer, not the ready callback that was hidden by
+        # the update page. It may have disconnected or started printing since.
+        state = self.printer.state
+        if state == 'ready':
+            self.state_ready(wait=False, run_startup_actions=not self.printer.busy)
+            if not self.initialized:
+                self._usb_update_state_deferred = True
+        elif state == 'not ready' and not self.initialized:
+            self._usb_update_state_deferred = True
+        elif state in self.printer.state_callbacks:
+            if state in ('printing', 'paused') and self._cur_panels[-1] in ('job_status', 'extrude'):
+                return False
+            callback = self.printer.state_callbacks[state]
+            if callback is not None:
+                callback()
+        return False
+
+    def is_ui_locked(self):
+        return self.device_lock_active or self.screen_lock.locked
+
+    def _sync_dialog_visibility(self):
+        hidden = self.is_ui_locked() or self.screensaver is not None
+        for dialog in list(self.dialogs):
+            if hidden:
+                if dialog.get_visible():
+                    dialog._hidden_for_screen_overlay = True
+                dialog.hide()
+            elif getattr(dialog, "_hidden_for_screen_overlay", False):
+                dialog._hidden_for_screen_overlay = False
+                dialog.show()
+
+    def _refresh_root_content(self):
+        # Blanking can cover a local lock, but waking never clears that lock.
+        if self.device_lock_active:
+            target = self.device_lock_overlay
+        elif self.screensaver is not None:
+            target = self.screensaver
+        elif self.screen_lock.locked:
+            target = self.lock_screen_view
+        else:
+            target = self.base_panel.main_grid
+        if target is None:
+            return
+        current = self.get_child()
+        if current is not target:
+            if current is not None:
+                self.remove(current)
+            self.add(target)
+        target.show_all()
+        self.set_keep_above(self.is_ui_locked())
+        self._sync_dialog_visibility()
+
+    def lock_screen(self, widget=None, wake=True):
+        if not self.screen_lock.enabled or self.device_lock_active:
+            return False
+        self.screen_lock.lock()
+        self._cancel_pin_edit()
+        self.remove_keyboard()
+        self.close_popup_message()
+        self._dismiss_panel_popovers()
+        self.lock_screen_view.reset()
+        if wake:
+            self.close_screensaver()
+            self.wake_screen()
+        self._refresh_root_content()
+        logging.info("Local screen locked")
+        return False
+
+    def _cancel_pin_edit(self):
+        for panel in self.panels.values():
+            if hasattr(panel, "cancel_edit"):
+                panel.cancel_edit()
+
+    def _dismiss_panel_popovers(self):
+        # Popovers can have separate native surfaces, including on Wayland.
+        for panel in (self.base_panel, *self.panels.values()):
+            timeout = getattr(panel, "popover_timeout", None)
+            if timeout is not None:
+                GLib.source_remove(timeout)
+                panel.popover_timeout = None
+            for widget in getattr(panel, "labels", {}).values():
+                if isinstance(widget, Gtk.Popover):
+                    widget.popdown()
+
+    def unlock_screen(self):
+        if self.device_lock_active:
+            return False
+        self.screen_lock.unlock()
+        self.lock_screen_view.reset()
+        self._refresh_root_content()
+        self.reset_screensaver_timeout()
+        logging.info("Local screen unlocked")
+        return True
+
+    def set_screen_lock_config(self, pin_hash, timeout):
+        if self.is_ui_locked() or (pin_hash and not is_valid_pin_hash(pin_hash)):
+            return False
+        if timeout not in (0, 60, 120, 300, 900, 1800, 3600):
+            return False
+        if not pin_hash:
+            timeout = 0
+        config = self._config.get_main_config()
+        previous_hash = config.get("screen_lock_pin_hash", "", raw=True)
+        previous_timeout = config.get("screen_lock_timeout", "0")
+        self._config.set("main", "screen_lock_pin_hash", pin_hash)
+        self._config.set("main", "screen_lock_timeout", str(timeout))
+        if not self._config.save_user_config_options():
+            self._config.set("main", "screen_lock_pin_hash", previous_hash)
+            self._config.set("main", "screen_lock_timeout", previous_timeout)
+            return False
+        self.screen_lock.configure(pin_hash, timeout)
+        self.base_panel.show_screen_lock(self.screen_lock.enabled)
+        return True
+
+    def _check_screen_lock(self):
+        if not self.device_lock_active and self.screen_lock.should_autolock():
+            self.lock_screen(wake=False)
+        self.lock_screen_view.refresh()
+        self._sync_dialog_visibility()
+        return True
+
+    def _dispatch_gdk_event(self, event, *args):
+        try:
+            if event.type in (
+                Gdk.EventType.BUTTON_PRESS, Gdk.EventType.BUTTON_RELEASE,
+                Gdk.EventType.KEY_PRESS, Gdk.EventType.KEY_RELEASE,
+                Gdk.EventType.SCROLL, Gdk.EventType.MOTION_NOTIFY,
+                Gdk.EventType.TOUCH_BEGIN, Gdk.EventType.TOUCH_UPDATE,
+                Gdk.EventType.TOUCH_END,
+            ):
+                self.screen_lock.note_activity()
+        finally:
+            Gtk.main_do_event(event)
 
     def _poll_device_lock_state(self):
         try:
@@ -256,9 +461,7 @@ class KlipperScreen(Gtk.Window):
             self._acknowledge_device_lock_ui(state)
         except Exception as e:
             logging.warning(f"Unable to refresh administrative lock state: {e}")
-        if self.device_lock_active:
-            for dialog in list(self.dialogs):
-                dialog.hide()
+        self._sync_dialog_visibility()
         return True
 
     def _show_device_lock_overlay(self):
@@ -267,8 +470,10 @@ class KlipperScreen(Gtk.Window):
         if self.screensaver is not None:
             self.close_screensaver()
         self.device_lock_active = True
+        self._cancel_pin_edit()
         self.remove_keyboard()
         self.close_popup_message()
+        self._dismiss_panel_popovers()
         for dialog in list(self.dialogs):
             try:
                 dialog.destroy()
@@ -306,12 +511,9 @@ class KlipperScreen(Gtk.Window):
         content.pack_start(message, False, False, 0)
         event_box.add(content)
 
-        current = self.get_child()
-        if current is not None:
-            self.remove(current)
-        self.add(event_box)
         self.device_lock_overlay = event_box
-        self.set_keep_above(True)
+        self.lock_screen_view.reset()
+        self._refresh_root_content()
         self.fullscreen()
         self.wake_screen()
         event_box.show_all()
@@ -323,19 +525,14 @@ class KlipperScreen(Gtk.Window):
     def _hide_device_lock_overlay(self):
         if not self.device_lock_active and self.device_lock_overlay is None:
             return
-        overlay = self.device_lock_overlay
         self.device_lock_active = False
         self.device_lock_overlay = None
-        if overlay is not None and overlay.get_parent() is self:
-            self.remove(overlay)
-        if self.base_panel.main_grid.get_parent() is None:
-            self.add(self.base_panel.main_grid)
         for dialog in list(self.dialogs):
             if getattr(dialog, "_created_while_device_locked", False):
                 self.dialogs.remove(dialog)
                 dialog.destroy()
-        self.set_keep_above(False)
-        self.show_all()
+        self.screen_lock.note_activity()
+        self._refresh_root_content()
         self.reset_screensaver_timeout()
 
     @staticmethod
@@ -569,6 +766,9 @@ class KlipperScreen(Gtk.Window):
         return import_module(f"panels.{panel}")
 
     def show_panel(self, panel, title, remove_all=False, panel_name=None, preserve_dialogs=None, **kwargs):
+        if panel == "lock_screen":
+            self.lock_screen()
+            return
         if panel_name is None:
             panel_name = panel
         try:
@@ -600,7 +800,14 @@ class KlipperScreen(Gtk.Window):
             self.process_update("notify_busy", self.printer.busy)
         if hasattr(self.panels[panel], "activate"):
             self.panels[panel].activate()
+        self._refresh_root_content()
         self.show_all()
+        if (panel != 'usb_update' and not getattr(self, '_usb_update_restore_queued', False)
+                and (getattr(self, '_usb_update_state_deferred', False)
+                     or getattr(self, '_usb_update_startup_deferred', False))):
+            # Panel removal/stack updates must finish before navigation runs.
+            self._usb_update_restore_queued = True
+            GLib.idle_add(self._restore_printer_state_after_usb)
 
     def log_notification(self, message, level=0):
         time = datetime.now().strftime("%H:%M:%S")
@@ -611,9 +818,9 @@ class KlipperScreen(Gtk.Window):
         self.process_update("notify_log", log_entry)
 
     def show_popup_message(self, message, level=3):
-        if self.device_lock_active:
+        if self.is_ui_locked():
             self.log_notification(message, level)
-            logging.info("Suppressing popup while administratively locked")
+            logging.info("Suppressing popup while screen is locked")
             return False
         self.close_screensaver()
         if self.popup_message is not None:
@@ -668,9 +875,9 @@ class KlipperScreen(Gtk.Window):
 
     def show_error_modal(self, err, e=""):
         logging.error(f"Showing error modal: {err} {e}")
-        if self.device_lock_active:
+        if self.is_ui_locked():
             self.log_notification(f"{err}: {e}", level=3)
-            logging.info("Suppressing error modal while administratively locked")
+            logging.info("Suppressing error modal while screen is locked")
             return
 
         title = Gtk.Label()
@@ -836,11 +1043,13 @@ class KlipperScreen(Gtk.Window):
             return False
         logging.debug("Showing Screensaver")
         if self.screensaver is not None:
-            self.close_screensaver()
+            return False
         self.remove_keyboard()
         self.close_popup_message()
         for dialog in self.dialogs:
             logging.debug("Hiding dialog")
+            if dialog.get_visible():
+                dialog._hidden_for_screen_overlay = True
             dialog.hide()
 
         close = Gtk.Button()
@@ -851,13 +1060,11 @@ class KlipperScreen(Gtk.Window):
         box.pack_start(close, True, True, 0)
         box.set_halign(Gtk.Align.CENTER)
         box.get_style_context().add_class("screensaver")
-        self.remove(self.base_panel.main_grid)
-        self.add(box)
-
-        # Avoid leaving a cursor-handle
-        close.grab_focus()
         self.screensaver = box
-        self.screensaver.show_all()
+        self.lock_screen_view.reset()
+        self._refresh_root_content()
+        # Avoid leaving a cursor-handle.
+        close.grab_focus()
         self.power_devices(None, self._config.get_main_config().get("screen_off_devices", ""), on=False)
         if self.screensaver_timeout is not None:
             GLib.source_remove(self.screensaver_timeout)
@@ -868,18 +1075,15 @@ class KlipperScreen(Gtk.Window):
         if self.screensaver is None:
             return False
         logging.debug("Closing Screensaver")
-        self.remove(self.screensaver)
         self.screensaver = None
-        self.add(self.base_panel.main_grid)
+        self.lock_screen_view.reset()
+        self._refresh_root_content()
         if self.use_dpms:
             self.wake_screen()
         else:
             self.reset_screensaver_timeout()
-        for dialog in self.dialogs:
-            logging.info(f"Restoring Dialog {dialog}")
-            dialog.show()
-        self.show_all()
         self.power_devices(None, self._config.get_main_config().get("screen_on_devices", ""), on=True)
+        return False
 
     def check_dpms_state(self):
         if not self.use_dpms:
@@ -1158,10 +1362,13 @@ class KlipperScreen(Gtk.Window):
             self.ai_detection_dialog = None
         self.gtk.remove_dialog(dialog)
 
-    def state_ready(self, wait=True):
+    def state_ready(self, wait=True, run_startup_actions=True):
         self.manual_settings_print_active = False
         self._cancel_ai_detection_status_retry()
         self._close_ai_detection_dialog()
+        if self._usb_update_open():
+            self._usb_update_state_deferred = True
+            return
         # Do not return to main menu if completing a job, timeouts/user input will return
         if "job_status" in self._cur_panels and wait:
             return
@@ -1169,20 +1376,31 @@ class KlipperScreen(Gtk.Window):
             logging.debug("Printer not initialized yet")
             self.printer.state = "not ready"
             return
+        self._usb_update_state_deferred = False
+        self._usb_update_startup_deferred = False
         self.show_panel("main_menu", None, remove_all=True, items=self._config.get_menu_items("__main"))
+
+        self.load_klipper_config()
+        if self.klippy_config is not None and self.setup_init == 0:
+            self.setup_init = self.klippy_config.getint("Variables", "setup_step", fallback=0)
+
+        self.on_filament_box_power = self._config.get_main_config().getboolean("filament_box_power", fallback=False)
+        self.on_auto_extruder_switch = self._config.get_main_config().getboolean("auto_extruder_switch", fallback=False)
+        update = self.panels.get('usb_update')
+        if not run_startup_actions or needs_attention(getattr(update, 'status', {})):
+            # Leaving an unfinished update must not start heating/self-check
+            # or send startup macros while its worker is modifying programs.
+            self._usb_update_startup_deferred = True
+            return
 
         #bed mesh
         bm = self.printer.get_stat("bed_mesh")
-        if bm is not None: 
+        if bm is not None:
             pn = self.printer.get_stat("bed_mesh", "profile_name")
             ps = self.printer.get_stat("bed_mesh", "profiles")
             if pn == "" and 'default' in ps:
                 script = 'BED_MESH_PROFILE LOAD="default"'
                 self._ws.klippy.gcode_script(script)
-
-        self.load_klipper_config()
-        if self.klippy_config is not None and self.setup_init == 0:
-            self.setup_init = self.klippy_config.getint("Variables", "setup_step", fallback=0)
 
         if self.setup_init == 1:
             # Always show language selection first
@@ -1192,12 +1410,10 @@ class KlipperScreen(Gtk.Window):
             self.show_panel("self_check", _("Self-check"), remove_all=True)
         self.auto_check = False
 
-        self.on_filament_box_power = self._config.get_main_config().getboolean("filament_box_power", fallback=False)
         if self.on_filament_box_power and (self.printer is not None) and ('SET_FILAMENT_BOX_POWER' in self.printer.get_gcode_macros()):
             script  = 'SET_FILAMENT_BOX_POWER S=1'
             self._ws.klippy.gcode_script(script)        
 
-        self.on_auto_extruder_switch = self._config.get_main_config().getboolean("auto_extruder_switch", fallback=False)
         if self.on_auto_extruder_switch:
             script = 'ENABLE_AUTO_EXTRUDER_SWITCH'
             self._ws.klippy.gcode_script(script)
@@ -1283,6 +1499,8 @@ class KlipperScreen(Gtk.Window):
         return bool(self._cur_panels and self._cur_panels[-1] == "self_check")
 
     def _schedule_auto_update_reminder(self):
+        if self._usb_update_open():
+            return False
         if self._first_boot_setup_active():
             logging.info("Auto update reminder skipped: first-boot setup is active")
             return False
@@ -1327,6 +1545,8 @@ class KlipperScreen(Gtk.Window):
 
     def _auto_update_status_callback(self, response, method, params):
         self.auto_update_reminder_pending = False
+        if self._usb_update_open():
+            return
         if self._first_boot_setup_active():
             logging.info("Auto update reminder skipped: first-boot setup is active")
             return
@@ -1449,6 +1669,15 @@ class KlipperScreen(Gtk.Window):
         
         # 调用 set_language 更新手册语言
         self.set_language(lang)
+
+        # The persistent lock view is outside the panels rebuilt below.
+        # Invalidate verification callbacks before replacing its translated UI.
+        previous_lock = self.lock_screen_view
+        if previous_lock is not None:
+            previous_lock.reset()
+            self.lock_screen_view = LockScreen(self)
+            self._refresh_root_content()
+            previous_lock.destroy()
         
         if force_reload:
             self.reload_panels()
@@ -1625,6 +1854,11 @@ class KlipperScreen(Gtk.Window):
                 GLib.timeout_add(150, self.gtk.Button_busy, x, False)
 
     def printer_initializing(self, msg, remove=False):
+        if self._usb_update_open():
+            # Local installation and recovery remain visible while Moonraker
+            # or Klipper is restarting, and do not require their connection.
+            self._usb_update_state_deferred = True
+            return
         if 'splash_screen' not in self.panels or remove:
             self.show_panel("splash_screen", None, remove_all=True)
         self.panels['splash_screen'].update_text(msg)
@@ -1773,6 +2007,8 @@ class KlipperScreen(Gtk.Window):
         return False
 
     def show_keyboard(self, entry=None, event=None):
+        if self.is_ui_locked():
+            return
         if self.keyboard is not None:
             return
 
@@ -1830,6 +2066,16 @@ class KlipperScreen(Gtk.Window):
     def _key_press_event(self, widget, event):
         if self.device_lock_active:
             return True
+        if self.screensaver is not None:
+            self.close_screensaver()
+            return True
+        if self.screen_lock.locked:
+            self.lock_screen_view.handle_key(event)
+            return True
+        if self._cur_panels:
+            panel = self.panels.get(self._cur_panels[-1])
+            if hasattr(panel, "handle_key") and panel.handle_key(event):
+                return True
         keyval_name = Gdk.keyval_name(event.keyval)
         if keyval_name == "Escape":
             self._menu_go_back(home=True)
@@ -1946,6 +2192,7 @@ def main():
         logging.exception(f"Failed to initialize window\n{e}\n\n{traceback.format_exc()}")
         raise RuntimeError from e
     win.connect("destroy", Gtk.main_quit)
+    Gdk.event_handler_set(win._dispatch_gdk_event)
     win.show_all()
     Gtk.main()
 

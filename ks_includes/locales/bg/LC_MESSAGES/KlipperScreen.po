@@ -1301,7 +1301,6 @@ msgstr "Необходим е рестарт, да се рестартира л�
 msgid "Please wait for the camera's fill light to light up for 5 seconds before clicking 'Start'"
 msgstr "Моля, изчакайте светлината на камерата да светне за 5 секунди, преди да натиснете „Старт“"
 
-
 msgid "User Manual"
 msgstr "Ръководство за потребителя"
 
@@ -1347,10 +1346,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Опасност: Ниско ниво на водата в системата за водно охлаждане!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Отворете горния капак на машината, след което използвайте клещи резачки, за да прережете кабелните превръзки вътре в машината."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Натиснете бутона за повдигане на оста Z, за да повдигнете оста Z, след което отстранете дунапреновите уплътнения и кутията с инструменти около долната част на корпуса на машината."
@@ -1531,3 +1528,522 @@ msgstr "Устройството е заключено"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Този принтер е заключен от администратор.\nМоля, свържете се с администратора."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 минута"
+
+msgid "15 minutes"
+msgstr "15 минути"
+
+msgid "2 minutes"
+msgstr "2 минути"
+
+msgid "30 minutes"
+msgstr "30 минути"
+
+msgid "4-6 digit PIN"
+msgstr "ПИН от 4–6 цифри"
+
+msgid "5 minutes"
+msgstr "5 минути"
+
+msgid "60 minutes"
+msgstr "60 минути"
+
+msgid "Automatic screen lock"
+msgstr "Автоматично заключване на екрана"
+
+msgid "Backspace"
+msgstr "Изтриване назад"
+
+msgid "Change PIN"
+msgstr "Промяна на ПИН"
+
+msgid "Continue"
+msgstr "Продължи"
+
+msgid "Disable PIN lock"
+msgstr "Изключване на заключването с ПИН"
+
+msgid "Emergency Stop"
+msgstr "Аварийно спиране"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Заявката за аварийно спиране не можа да бъде изпратена. Проверете връзката и опитайте отново."
+
+msgid "Emergency stop request sent."
+msgstr "Заявката за аварийно спиране е изпратена."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Въведете нов ПИН от 4–6 цифри."
+
+msgid "Enter current PIN."
+msgstr "Въведете текущия ПИН."
+
+msgid "Enter the new PIN again."
+msgstr "Въведете новия ПИН отново."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Въведете своя ПИН от 4–6 цифри за отключване."
+
+msgid "Incorrect PIN."
+msgstr "Неправилен ПИН."
+
+msgid "Lock Screen"
+msgstr "Заключване на екрана"
+
+msgid "Lock now"
+msgstr "Заключи сега"
+
+msgid "Lock settings saved."
+msgstr "Настройките за заключване са запазени."
+
+msgid "PIN"
+msgstr "ПИН"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "Конфигурацията на ПИН е невалидна. Свържете се с администратора, за да я нулира."
+
+msgid "PIN lock disabled."
+msgstr "Заключването с ПИН е изключено."
+
+msgid "PIN lock enabled."
+msgstr "Заключването с ПИН е включено."
+
+msgid "PIN settings changed. Start again."
+msgstr "Настройките на ПИН са променени. Започнете отначало."
+
+msgid "PINs do not match. Try again."
+msgstr "ПИН кодовете не съвпадат. Опитайте отново."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Принтерът е офлайн. Заявката за аварийно спиране не можа да бъде изпратена."
+
+msgid "Saving PIN..."
+msgstr "Запазване на ПИН..."
+
+msgid "Screen Lock"
+msgstr "Заключване на екрана"
+
+msgid "Screen locked"
+msgstr "Екранът е заключен"
+
+msgid "Set PIN"
+msgstr "Задаване на ПИН"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Опитайте отново след %d секунди."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Настройките за заключване не могат да бъдат запазени. Проверете правата за достъп до конфигурацията и опитайте отново."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "ПИН не може да бъде проверен. Опитайте отново."
+
+msgid "Unlock"
+msgstr "Отключване"
+
+msgid "Verifying PIN..."
+msgstr "Проверка на ПИН..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Когато е зададен ПИН, екранът се заключва при всяко стартиране."
+
+#: ks_includes/widgets/lockscreen.py
+msgid "Printing continues while the screen is locked."
+msgstr "Печатът продължава, докато екранът е заключен."
+
+#: panels/lock_settings.py
+msgid "Lock after inactivity."
+msgstr "Заключване при неактивност."
+
+#: panels/lock_settings.py
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Стъпка %(current)d от %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Има незавършена актуализация. Обновете състоянието, за да продължите."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Изпълнява се друга актуализация. Изчакайте да завърши."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Проверяват се подписът и целостта на файловете."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Изберете пакет за актуализация"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Компонент: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Промени в конфигурацията"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Копирането от USB носителя не завърши."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Копиране на пакета за актуализация"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Състоянието на актуализацията не може да се прочете"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Подробности"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Не изключвайте принтера. Фърмуерът ще бъде проверен след записа."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Код на грешка: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Преди актуализацията принтерът не трябва да печата, да е на пауза или да се калибрира."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Фърмуер"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Поставете USB носител и натиснете „Сканиране на USB“."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Да се инсталира ли тази актуализация? Програмите и фърмуерът в пакета ще бъдат актуализирани. Оставете принтера включен."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Инсталиране на актуализация"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Инсталирането на по-стара версия не е разрешено."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Инсталиране на актуализацията"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Оставете USB носителя свързан до края на копирането."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Оставете принтера включен и натиснете „Възстановяване на актуализация“, за да продължите."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Оставете принтера включен, докато се проверяват актуализираните програми."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Оставете принтера включен. Екранът може да се рестартира."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Търсят се .mdu файлове в свързаните USB носители."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Не е намерен пакет за актуализация"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Собствеността или правата на файловете или папките за офлайн актуализация не са безопасни."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Подготовката на офлайн актуализацията не завърши. Проверете инсталацията и правата на програмата за екрана."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Времето за подготовка на офлайн актуализацията изтече. Екранът ще опита отново."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Услугата за офлайн актуализация не стартира; инсталирайте помощната програма и проверете правата ѝ"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Услугата за офлайн актуализация отказа; обновете състоянието"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Услугата за офлайн актуализация върна невалиден отговор; проверете инсталацията ѝ"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Поддръжката за офлайн актуализация не е инсталирана или не може да стартира"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Отворете „Подробности“, за да проверите причината, преди да опитате отново."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Времето за проверка на пакета изтече. Проверете носителя и опитайте отново."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Поставете .mdu файл в основната папка на USB носителя или в MINGDA-Update и сканирайте отново."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Изчакайте състоянието на текущата задача."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Подготовката не е завършена. Натиснете „Обновяване на състоянието“, за да опитате отново."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Подготовката е отложена"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Подготовка на актуализация от USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Натиснете „Обновяване на състоянието“, за да опитате отново."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Програми"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Прочитане на състоянието"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Готово за инсталиране"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Да се възстанови ли прекъснатата актуализация? Оставете принтера включен до края на възстановяването."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Възстановяване на актуализация"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Необходимо е възстановяване"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Обновяване на състоянието"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Версия: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate не може да стартира. Проверете инсталацията на модула."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate отхвърли пакета. Проверете подписа, протокола на скрипта и файловете."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate съобщи за неуспешна инсталация. Проверете състоянието на възстановяването."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Сканиране на USB"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Сканирайте отново, за да изберете друг пакет."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Сканиране на USB носители"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Изберете файл за копиране в принтера и проверка."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Подписът и файловете са проверени. Системата и платките ще се проверят след потвърждение."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Модулът SWUpdate е несъвместим или е променен. Инсталирайте отново проверения модул."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "USB носителят беше изваден преди края на копирането."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Пакетът на USB носителя е променен. Сканирайте носителя отново."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Проверката на включените ресурси за офлайн актуализация е неуспешна."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Инсталираната версия трябва да бъде регистрирана преди актуализацията."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Принтерът се е променил след проверката. Подгответе пакета отново."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Състоянието на принтера не може да се потвърди. Проверете локалната връзка."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Скриптът за възстановяване отказа. Необходима е сервизна помощ."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Екранът подготвя тази функция автоматично. Моля, изчакайте."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Потребителят на екрана се нуждае от права без парола за подготовка на офлайн актуализации."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Екранът ще опита отново, когато принтерът и съществуващите задачи за актуализация са готови."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Актуализацията е проверена. Можете да използвате принтера."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Процесът на актуализация спря. Проверете състоянието на възстановяването."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Времето за актуализация изтече. Не използвайте принтера, докато възстановяването не завърши."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Актуализираната програма за екрана не стартира правилно."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Няма достатъчно място във вътрешното хранилище за тази актуализация."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Пакетът не съответства на регистрираната версия."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Пакетът изисква друг формат за актуализация или протокол на скрипта."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Пакетът изисква ръчно възстановяване. Свържете се със сервизната поддръжка."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Тази версия на екрана няма среда за актуализация за тази процесорна архитектура."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "В тази версия на екрана липсват ресурси за офлайн актуализация."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "В тази версия на екрана липсва ключът за проверка на актуализациите."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Пакетът за актуализация на екрана няма валиден скрипт за възстановяване."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Тази задача използва неподдържан модул. Свържете се със сервизната поддръжка."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Изключете нагряването и оставете принтера да изстине преди актуализацията."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "Актуализация от USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "Актуализацията от USB е недостъпна"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Неподдържано състояние; актуализирайте заедно екрана и помощната програма"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Актуализацията е отменена"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Актуализацията завърши"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Актуализиране от USB"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Актуализацията не завърши"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Напредъкът не може да се потвърди. Проверете възстановяването, преди да опитате отново."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Времето за услугата изтече; обновете състоянието, преди да опитате отново"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Актуализиране на фърмуера"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Проверка на резултата"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Проверка на пакета за актуализация"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Актуализацията не може да бъде отменена в текущото състояние. Обновете състоянието."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Инсталирането приключи. Възобновете актуализацията, за да завършите записването на резултата."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Инсталираните промени не са отменени. Файловете за възстановяване са запазени. Проверете принтера преди употреба."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Да се отмени ли тази неуспешна актуализация? Задачата ще приключи, без да се отменят инсталираните промени. Файловете за възстановяване ще се запазят. Проверете принтера преди употреба."

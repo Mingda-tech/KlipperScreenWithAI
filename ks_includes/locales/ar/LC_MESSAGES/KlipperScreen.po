@@ -69,7 +69,7 @@ msgid "Are you sure do you want to exclude the object?"
 msgstr "هل أنت متأكد من أنك تريد استبعاد الجسم؟?"
 
 msgid "Are you sure you want to run Emergency Stop?"
-msgstr "هل أنت متأكد من أنك تريد تشغيل التوقف الطارء؟?"
+msgstr "هل تريد بالتأكيد إجراء إيقاف طارئ؟"
 
 msgid "Are you sure you wish to cancel this print?"
 msgstr "هل أنت متأكد أنك تريد إلغاء هذه الطباعة؟?"
@@ -159,7 +159,7 @@ msgid "Checking for updates, please wait..."
 msgstr "التحقق من التحديثات، يرجى الانتظار..."
 
 msgid "Clear"
-msgstr "ازال"
+msgstr "مسح"
 
 msgid "Close"
 msgstr "إغلاق"
@@ -1004,6 +1004,7 @@ msgstr "ث"
 
 msgid "second"
 msgstr "ثانية"
+
 #~ msgid "Hide temp."
 #~ msgstr "إخفاء درجة الحرارة."
 
@@ -1433,6 +1434,7 @@ msgstr "استئناف_الأداة:%s سبب_التوقف:%s"
 
 msgid "Copy Print"
 msgstr "نسخ الطباعة"
+
 msgid "Mirror Print"
 msgstr "طباعة معكوسة"
 
@@ -1773,7 +1775,6 @@ msgstr "لم يتم العثور على كاميرا المعايرة."
 msgid "No camera URL available."
 msgstr "لا يتوفر عنوان URL للكاميرا."
 
-
 msgid "User Manual"
 msgstr "دليل المستخدم"
 
@@ -1815,10 +1816,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "خطر: مستوى الماء في نظام التبريد المائي منخفض!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "افتح الغطاء العلوي للجهاز، ثم استخدم كماشة قطع مسطحة لقطع أربطة الكابلات داخل الجهاز."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "يرجى الضغط على زر رفع المحور Z لرفع المحور Z، ثم إزالة حشوة الإسفنج وصندوق الأدوات الموجودين حول الجزء السفلي من هيكل الجهاز."
@@ -1999,3 +1998,519 @@ msgstr "الجهاز مقفل"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "تم قفل هذه الطابعة بواسطة مسؤول.\nيرجى الاتصال بالمسؤول."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "دقيقة واحدة"
+
+msgid "15 minutes"
+msgstr "15 دقيقة"
+
+msgid "2 minutes"
+msgstr "دقيقتان"
+
+msgid "30 minutes"
+msgstr "30 دقيقة"
+
+msgid "4-6 digit PIN"
+msgstr "رمز PIN من 4 إلى 6 أرقام"
+
+msgid "5 minutes"
+msgstr "5 دقائق"
+
+msgid "60 minutes"
+msgstr "60 دقيقة"
+
+msgid "Automatic screen lock"
+msgstr "قفل الشاشة تلقائيًا"
+
+msgid "Backspace"
+msgstr "حذف رقم"
+
+msgid "Change PIN"
+msgstr "تغيير رمز PIN"
+
+msgid "Continue"
+msgstr "متابعة"
+
+msgid "Disable PIN lock"
+msgstr "تعطيل قفل PIN"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "تعذر إرسال طلب الإيقاف الطارئ. تحقق من الاتصال وحاول مجددًا."
+
+msgid "Emergency stop request sent."
+msgstr "تم إرسال طلب الإيقاف الطارئ."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "أدخل رمز PIN جديدًا من 4 إلى 6 أرقام."
+
+msgid "Enter current PIN."
+msgstr "أدخل رمز PIN الحالي."
+
+msgid "Enter the new PIN again."
+msgstr "أدخل رمز PIN الجديد مرة أخرى."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "أدخل رمز PIN المكوّن من 4 إلى 6 أرقام لفتح القفل."
+
+msgid "Incorrect PIN."
+msgstr "رمز PIN غير صحيح."
+
+msgid "Lock Screen"
+msgstr "قفل الشاشة"
+
+msgid "Lock now"
+msgstr "قفل الآن"
+
+msgid "Lock settings saved."
+msgstr "تم حفظ إعدادات القفل."
+
+msgid "PIN"
+msgstr "رمز PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "إعدادات PIN غير صالحة. اتصل بالمسؤول لإعادة ضبطها."
+
+msgid "PIN lock disabled."
+msgstr "قفل PIN معطّل."
+
+msgid "PIN lock enabled."
+msgstr "قفل PIN مفعّل."
+
+msgid "PIN settings changed. Start again."
+msgstr "تغيّرت إعدادات PIN. ابدأ من جديد."
+
+msgid "PINs do not match. Try again."
+msgstr "رمزا PIN غير متطابقين. حاول مجددًا."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "الطابعة غير متصلة. تعذر إرسال طلب الإيقاف الطارئ."
+
+msgid "Saving PIN..."
+msgstr "جارٍ حفظ رمز PIN..."
+
+msgid "Screen Lock"
+msgstr "قفل الشاشة"
+
+msgid "Screen locked"
+msgstr "الشاشة مقفلة"
+
+msgid "Set PIN"
+msgstr "تعيين رمز PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "حاول مجددًا بعد %d ثانية."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "تعذر حفظ إعدادات القفل. تحقق من أذونات التهيئة وحاول مجددًا."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "تعذر التحقق من رمز PIN. حاول مجددًا."
+
+msgid "Unlock"
+msgstr "فتح القفل"
+
+msgid "Verifying PIN..."
+msgstr "جارٍ التحقق من رمز PIN..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "عند تعيين رمز PIN، تُقفل الشاشة عند كل تشغيل."
+
+#: ks_includes/widgets/lockscreen.py
+msgid "Printing continues while the screen is locked."
+msgstr "تستمر الطباعة أثناء قفل الشاشة."
+
+#: panels/lock_settings.py
+msgid "Lock after inactivity."
+msgstr "قفل الشاشة بعد فترة من عدم النشاط."
+
+#: panels/lock_settings.py
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "الخطوة %(current)d من %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "يوجد تحديث غير مكتمل. حدّث الحالة للمتابعة."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "جارٍ تنفيذ تحديث آخر. انتظر حتى ينتهي."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "جارٍ فحص التوقيع وسلامة الملفات."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "اختر حزمة تحديث"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "المكوّن: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "تغييرات الإعدادات"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "لم يكتمل النسخ من وحدة USB."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "جارٍ نسخ حزمة التحديث"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "تعذرت قراءة حالة التحديث"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "التفاصيل"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "لا تطفئ الطابعة. سيُفحص البرنامج الثابت بعد كتابته."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "رمز الخطأ: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "يجب ألا تكون الطابعة قيد الطباعة أو الإيقاف المؤقت أو المعايرة عند التحديث."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "البرنامج الثابت"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "أدخل وحدة USB، ثم اضغط «فحص وحدة USB»."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "هل تريد تثبيت هذا التحديث؟ ستُحدّث البرامج والبرامج الثابتة المدرجة في الحزمة. أبقِ الطابعة قيد التشغيل."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "تثبيت التحديث"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "لا يُسمح بتثبيت إصدار أقدم."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "جارٍ تثبيت التحديث"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "أبقِ وحدة USB متصلة حتى يكتمل النسخ."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "أبقِ الطابعة قيد التشغيل واضغط «استعادة التحديث» للمتابعة."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "أبقِ الطابعة قيد التشغيل أثناء فحص البرامج المحدّثة."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "أبقِ الطابعة قيد التشغيل. قد يُعاد تشغيل الشاشة."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "جارٍ البحث عن ملفات .mdu على وحدات USB المتصلة."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "لم يُعثر على حزمة تحديث"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "ملكية ملفات أو مجلدات التحديث دون اتصال أو أذوناتها غير آمنة."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "تعذر إكمال تجهيز التحديث دون اتصال. افحص تثبيت برنامج الشاشة وأذوناته."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "انتهت مهلة تجهيز التحديث دون اتصال. ستعيد الشاشة المحاولة."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "تعذر بدء خدمة التحديث دون اتصال؛ ثبّت البرنامج المساعد وافحص صلاحياته"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "فشلت خدمة التحديث دون اتصال؛ حدّث الحالة"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "أعادت خدمة التحديث دون اتصال استجابة غير صالحة؛ افحص تثبيتها"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "دعم التحديث دون اتصال غير مثبت أو يتعذر تشغيله"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "افتح «التفاصيل» لمعرفة السبب قبل المحاولة مجددًا."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "انتهت مهلة فحص الحزمة. افحص وحدة التخزين وحاول مجددًا."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "ضع ملف .mdu في جذر وحدة USB أو مجلد MINGDA-Update، ثم أعد الفحص."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "انتظر قراءة حالة المهمة الحالية."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "لم يكتمل التجهيز. اضغط «تحديث الحالة» للمحاولة مجددًا."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "التجهيز قيد الانتظار"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "جارٍ تجهيز تحديث USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "اضغط «تحديث الحالة» للمحاولة مجددًا."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "البرامج"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "جارٍ قراءة حالة التحديث"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "جاهز للتثبيت"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "هل تريد استعادة التحديث المنقطع؟ أبقِ الطابعة قيد التشغيل حتى تكتمل الاستعادة."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "استعادة التحديث"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "الاستعادة مطلوبة"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "تحديث الحالة"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "الإصدار: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "تعذر تشغيل SWUpdate. افحص تثبيت محرك التحديث."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "رفض SWUpdate هذه الحزمة. افحص توقيعها وبروتوكول السكربت وملفاتها."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "أبلغ SWUpdate عن فشل التثبيت. راجع حالة الاستعادة."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "فحص وحدة USB"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "أعد الفحص لاختيار حزمة تحديث أخرى."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "جارٍ فحص وحدات USB"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "اختر ملفًا لنسخه إلى الطابعة وفحصه."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "تم التحقق من التوقيع والملفات. سيُفحص النظام واللوحات بعد التأكيد."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "محرك SWUpdate غير متوافق أو جرى تغييره. أعد تثبيت المحرك المعتمد."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "أُزيلت وحدة USB قبل اكتمال النسخ."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "تغيّرت الحزمة على وحدة USB. أعد فحص الوحدة."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "فشل التحقق من موارد التحديث دون اتصال المرفقة."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "يجب تسجيل الإصدار المثبت قبل التحديث."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "تغيّرت حالة الطابعة بعد الفحص. جهّز الحزمة مجددًا."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "تعذر التأكد من حالة الطابعة. افحص الاتصال المحلي."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "فشل سكربت الاستعادة. يلزم التواصل مع الدعم الفني."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "تجهّز الشاشة هذه الميزة تلقائيًا. يرجى الانتظار."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "يحتاج مستخدم الشاشة إلى صلاحية دون كلمة مرور لتجهيز التحديثات دون اتصال."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "ستعيد الشاشة المحاولة عندما تكون الطابعة ومهام التحديث الحالية جاهزة."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "تم التحقق من التحديث. يمكنك استخدام الطابعة."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "توقفت عملية التحديث. راجع حالة الاستعادة."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "انتهت مهلة التحديث. لا تستخدم الطابعة حتى تكتمل الاستعادة."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "لم يبدأ برنامج الشاشة المحدّث بصورة صحيحة."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "لا توجد مساحة تخزين داخلية كافية لهذا التحديث."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "لا تطابق هذه الحزمة الإصدار المسجّل."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "تتطلب هذه الحزمة تنسيق تحديث أو بروتوكول سكربت مختلفًا."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "تتطلب هذه الحزمة استعادة يدوية. تواصل مع الدعم الفني."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "لا يتضمن إصدار الشاشة هذا بيئة تحديث لمعمارية المعالج هذه."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "يفتقد إصدار الشاشة هذا موارد التحديث دون اتصال."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "يفتقد إصدار الشاشة هذا مفتاح التحقق من التحديث."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "لا تتضمن حزمة تحديث الشاشة هذه سكربت استعادة صالحًا."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "تستخدم مهمة التحديث هذه محركًا غير مدعوم. تواصل مع الدعم الفني."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "أوقف التسخين واترك الطابعة تبرد قبل التحديث."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "تحديث USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "تحديث USB غير متاح"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "حالة التحديث غير مدعومة؛ حدّث برنامج الشاشة والبرنامج المساعد معًا"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "أُلغي التحديث"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "اكتمل التحديث"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "التحديث من وحدة USB"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "لم يكتمل التحديث"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "تعذر التأكد من تقدم التحديث. راجع حالة الاستعادة قبل المحاولة مجددًا."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "انتهت مهلة خدمة التحديث؛ حدّث الحالة قبل المحاولة مجددًا"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "جارٍ تحديث البرنامج الثابت"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "جارٍ التحقق من النتيجة"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "جارٍ التحقق من حزمة التحديث"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "لا يمكن إلغاء هذا التحديث في حالته الحالية. حدّث الحالة."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "اكتمل التثبيت. استأنف استرداد التحديث لإكمال حفظ النتيجة."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "لم يتم التراجع عن التغييرات المثبتة. تم الاحتفاظ بملفات الاسترداد. افحص الطابعة قبل استخدامها."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "هل تريد إلغاء هذا التحديث الفاشل؟ ستنتهي المهمة دون التراجع عن التغييرات المثبتة. سيتم الاحتفاظ بملفات الاسترداد. افحص الطابعة قبل استخدامها."

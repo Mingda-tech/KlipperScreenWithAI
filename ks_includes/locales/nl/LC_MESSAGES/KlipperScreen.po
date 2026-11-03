@@ -501,7 +501,6 @@ msgid "Package will be updated"
 
 msgstr "Pakket word ge-update"
 
-
 msgid "Part Fan"
 msgstr "Part Ventilator"
 
@@ -777,14 +776,12 @@ msgid "commit"
 
 msgstr "commit"
 
-
 msgid "dBm"
 msgstr "dBm"
 
 msgid "hour"
 
 msgstr "uur"
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "Macro's die 'rename_existing' gebruiken zijn verborgen"
@@ -795,7 +792,6 @@ msgstr "macro's die beginnen met '_' zijn verborgen"
 msgid "minute"
 
 msgstr "minuut"
-
 
 msgid "mm"
 msgstr "mm"
@@ -1416,7 +1412,6 @@ msgstr "Kopieer afdruk"
 msgid "Mirror Print"
 msgstr "Spiegel afdruk"
 
-
 msgid "Manual Calibration"
 msgstr "Handmatige kalibratie"
 
@@ -1754,7 +1749,6 @@ msgstr "Geen kalibratiecamera gevonden."
 msgid "No camera URL available."
 msgstr "Geen camera-URL beschikbaar."
 
-
 msgid "User Manual"
 msgstr "Gebruikershandleiding"
 
@@ -1797,10 +1791,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Gevaar: laag waterniveau in het waterkoelsysteem!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Open de bovenklep van de machine en knip vervolgens met een vlakkniptang de kabelbinders in de machine door."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Druk op de knop om de Z-as omhoog te brengen en verwijder vervolgens de schuimvulling en de gereedschapskist rond de onderkant van het machinechassis."
@@ -1981,3 +1973,516 @@ msgstr "Apparaat vergrendeld"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Deze printer is door een beheerder vergrendeld.\nNeem contact op met de beheerder."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minuut"
+
+msgid "15 minutes"
+msgstr "15 minuten"
+
+msgid "2 minutes"
+msgstr "2 minuten"
+
+msgid "30 minutes"
+msgstr "30 minuten"
+
+msgid "4-6 digit PIN"
+msgstr "Pincode van 4-6 cijfers"
+
+msgid "5 minutes"
+msgstr "5 minuten"
+
+msgid "60 minutes"
+msgstr "60 minuten"
+
+msgid "Automatic screen lock"
+msgstr "Automatische schermvergrendeling"
+
+msgid "Backspace"
+msgstr "Laatste cijfer wissen"
+
+msgid "Change PIN"
+msgstr "Pincode wijzigen"
+
+msgid "Disable PIN lock"
+msgstr "Pincodevergrendeling uitschakelen"
+
+msgid "Emergency Stop"
+msgstr "Noodstop"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "De noodstop kon niet worden verzonden. Controleer de verbinding en probeer het opnieuw."
+
+msgid "Emergency stop request sent."
+msgstr "Noodstopverzoek verzonden."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Voer een nieuwe pincode van 4-6 cijfers in."
+
+msgid "Enter current PIN."
+msgstr "Voer de huidige pincode in."
+
+msgid "Enter the new PIN again."
+msgstr "Voer de nieuwe pincode opnieuw in."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Voer uw pincode van 4-6 cijfers in om te ontgrendelen."
+
+msgid "Incorrect PIN."
+msgstr "Onjuiste pincode."
+
+msgid "Lock Screen"
+msgstr "Scherm vergrendelen"
+
+msgid "Lock now"
+msgstr "Nu vergrendelen"
+
+msgid "Lock settings saved."
+msgstr "Vergrendelingsinstellingen opgeslagen."
+
+msgid "PIN"
+msgstr "Pincode"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "De pincodeconfiguratie is ongeldig. Neem contact op met de beheerder om deze te herstellen."
+
+msgid "PIN lock disabled."
+msgstr "Pincodevergrendeling uitgeschakeld."
+
+msgid "PIN lock enabled."
+msgstr "Pincodevergrendeling ingeschakeld."
+
+msgid "PIN settings changed. Start again."
+msgstr "De pincode-instellingen zijn gewijzigd. Begin opnieuw."
+
+msgid "PINs do not match. Try again."
+msgstr "De pincodes komen niet overeen. Probeer het opnieuw."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "De printer is offline. De noodstop kon niet worden verzonden."
+
+msgid "Saving PIN..."
+msgstr "Pincode opslaan..."
+
+msgid "Screen Lock"
+msgstr "Schermvergrendeling"
+
+msgid "Screen locked"
+msgstr "Scherm vergrendeld"
+
+msgid "Set PIN"
+msgstr "Pincode instellen"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Probeer het over %d seconden opnieuw."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "De vergrendelingsinstellingen konden niet worden opgeslagen. Controleer de rechten voor het configuratiebestand en probeer het opnieuw."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "De pincode kon niet worden gecontroleerd. Probeer het opnieuw."
+
+msgid "Unlock"
+msgstr "Ontgrendelen"
+
+msgid "Verifying PIN..."
+msgstr "Pincode controleren..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Als er een pincode is ingesteld, wordt het scherm bij elke start vergrendeld."
+
+msgid "Printing continues while the screen is locked."
+msgstr "Het printen gaat door terwijl het scherm vergrendeld is."
+
+msgid "Lock after inactivity."
+msgstr "Vergrendelen bij inactiviteit."
+
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Stap %(current)d van %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Er is een onvoltooide update. Vernieuw de status om door te gaan."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Er wordt een andere update uitgevoerd. Wacht tot deze klaar is."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "De handtekening en bestandsintegriteit worden gecontroleerd."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Kies een updatepakket"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Onderdeel: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Configuratiewijzigingen"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Het kopiëren vanaf de USB-stick is niet voltooid."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Updatepakket kopiëren"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Updatestatus kon niet worden gelezen"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Details"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Schakel de printer niet uit. Na het schrijven wordt de firmware gecontroleerd."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Foutcode: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Rond afdrukken, een onderbroken afdruk of kalibratie af voordat u bijwerkt."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Firmware"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Plaats een USB-stick en druk op USB-stick doorzoeken."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Deze update installeren? De programma's en firmware in dit pakket worden bijgewerkt. Laat de printer ingeschakeld."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Update installeren"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Het installeren van een oudere versie is niet toegestaan."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Update installeren"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Laat de USB-stick aangesloten tot het kopiëren klaar is."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Laat de printer ingeschakeld en druk op Update herstellen om door te gaan."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Laat de printer ingeschakeld terwijl de bijgewerkte programma's worden gecontroleerd."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Laat de printer ingeschakeld. Het scherm kan opnieuw opstarten."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Zoeken naar .mdu-bestanden op aangesloten USB-sticks."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Geen updatepakket gevonden"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "De eigenaar of toegangsrechten van offline-updatebestanden of -mappen zijn onveilig."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "De offline-update kon niet worden voorbereid. Controleer de installatie en rechten van de schermsoftware."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "De voorbereiding van de offline-update duurde te lang. Het scherm probeert het opnieuw."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "De offline-updateservice kon niet starten. Installeer het hulpprogramma en controleer de uitvoerrechten."
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "De offline-updateservice is mislukt. Vernieuw de status."
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "De offline-updateservice gaf een ongeldig antwoord. Controleer de installatie."
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "De offline-updatefunctie is niet geïnstalleerd of kan niet worden gestart."
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Open Details om de oorzaak te controleren voordat u het opnieuw probeert."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "De pakketcontrole duurde te lang. Controleer het opslagmedium en probeer het opnieuw."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Plaats een .mdu-bestand in de hoofdmap van de USB-stick of in MINGDA-Update en zoek opnieuw."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Wacht op de status van de huidige taak."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "De voorbereiding is niet klaar. Druk op Status vernieuwen om het opnieuw te proberen."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Voorbereiding wacht"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "USB-update voorbereiden"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Druk op Status vernieuwen om het opnieuw te proberen."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programma's"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Updatestatus lezen"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Updatepakket gecontroleerd"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "De onderbroken update herstellen? Laat de printer ingeschakeld tot het herstel klaar is."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Update herstellen"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Herstel nodig"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Status vernieuwen"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Uitgave: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate kon niet starten. Controleer de installatie van de update-engine."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate heeft dit pakket geweigerd. Controleer de handtekening, het scriptprotocol en de bestanden."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate meldt een installatiefout. Controleer de herstelstatus."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "USB-stick doorzoeken"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Zoek opnieuw om een ander updatepakket te kiezen."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "USB-sticks doorzoeken"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Kies een bestand om het naar de printer te kopiëren en te controleren."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Handtekening en bestanden zijn gecontroleerd. Systeem en printplaten worden na bevestiging gecontroleerd."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "De SWUpdate-engine is niet compatibel of is gewijzigd. Installeer de gecontroleerde engine opnieuw."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "De USB-stick is verwijderd voordat het kopiëren klaar was."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Het pakket op de USB-stick is gewijzigd. Doorzoek de stick opnieuw."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "De meegeleverde offline-updatebestanden konden niet worden geverifieerd."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "De geïnstalleerde versie moet vóór het bijwerken worden geregistreerd."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "De printer is na de controle gewijzigd. Bereid het pakket opnieuw voor."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "De printerstatus kan niet worden vastgesteld. Controleer de lokale verbinding."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Het herstelscript is mislukt. Technische ondersteuning is nodig."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Het scherm bereidt deze functie automatisch voor. Even geduld."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "De schermgebruiker heeft rechten zonder wachtwoord nodig om offline-updates voor te bereiden."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Het scherm probeert het opnieuw zodra de printer en bestaande updatetaken gereed zijn."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "De update is gecontroleerd. U kunt de printer gebruiken."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Het updateproces is gestopt. Controleer de herstelstatus."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "De update duurde te lang. Gebruik de printer niet totdat het herstel voltooid is."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "De bijgewerkte schermsoftware is niet goed gestart."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Er is onvoldoende interne opslagruimte voor deze update."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Dit pakket komt niet overeen met de geregistreerde uitgave."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Dit pakket vereist een ander updateformaat of scriptprotocol."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Dit pakket moet handmatig worden hersteld. Neem contact op met technische ondersteuning."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Deze schermversie bevat geen update-uitvoeromgeving voor deze CPU-architectuur."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "Deze schermversie mist offline-updatebestanden."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "Deze schermversie mist de verificatiesleutel voor updates."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Dit schermupdatepakket bevat geen geldig herstelscript."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Deze updatetaak gebruikt een niet-ondersteunde engine. Neem contact op met technische ondersteuning."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Schakel de verwarming uit en laat de printer afkoelen voordat u bijwerkt."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "USB-update"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "USB-update niet beschikbaar"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Niet-ondersteunde updatestatus. Werk de schermsoftware en het hulpprogramma samen bij."
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Update geannuleerd"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Update voltooid"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Bijwerken vanaf USB"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Update niet voltooid"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "De voortgang van de update kan niet worden bevestigd. Controleer de herstelstatus voordat u het opnieuw probeert."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "De updateservice reageerde niet op tijd. Vernieuw de status voordat u het opnieuw probeert."
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Firmware bijwerken"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Resultaat controleren"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Updatepakket controleren"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Deze update kan in de huidige staat niet worden geannuleerd. Vernieuw de status."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "De installatie is voltooid. Hervat de update om het resultaat volledig op te slaan."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Geïnstalleerde wijzigingen zijn niet teruggedraaid. Herstelbestanden zijn bewaard. Controleer de printer voor gebruik."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Deze mislukte update annuleren? De taak wordt beëindigd zonder geïnstalleerde wijzigingen terug te draaien. Herstelbestanden blijven bewaard. Controleer de printer voor gebruik."

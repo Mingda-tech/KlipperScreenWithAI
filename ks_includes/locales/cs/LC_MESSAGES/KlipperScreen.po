@@ -771,15 +771,11 @@ msgstr "Z offset:"
 msgid "commit"
 msgstr "potvrzení"
 
-
-
 msgid "dBm"
 msgstr "dBm"
 
 msgid "hour"
 msgstr "hodina"
-
-
 
 msgid "macros that use 'rename_existing' are hidden"
 msgstr "makra, která používají 'rename_existing', jsou skryta"
@@ -789,8 +785,6 @@ msgstr "makra s názvem začínajícím na '_' jsou skrytá"
 
 msgid "minute"
 msgstr "minuta"
-
-
 
 msgid "mm"
 msgstr "mm"
@@ -1312,6 +1306,7 @@ msgstr "Nástroj pro obnovení:%s důvod pozastavení:%s"
 
 msgid "Copy Print"
 msgstr "Kopírovat tisk"
+
 msgid "Mirror Print"
 msgstr "Zrcadlový tisk"
 
@@ -1652,7 +1647,6 @@ msgstr "Nebyla nalezena kalibrační kamera."
 msgid "No camera URL available."
 msgstr "Není k dispozici URL kamery."
 
-
 msgid "User Manual"
 msgstr "Uživatelská příručka"
 
@@ -1695,10 +1689,8 @@ msgstr ""
 msgid "Danger: Water-cooling system has low water level!"
 msgstr "Nebezpečí: Nízká hladina vody v systému vodního chlazení!"
 
-
 msgid "Open the top cover of the machine, then use flush cutters to cut the cable ties inside the machine."
 msgstr "Otevřete horní kryt stroje a poté pomocí štípacích kleští přestřihněte stahovací pásky uvnitř stroje."
-
 
 msgid "Please press the Z‑axis lift button to raise the Z‑axis, then remove the foam padding and the tool box located around the bottom of the machine chassis."
 msgstr "Stisknutím tlačítka pro zvednutí osy Z zvedněte osu Z a poté odstraňte pěnové výplně a skříňku s nářadím umístěné kolem spodní části šasi stroje."
@@ -1879,3 +1871,519 @@ msgstr "Zařízení je uzamčeno"
 
 msgid "This printer has been locked by an administrator.\nPlease contact the administrator."
 msgstr "Tato tiskárna byla uzamčena správcem.\nObraťte se na správce."
+
+# Local password screen lock
+msgid "1 minute"
+msgstr "1 minuta"
+
+msgid "15 minutes"
+msgstr "15 minut"
+
+msgid "2 minutes"
+msgstr "2 minuty"
+
+msgid "30 minutes"
+msgstr "30 minut"
+
+msgid "4-6 digit PIN"
+msgstr "4–6místný PIN"
+
+msgid "5 minutes"
+msgstr "5 minut"
+
+msgid "60 minutes"
+msgstr "60 minut"
+
+msgid "Automatic screen lock"
+msgstr "Automatické zamykání obrazovky"
+
+msgid "Backspace"
+msgstr "Smazat znak"
+
+msgid "Change PIN"
+msgstr "Změnit PIN"
+
+msgid "Disable PIN lock"
+msgstr "Vypnout zámek s PINem"
+
+msgid "Emergency Stop"
+msgstr "Nouzové zastavení"
+
+msgid "Emergency stop could not be sent. Check the connection and try again."
+msgstr "Požadavek na nouzové zastavení se nepodařilo odeslat. Zkontrolujte připojení a zkuste to znovu."
+
+msgid "Emergency stop request sent."
+msgstr "Požadavek na nouzové zastavení byl odeslán."
+
+msgid "Enter a new 4-6 digit PIN."
+msgstr "Zadejte nový 4–6místný PIN."
+
+msgid "Enter current PIN."
+msgstr "Zadejte aktuální PIN."
+
+msgid "Enter the new PIN again."
+msgstr "Zadejte nový PIN znovu."
+
+msgid "Enter your 4-6 digit PIN to unlock."
+msgstr "Pro odemknutí zadejte svůj 4–6místný PIN."
+
+msgid "Incorrect PIN."
+msgstr "Nesprávný PIN."
+
+msgid "Lock Screen"
+msgstr "Zamknout obrazovku"
+
+msgid "Lock now"
+msgstr "Zamknout nyní"
+
+msgid "Lock settings saved."
+msgstr "Nastavení zámku bylo uloženo."
+
+msgid "PIN"
+msgstr "PIN"
+
+msgid "PIN configuration is invalid. Contact the administrator to reset it."
+msgstr "Konfigurace PINu je neplatná. Požádejte správce o její obnovení."
+
+msgid "PIN lock disabled."
+msgstr "Zámek s PINem je vypnutý."
+
+msgid "PIN lock enabled."
+msgstr "Zámek s PINem je zapnutý."
+
+msgid "PIN settings changed. Start again."
+msgstr "Nastavení PINu se změnilo. Začněte znovu."
+
+msgid "PINs do not match. Try again."
+msgstr "PINy se neshodují. Zkuste to znovu."
+
+msgid "Printer is offline. Emergency stop could not be sent."
+msgstr "Tiskárna je offline. Požadavek na nouzové zastavení se nepodařilo odeslat."
+
+msgid "Saving PIN..."
+msgstr "Ukládání PINu..."
+
+msgid "Screen Lock"
+msgstr "Zámek obrazovky"
+
+msgid "Screen locked"
+msgstr "Obrazovka je uzamčena"
+
+msgid "Set PIN"
+msgstr "Nastavit PIN"
+
+#, python-format
+msgid "Try again in %d seconds."
+msgstr "Zkuste to znovu za %d sekund."
+
+msgid "Unable to save lock settings. Check configuration permissions and try again."
+msgstr "Nastavení zámku nelze uložit. Zkontrolujte oprávnění ke konfiguraci a zkuste to znovu."
+
+msgid "Unable to verify PIN. Try again."
+msgstr "PIN nelze ověřit. Zkuste to znovu."
+
+msgid "Unlock"
+msgstr "Odemknout"
+
+msgid "Verifying PIN..."
+msgstr "Ověřování PINu..."
+
+msgid "With a PIN set, the screen locks at every startup."
+msgstr "Pokud je nastaven PIN, obrazovka se zamkne při každém spuštění."
+
+#: ks_includes/widgets/lockscreen.py
+msgid "Printing continues while the screen is locked."
+msgstr "Tisk pokračuje i při zamčené obrazovce."
+
+#: panels/lock_settings.py
+msgid "Lock after inactivity."
+msgstr "Zamknout při nečinnosti."
+
+#: panels/lock_settings.py
+#, python-format
+msgid "Step %(current)d of %(total)d"
+msgstr "Krok %(current)d z %(total)d"
+
+#: panels/usb_update.py
+msgid "An unfinished update exists. Refresh the status to continue."
+msgstr "Existuje nedokončená aktualizace. Obnovte stav a pokračujte."
+
+#: panels/usb_update.py
+msgid "Another update is running. Wait for it to finish."
+msgstr "Probíhá jiná aktualizace. Počkejte na její dokončení."
+
+#: panels/usb_update.py
+msgid "Checking the signature and file integrity."
+msgstr "Kontroluje se podpis a integrita souborů."
+
+#: panels/usb_update.py
+msgid "Choose an update package"
+msgstr "Vyberte aktualizační balíček"
+
+#: panels/usb_update.py
+msgid "Component: %s"
+msgstr "Komponenta: %s"
+
+#: panels/usb_update.py
+msgid "Configuration changes"
+msgstr "Změny konfigurace"
+
+#: panels/usb_update.py
+msgid "Copying from the USB drive did not finish."
+msgstr "Kopírování z USB disku nebylo dokončeno."
+
+#: panels/usb_update.py
+msgid "Copying update package"
+msgstr "Kopírování aktualizačního balíčku"
+
+#: panels/usb_update.py
+msgid "Could not read update status"
+msgstr "Stav aktualizace nelze načíst"
+
+#: panels/usb_update.py
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: panels/usb_update.py
+msgid "Do not turn off the printer. Firmware will be verified after writing."
+msgstr "Nevypínejte tiskárnu. Firmware bude po zápisu ověřen."
+
+#: panels/usb_update.py
+msgid "Error code: %s"
+msgstr "Kód chyby: %s"
+
+#: panels/usb_update.py
+msgid "Finish printing, pausing or calibration before updating."
+msgstr "Aktualizaci nelze provést během tisku, pozastavení tisku ani kalibrace."
+
+#: panels/usb_update.py
+msgid "Firmware"
+msgstr "Firmware"
+
+#: panels/usb_update.py
+msgid "Insert a USB drive, then press Scan USB drive."
+msgstr "Vložte USB disk a stiskněte „Prohledat USB disk“."
+
+#: panels/usb_update.py
+msgid "Install this update? Programs and firmware listed in this package will be updated. Keep the printer powered on."
+msgstr "Nainstalovat tuto aktualizaci? Programy a firmware uvedené v balíčku budou aktualizovány. Nechte tiskárnu zapnutou."
+
+#: panels/usb_update.py
+msgid "Install update"
+msgstr "Nainstalovat aktualizaci"
+
+#: panels/usb_update.py
+msgid "Installing an older version is not allowed."
+msgstr "Instalace starší verze není povolena."
+
+#: panels/usb_update.py
+msgid "Installing update"
+msgstr "Instalace aktualizace"
+
+#: panels/usb_update.py
+msgid "Keep the USB drive connected until copying finishes."
+msgstr "Nechte USB disk připojený až do dokončení kopírování."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on and press Recover update to continue."
+msgstr "Nechte tiskárnu zapnutou a pokračujte stisknutím „Obnovit aktualizaci“."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on while the updated programs are checked."
+msgstr "Nechte tiskárnu zapnutou, dokud se kontrolují aktualizované programy."
+
+#: panels/usb_update.py
+msgid "Keep the printer powered on. The screen may restart."
+msgstr "Nechte tiskárnu zapnutou. Obrazovka se může restartovat."
+
+#: panels/usb_update.py
+msgid "Looking for .mdu files on connected USB drives."
+msgstr "Vyhledávají se soubory .mdu na připojených USB discích."
+
+#: panels/usb_update.py
+msgid "No update package found"
+msgstr "Aktualizační balíček nenalezen"
+
+#: panels/usb_update.py
+msgid "Offline update files or directories have unsafe ownership or permissions."
+msgstr "Soubory nebo složky offline aktualizace mají nebezpečné vlastnictví nebo oprávnění."
+
+#: panels/usb_update.py
+msgid "Offline update preparation could not finish. Check the screen installation and permissions."
+msgstr "Přípravu offline aktualizace nelze dokončit. Zkontrolujte instalaci obrazovky a oprávnění."
+
+#: panels/usb_update.py
+msgid "Offline update preparation timed out. The screen will retry."
+msgstr "Čas pro přípravu offline aktualizace vypršel. Obrazovka pokus zopakuje."
+
+#: panels/usb_update.py
+msgid "Offline update service could not start; install the helper and check its authorization"
+msgstr "Službu offline aktualizace nelze spustit; nainstalujte pomocný program a zkontrolujte jeho oprávnění"
+
+#: panels/usb_update.py
+msgid "Offline update service failed; refresh the status"
+msgstr "Služba offline aktualizace selhala; obnovte stav"
+
+#: panels/usb_update.py
+msgid "Offline update service returned an invalid response; check its installation"
+msgstr "Služba offline aktualizace vrátila neplatnou odpověď; zkontrolujte její instalaci"
+
+#: panels/usb_update.py
+msgid "Offline update support is not installed or cannot be started"
+msgstr "Podpora offline aktualizací není nainstalovaná nebo ji nelze spustit"
+
+#: panels/usb_update.py
+msgid "Open Details to check the cause before trying again."
+msgstr "Před dalším pokusem otevřete „Podrobnosti“ a zjistěte příčinu."
+
+#: panels/usb_update.py
+msgid "Package verification timed out. Check the storage device and retry."
+msgstr "Čas pro ověření balíčku vypršel. Zkontrolujte úložiště a zkuste to znovu."
+
+#: panels/usb_update.py
+msgid "Place a .mdu file in the USB root or MINGDA-Update folder, then scan again."
+msgstr "Umístěte soubor .mdu do kořenové složky USB disku nebo do složky MINGDA-Update a opakujte hledání."
+
+#: panels/usb_update.py
+msgid "Please wait for the current task status."
+msgstr "Počkejte na načtení stavu aktuální úlohy."
+
+#: panels/usb_update.py
+msgid "Preparation is not complete. Press Refresh status to retry."
+msgstr "Příprava není dokončena. Další pokus spusťte tlačítkem „Obnovit stav“."
+
+#: panels/usb_update.py
+msgid "Preparation on hold"
+msgstr "Příprava čeká"
+
+#: panels/usb_update.py
+msgid "Preparing USB update"
+msgstr "Příprava aktualizace z USB"
+
+#: panels/usb_update.py
+msgid "Press Refresh status to retry."
+msgstr "Další pokus spusťte tlačítkem „Obnovit stav“."
+
+#: panels/usb_update.py
+msgid "Programs"
+msgstr "Programy"
+
+#: panels/usb_update.py
+msgid "Reading update status"
+msgstr "Načítání stavu aktualizace"
+
+#: panels/usb_update.py
+msgid "Ready to install"
+msgstr "Připraveno k instalaci"
+
+#: panels/usb_update.py
+msgid "Recover the interrupted update? Keep the printer powered on until recovery finishes."
+msgstr "Obnovit přerušenou aktualizaci? Nechte tiskárnu zapnutou až do dokončení obnovy."
+
+#: panels/usb_update.py
+msgid "Recover update"
+msgstr "Obnovit aktualizaci"
+
+#: panels/usb_update.py
+msgid "Recovery required"
+msgstr "Je nutná obnova"
+
+#: panels/usb_update.py
+msgid "Refresh status"
+msgstr "Obnovit stav"
+
+#: panels/usb_update.py
+msgid "Release: %s"
+msgstr "Vydání: %s"
+
+#: panels/usb_update.py
+msgid "SWUpdate could not be started. Check the engine installation."
+msgstr "SWUpdate nelze spustit. Zkontrolujte instalaci aktualizačního modulu."
+
+#: panels/usb_update.py
+msgid "SWUpdate rejected this package. Check its signature, script protocol and files."
+msgstr "SWUpdate tento balíček odmítl. Zkontrolujte podpis, protokol skriptu a soubory."
+
+#: panels/usb_update.py
+msgid "SWUpdate reported an installation failure. Review the recovery status."
+msgstr "SWUpdate ohlásil neúspěšnou instalaci. Zkontrolujte stav obnovy."
+
+#: panels/usb_update.py
+msgid "Scan USB drive"
+msgstr "Prohledat USB disk"
+
+#: panels/usb_update.py
+msgid "Scan again to choose another update package."
+msgstr "Opakujte hledání a vyberte jiný aktualizační balíček."
+
+#: panels/usb_update.py
+msgid "Scanning USB drives"
+msgstr "Prohledávání USB disků"
+
+#: panels/usb_update.py
+msgid "Select a file to copy it to the printer and verify it."
+msgstr "Vyberte soubor, který se zkopíruje do tiskárny a ověří."
+
+#: panels/usb_update.py
+msgid "Signature and files verified. System and board checks run after confirmation."
+msgstr "Podpis a soubory byly ověřeny. Kontrola systému a desek proběhne po potvrzení."
+
+#: panels/usb_update.py
+msgid "The SWUpdate engine is incompatible or has changed. Reinstall the verified engine."
+msgstr "Modul SWUpdate není kompatibilní nebo byl změněn. Nainstalujte znovu ověřený modul."
+
+#: panels/usb_update.py
+msgid "The USB drive was removed before copying finished."
+msgstr "USB disk byl vyjmut před dokončením kopírování."
+
+#: panels/usb_update.py
+msgid "The USB package changed. Scan the drive again."
+msgstr "Balíček na USB disku se změnil. Prohledejte disk znovu."
+
+#: panels/usb_update.py
+msgid "The bundled offline update resources failed verification."
+msgstr "Přibalené prostředky offline aktualizace neprošly ověřením."
+
+#: panels/usb_update.py
+msgid "The installed version must be registered before updating."
+msgstr "Před aktualizací je nutné zaregistrovat nainstalovanou verzi."
+
+#: panels/usb_update.py
+msgid "The printer changed after verification. Prepare the package again."
+msgstr "Tiskárna se po ověření změnila. Připravte balíček znovu."
+
+#: panels/usb_update.py
+msgid "The printer state cannot be confirmed. Check the local connection."
+msgstr "Stav tiskárny nelze potvrdit. Zkontrolujte místní připojení."
+
+#: panels/usb_update.py
+msgid "The recovery script failed. Service assistance is required."
+msgstr "Skript obnovy selhal. Je nutná pomoc servisu."
+
+#: panels/usb_update.py
+msgid "The screen is preparing this feature automatically. Please wait."
+msgstr "Obrazovka tuto funkci připravuje automaticky. Počkejte prosím."
+
+#: panels/usb_update.py
+msgid "The screen user needs passwordless permission to prepare offline updates."
+msgstr "Uživatel obrazovky potřebuje pro přípravu offline aktualizací oprávnění bez hesla."
+
+#: panels/usb_update.py
+msgid "The screen will retry when the printer and existing update tasks are ready."
+msgstr "Obrazovka pokus zopakuje, až budou tiskárna a stávající aktualizační úlohy připravené."
+
+#: panels/usb_update.py
+msgid "The update has been verified. You can use the printer."
+msgstr "Aktualizace byla ověřena. Tiskárnu můžete používat."
+
+#: panels/usb_update.py
+msgid "The update process stopped. Review the recovery status."
+msgstr "Proces aktualizace se zastavil. Zkontrolujte stav obnovy."
+
+#: panels/usb_update.py
+msgid "The update timed out. Keep the printer out of service until recovery is complete."
+msgstr "Čas aktualizace vypršel. Tiskárnu nepoužívejte, dokud obnova neskončí."
+
+#: panels/usb_update.py
+msgid "The updated screen did not start correctly."
+msgstr "Aktualizovaná obrazovka se nespustila správně."
+
+#: panels/usb_update.py
+msgid "There is not enough internal storage for this update."
+msgstr "Pro tuto aktualizaci není dostatek místa ve vnitřním úložišti."
+
+#: panels/usb_update.py
+msgid "This package does not match the registered release."
+msgstr "Balíček neodpovídá zaregistrovanému vydání."
+
+#: panels/usb_update.py
+msgid "This package requires a different update format or script protocol."
+msgstr "Balíček vyžaduje jiný formát aktualizace nebo protokol skriptu."
+
+#: panels/usb_update.py
+msgid "This package requires manual recovery. Contact service support."
+msgstr "Balíček vyžaduje ruční obnovu. Kontaktujte servisní podporu."
+
+#: panels/usb_update.py
+msgid "This screen release has no update runtime for this CPU architecture."
+msgstr "Toto vydání obrazovky nemá aktualizační prostředí pro tuto architekturu CPU."
+
+#: panels/usb_update.py
+msgid "This screen release is missing offline update resources."
+msgstr "V tomto vydání obrazovky chybí prostředky pro offline aktualizace."
+
+#: panels/usb_update.py
+msgid "This screen release is missing the update verification key."
+msgstr "V tomto vydání obrazovky chybí klíč pro ověření aktualizací."
+
+#: panels/usb_update.py
+msgid "This screen update package has no valid recovery script."
+msgstr "Balíček aktualizace obrazovky nemá platný skript obnovy."
+
+#: panels/usb_update.py
+msgid "This update task uses an unsupported engine. Contact service support."
+msgstr "Tato aktualizační úloha používá nepodporovaný modul. Kontaktujte servisní podporu."
+
+#: panels/usb_update.py
+msgid "Turn off heating and let the printer cool before updating."
+msgstr "Před aktualizací vypněte ohřev a nechte tiskárnu vychladnout."
+
+#: panels/usb_update.py
+msgid "USB Update"
+msgstr "Aktualizace z USB"
+
+#: panels/usb_update.py
+msgid "USB update unavailable"
+msgstr "Aktualizace z USB není dostupná"
+
+#: panels/usb_update.py
+msgid "Unsupported update status; update the screen and helper together"
+msgstr "Nepodporovaný stav aktualizace; aktualizujte obrazovku i pomocný program společně"
+
+#: panels/usb_update.py
+msgid "Update cancelled"
+msgstr "Aktualizace zrušena"
+
+#: panels/usb_update.py
+msgid "Update complete"
+msgstr "Aktualizace dokončena"
+
+#: panels/usb_update.py
+msgid "Update from a USB drive"
+msgstr "Aktualizovat z USB disku"
+
+#: panels/usb_update.py
+msgid "Update not completed"
+msgstr "Aktualizace nebyla dokončena"
+
+#: panels/usb_update.py
+msgid "Update progress could not be confirmed. Review the recovery status before retrying."
+msgstr "Průběh aktualizace nelze potvrdit. Před dalším pokusem zkontrolujte stav obnovy."
+
+#: panels/usb_update.py
+msgid "Update service timed out; refresh the status before trying again"
+msgstr "Čas služby aktualizace vypršel; před dalším pokusem obnovte stav"
+
+#: panels/usb_update.py
+msgid "Updating firmware"
+msgstr "Aktualizace firmwaru"
+
+#: panels/usb_update.py
+msgid "Verifying the result"
+msgstr "Ověřování výsledku"
+
+#: panels/usb_update.py
+msgid "Verifying update package"
+msgstr "Ověřování aktualizačního balíčku"
+
+msgid "This update cannot be cancelled in its current state. Refresh the status."
+msgstr "Aktualizaci nelze v aktuálním stavu zrušit. Obnovte stav."
+
+msgid "Installation has finished. Recover the update to finish saving its result."
+msgstr "Instalace byla dokončena. Obnovte aktualizaci pro dokončení uložení výsledku."
+
+msgid "Installed changes were not undone. Recovery files were kept. Check the printer before using it."
+msgstr "Nainstalované změny nebyly vráceny. Soubory pro obnovení byly zachovány. Před použitím tiskárnu zkontrolujte."
+
+msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr "Zrušit tuto neúspěšnou aktualizaci? Úloha skončí bez vrácení nainstalovaných změn. Soubory pro obnovení budou zachovány. Před použitím tiskárnu zkontrolujte."
