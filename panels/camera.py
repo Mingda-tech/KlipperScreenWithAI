@@ -6,7 +6,6 @@ import time
 
 gi.require_version("Gtk", "3.0")
 from gi.repository import Gtk, GLib
-from contextlib import suppress
 from ks_includes.screen_panel import ScreenPanel
 
 
@@ -63,28 +62,10 @@ class Panel(ScreenPanel):
         if '/webrtc' in url:
             self._screen.show_popup_message(_('WebRTC is not supported by the backend trying Stream'))
             url = url.replace('/webrtc', '/stream')
-        vf = ""
-        if cam["flip_horizontal"]:
-            vf += "hflip,"
-        if cam["flip_vertical"]:
-            vf += "vflip,"
-        vf += f"rotate:{cam['rotation'] * 3.14159 / 180}"
-        logging.info(f"video filters: {vf}")
-
         if self.mpv:
             self.mpv.terminate()
         self.mpv = mpv.MPV(fullscreen=True, log_handler=self.log, vo='gpu,wlshm,xv,x11')
-
-        self.mpv.vf = vf
-
-        with suppress(Exception):
-            self.mpv.profile = 'sw-fast'
-
-        # LOW LATENCY PLAYBACK
-        with suppress(Exception):
-            self.mpv.profile = 'low-latency'
-        self.mpv.untimed = True
-        self.mpv.audio = 'no'
+        self._configure_playback(cam)
 
         @self.mpv.on_key_press('MBTN_LEFT' or 'MBTN_LEFT_DBL')
         def clicked():
@@ -105,6 +86,52 @@ class Panel(ScreenPanel):
             logging.exception(f"Unexpected error during playback: {e}")
         finally:
             self.stop_playback()        
+
+    def _set_mpv_option(self, name, value):
+        try:
+            setattr(self.mpv, name, value)
+        except Exception as e:
+            logging.warning("Unable to set camera MPV option %s=%r: %s", name, value, e)
+            return False
+        logging.debug("Camera MPV option %s=%r", name, value)
+        return True
+
+    def _configure_playback(self, cam):
+        for profile in ('sw-fast', 'low-latency'):
+            try:
+                self.mpv.command('apply-profile', profile)
+            except Exception as e:
+                logging.warning("Unable to apply camera MPV profile %s: %s", profile, e)
+        # Apply these after the profiles, whose contents depend on the libmpv version.
+        # This limits player prefetch; it cannot clear data already queued upstream.
+        self._set_mpv_option('cache', 'no')
+        self._set_mpv_option('cache_pause', False)
+        self._set_mpv_option('demuxer_readahead_secs', 0)
+        self.mpv.untimed = True
+        self.mpv.audio = 'no'
+
+        filters = []
+        if cam['flip_horizontal']:
+            filters.append('hflip')
+        if cam['flip_vertical']:
+            filters.append('vflip')
+        rotation = float(cam['rotation']) % 360
+        output_rotation = 0
+        if rotation in (90, 180, 270):
+            # The GPU VO can rotate by right angles without a CPU rotate filter.
+            if self._set_mpv_option('video_rotate', int(rotation)):
+                output_rotation = int(rotation)
+            else:
+                # Keep the entire frame and avoid interpolating right angles.
+                filters.extend({
+                    90: ('transpose=clock',),
+                    180: ('hflip', 'vflip'),
+                    270: ('transpose=cclock',),
+                }[rotation])
+        elif rotation:
+            filters.append(f'rotate:{rotation}*PI/180')
+        self.mpv.vf = ','.join(filters)
+        logging.info("Camera transforms: video-rotate=%s, vf=%s", output_rotation, ','.join(filters) or 'none')
 
     def stop_playback(self):
         logging.info("Stopping video playback")
