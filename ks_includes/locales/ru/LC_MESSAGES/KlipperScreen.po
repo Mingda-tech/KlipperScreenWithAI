@@ -1963,9 +1963,6 @@ msgstr "Мониторинг"
 msgid "Not Watching"
 msgstr "Не контролирует"
 
-msgid "Default Settings"
-msgstr "Настройки по умолчанию"
-
 msgid "Sensitivity"
 msgstr "Чувствительность"
 
@@ -1975,23 +1972,11 @@ msgstr "Низкий"
 msgid "High"
 msgstr "Высокий"
 
-msgid "Action"
-msgstr "Действие"
-
 msgid "Notify Only"
 msgstr "Только уведомлять"
 
 msgid "Auto Pause"
 msgstr "Автоматическая пауза"
-
-msgid "Follow Default"
-msgstr "Следовать по умолчанию"
-
-msgid "Detection Types"
-msgstr "Типы обнаружения"
-
-msgid "Configure"
-msgstr "Настроить"
 
 msgid "No detection types are available for this printer"
 msgstr "Для этого принтера не доступны типы обнаружения."
@@ -1999,41 +1984,8 @@ msgstr "Для этого принтера не доступны типы обн
 msgid "Safe mode"
 msgstr "Безопасный режим"
 
-msgid "Applied"
-msgstr "Прикладной"
-
-msgid "Synced"
-msgstr "Синхронизировано"
-
-msgid "Applied locally"
-msgstr "Применяется локально"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Применено локально, ожидание синхронизации с облаком"
-
 msgid "Applying on this printer"
 msgstr "Применение на этом принтере"
-
-msgid "Waiting for cloud sync"
-msgstr "Ожидание синхронизации с облаком"
-
-msgid "Syncing with cloud"
-msgstr "Синхронизация с облаком"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Применяется локально, объединяя настройки облака"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Применяется локально, конфликт настроек облака"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Применено локально, синхронизация с облаком не удалась."
-
-msgid "Sync failed"
-msgstr "Синхронизация не удалась"
-
-msgid "Unsaved changes"
-msgstr "Несохраненные изменения"
 
 msgid "Reloading current settings"
 msgstr "Перезагрузка текущих настроек"
@@ -2115,9 +2067,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Выкл."
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "При проверке на наличие посторонних предметов перед печатью параметр «Критический» блокирует печать только при выборе автоматической паузы."
@@ -2646,3 +2595,133 @@ msgstr "Установленные изменения не отменены. Ф�
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Отменить неудачное обновление? Задача будет завершена без отмены установленных изменений. Файлы восстановления будут сохранены. Проверьте принтер перед использованием."
+
+msgid "Agree and Participate"
+msgstr "Согласиться и участвовать"
+
+msgid "Allow Live View"
+msgstr "Разрешить трансляцию"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Разрешить пользователям с правом доступа смотреть прямую трансляцию с этого принтера через сервисы MINGDA. Эта настройка не включает сохранение или отправку снимков ИИ и не даёт согласия на обучение ИИ. Её можно отключить в любой момент. Локальное обнаружение дефектов с помощью ИИ продолжит работать."
+
+msgid "Allow remote live view?"
+msgstr "Разрешить удалённый просмотр в реальном времени?"
+
+msgid "Applying privacy settings..."
+msgstr "Применение настроек конфиденциальности…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Пользователи с правом доступа могут смотреть прямую трансляцию с этого принтера в приложении MINGDA3D. Удалённое наблюдение не даёт согласия на обучение ИИ. Его можно отключить в любой момент."
+
+msgid "Camera Privacy"
+msgstr "Конфиденциальность камеры"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Не удалось подтвердить остановку передачи медиаданных."
+
+msgid "Device settings unavailable."
+msgstr "Настройки устройства недоступны."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Разрешить пользователям с правом доступа смотреть прямую трансляцию в приложении MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "Загрузка настроек конфиденциальности…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "В этой версии ПО принтера снимки новых инцидентов доступны в приложении, только если включены и программа улучшения ИИ, и удалённый просмотр в реальном времени."
+
+msgid "Participate in AI Improvement"
+msgstr "Участвовать в программе улучшения ИИ"
+
+msgid "Privacy Terms"
+msgstr "Условия конфиденциальности"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Настройки конфиденциальности были изменены в другом месте. Проверьте текущие настройки перед повторной попыткой."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Не удалось подтвердить настройки конфиденциальности. Выполняется повторная загрузка состояния устройства."
+
+msgid "Remote Live View"
+msgstr "Удалённый просмотр в реальном времени"
+
+msgid "Remote Monitoring"
+msgstr "Удалённое наблюдение"
+
+msgid "Retry Closing Media"
+msgstr "Повторить остановку передачи"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Настройки сохранены на принтере. Ожидание синхронизации с облаком."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Отправлять в MINGDA отдельные снимки процесса печати и результаты обнаружения."
+
+msgid "Stopping media transmission..."
+msgstr "Остановка передачи медиаданных…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Версия условий: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Обновите SDK, чтобы управлять удалённой видеотрансляцией отдельно от сохранения и отправки снимков ИИ. Уже выданные разрешения по-прежнему можно отозвать."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Обновите SDK, чтобы управлять разрешениями на видео и снимки по отдельности."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Когда участие в программе отключено, новые снимки, фиксирующие результаты работы ИИ, не сохраняются и не отправляются, даже если включено удалённое наблюдение."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "С вашего согласия MINGDA будет загружать в облако отдельные снимки процесса печати и результаты обнаружения для обучения, оценки и улучшения моделей обнаружения дефектов печати. В кадр могут попасть ваши печатные модели и то, что находится рядом."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Выйти из программы можно в любой момент. Отказ от участия или выход из программы не влияет на локальное обнаружение дефектов с помощью ИИ и удалённое наблюдение."
+
+msgid "Your choice"
+msgstr "Ваш выбор"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Если вы присоединитесь к программе, принтер будет отправлять выбранные снимки печати и результаты обнаружения дефектов в облако MINGDA для обучения и оценки моделей обнаружения дефектов печати. Вы можете выйти из программы в любой момент."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Программа улучшения ИИ сейчас недоступна."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Следит за дефектами и может уведомить вас или приостановить печать."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Обнаруживает спутанный филамент при неудачной печати."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Обнаруживает скопление материала вокруг сопла."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Перед печатью проверяет платформу на посторонние предметы."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Обнаруживает зазоры из-за недостаточной экструзии."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Обнаруживает избыток материала из-за чрезмерной экструзии."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Обнаруживает отрыв краёв модели от платформы."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Приостанавливает печать и уведомляет о серьёзных дефектах."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Уведомляет при обнаружении дефекта. Печать продолжается."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Некоторые типы обнаружения используют автоматическую паузу. Измените этот переключатель, чтобы настроить её для всех."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Автоматическая пауза недоступна. При обнаружении будут отправляться только уведомления."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "Обнаружение ИИ отключено. Ваши настройки сохранены."

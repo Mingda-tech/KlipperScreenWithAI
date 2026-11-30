@@ -1782,9 +1782,6 @@ msgstr "Stebėjimas"
 msgid "Not Watching"
 msgstr "Ne stebėjimas"
 
-msgid "Default Settings"
-msgstr "Numatytieji nustatymai"
-
 msgid "Sensitivity"
 msgstr "Jautrumas"
 
@@ -1794,23 +1791,11 @@ msgstr "Žemas"
 msgid "High"
 msgstr "Aukštas"
 
-msgid "Action"
-msgstr "Veiksmas"
-
 msgid "Notify Only"
 msgstr "Tik pranešti"
 
 msgid "Auto Pause"
 msgstr "Automatinė pauzė"
-
-msgid "Follow Default"
-msgstr "Sekite numatytuosius nustatymus"
-
-msgid "Detection Types"
-msgstr "Aptikimo tipai"
-
-msgid "Configure"
-msgstr "Konfigūruoti"
 
 msgid "No detection types are available for this printer"
 msgstr "Šiam spausdintuvui nėra jokių aptikimo tipų"
@@ -1818,41 +1803,8 @@ msgstr "Šiam spausdintuvui nėra jokių aptikimo tipų"
 msgid "Safe mode"
 msgstr "Saugus režimas"
 
-msgid "Applied"
-msgstr "Taikoma"
-
-msgid "Synced"
-msgstr "Sinchronizuota"
-
-msgid "Applied locally"
-msgstr "Taikoma lokaliai"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Taikoma vietoje, laukiama sinchronizavimo debesyje"
-
 msgid "Applying on this printer"
 msgstr "Taikant šį spausdintuvą"
-
-msgid "Waiting for cloud sync"
-msgstr "Laukiama debesies sinchronizavimo"
-
-msgid "Syncing with cloud"
-msgstr "Sinchronizuojama su debesimi"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Taikoma lokaliai, sujungiami debesies nustatymai"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Taikoma lokaliai, debesies nustatymai nesuderinami"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Pritaikyta vietoje, sinchronizuoti debesyje nepavyko"
-
-msgid "Sync failed"
-msgstr "Sinchronizuoti nepavyko"
-
-msgid "Unsaved changes"
-msgstr "Neišsaugoti pakeitimai"
 
 msgid "Reloading current settings"
 msgstr "Iš naujo įkeliami dabartiniai nustatymai"
@@ -1934,9 +1886,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Išjungta"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Prieš spausdinant svetimų objektų patikrą, kritinis spausdinimas blokuojamas tik tada, kai pasirenkama automatinė pauzė."
@@ -2468,3 +2417,133 @@ msgstr "Įdiegti pakeitimai neatšaukti. Atkūrimo failai išsaugoti. Prieš nau
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Atšaukti šį nepavykusį naujinimą? Užduotis bus baigta neatšaukiant įdiegtų pakeitimų. Atkūrimo failai bus išsaugoti. Prieš naudodami patikrinkite spausdintuvą."
+
+msgid "Agree and Participate"
+msgstr "Sutikti ir dalyvauti"
+
+msgid "Allow Live View"
+msgstr "Leisti tiesioginę peržiūrą"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Leiskite prieigos teisę turintiems naudotojams per MINGDA paslaugas tiesiogiai matyti šio spausdintuvo kameros vaizdą. Ši nuostata neįjungia DI aptikimo vaizdų įrašymo ar įkėlimo ir nesuteikia sutikimo mokyti DI. Ją galite bet kada išjungti. Tai neturės įtakos vietiniam gedimų aptikimui naudojant DI."
+
+msgid "Allow remote live view?"
+msgstr "Leisti nuotolinę tiesioginę peržiūrą?"
+
+msgid "Applying privacy settings..."
+msgstr "Taikomi privatumo nustatymai…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Prieigos teisę turintys naudotojai gali tiesiogiai matyti šio spausdintuvo kameros vaizdą MINGDA3D programėlėje. Nuotolinis stebėjimas nesuteikia sutikimo mokyti DI. Stebėjimą galite bet kada išjungti."
+
+msgid "Camera Privacy"
+msgstr "Kameros privatumas"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Nepavyko patvirtinti, kad vaizdo duomenų perdavimas sustabdytas."
+
+msgid "Device settings unavailable."
+msgstr "Įrenginio nustatymai nepasiekiami."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Leiskite prieigos teisę turintiems naudotojams tiesiogiai matyti kameros vaizdą MINGDA3D programėlėje."
+
+msgid "Loading privacy settings..."
+msgstr "Įkeliami privatumo nustatymai…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Naudojant šią spausdintuvo programinės įrangos versiją, naujų incidentų nuotraukos programėlėje matomos tik įjungus ir dalyvavimą DI tobulinimo programoje, ir nuotolinę tiesioginę peržiūrą."
+
+msgid "Participate in AI Improvement"
+msgstr "Dalyvauti DI tobulinimo programoje"
+
+msgid "Privacy Terms"
+msgstr "Privatumo sąlygos"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Privatumo nustatymai pakeisti kitur. Prieš bandydami dar kartą peržiūrėkite dabartinius nustatymus."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Nepavyko patvirtinti privatumo nustatymų. Iš naujo įkeliama įrenginio būsena."
+
+msgid "Remote Live View"
+msgstr "Nuotolinė tiesioginė peržiūra"
+
+msgid "Remote Monitoring"
+msgstr "Nuotolinis stebėjimas"
+
+msgid "Retry Closing Media"
+msgstr "Dar kartą stabdyti vaizdo duomenų perdavimą"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Išsaugota spausdintuve. Laukiama sinchronizavimo su debesija."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Siųsti MINGDA atrinktus spausdinimo proceso vaizdus ir aptikimo rezultatus."
+
+msgid "Stopping media transmission..."
+msgstr "Stabdomas vaizdo duomenų perdavimas…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Sąlygų versija: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Atnaujinkite SDK, kad galėtumėte atskirai valdyti nuotolinę vaizdo peržiūrą ir DI aptikimo vaizdų įrašymą bei įkėlimą. Jau suteiktus leidimus ir toliau galite atšaukti."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Atnaujinkite SDK, kad vaizdo transliacijoms ir nuotraukoms galėtumėte suteikti atskirus leidimus."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Išjungus dalyvavimą programoje, nauji DI aptikimo rezultatus fiksuojantys vaizdai nei išsaugomi, nei įkeliami, net jei nuotolinis stebėjimas įjungtas."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Gavusi jūsų sutikimą, MINGDA įkels atrinktus spausdinimo proceso vaizdus ir aptikimo rezultatus, kad galėtų mokyti, vertinti ir tobulinti spausdinimo defektų aptikimo modelius. Vaizduose gali matytis jūsų atspausdinti modeliai ir jų aplinka."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Iš programos galite bet kada pasitraukti. Atsisakymas dalyvauti ar pasitraukimas neturi įtakos vietiniam gedimų aptikimui naudojant DI ar nuotoliniam stebėjimui."
+
+msgid "Your choice"
+msgstr "Jūsų pasirinkimas"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Jei prisijungsite prie programos, jūsų spausdintuvas įkels atrinktus spausdinimo vaizdus ir aptikimo rezultatus į MINGDA debesiją, kad būtų galima mokyti ir vertinti spausdinimo defektų aptikimo modelius. Iš programos galite pasitraukti bet kada."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "DI tobulinimo programa šiuo metu nepasiekiama."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Stebi spausdinimo defektus ir gali pranešti arba pristabdyti spausdinimą."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Aptinka dėl nesėkmingo spausdinimo susipainiojusį filamentą."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Aptinka aplink antgalį besikaupiančią medžiagą."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Prieš spausdinant tikrina, ar ant platformos nėra pašalinių objektų."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Aptinka tarpus, atsiradusius dėl nepakankamo išspaudimo."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Aptinka medžiagos perteklių dėl per didelio išspaudimo."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Aptinka nuo platformos pakylančius gaminio kraštus."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Pristabdo spausdinimą ir praneša apie rimtus defektus."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Praneša aptikus defektą. Spausdinimas tęsiamas."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Kai kurie aptikimo tipai naudoja automatinę pauzę. Pakeiskite šį jungiklį, kad nustatymas galiotų visiems."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Automatinė pauzė nepasiekiama. Aptikus defektą bus tik siunčiami pranešimai."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI aptikimas išjungtas. Jūsų nustatymai išsaugoti."

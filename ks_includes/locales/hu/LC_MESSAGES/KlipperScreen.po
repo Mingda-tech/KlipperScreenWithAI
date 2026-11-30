@@ -1769,9 +1769,6 @@ msgstr "Monitoring"
 msgid "Not Watching"
 msgstr "Nem figyelni"
 
-msgid "Default Settings"
-msgstr "Alapértelmezett beállítások"
-
 msgid "Sensitivity"
 msgstr "Érzékenység"
 
@@ -1781,23 +1778,11 @@ msgstr "Alacsony"
 msgid "High"
 msgstr "Magas"
 
-msgid "Action"
-msgstr "Akció"
-
 msgid "Notify Only"
 msgstr "Csak értesítés"
 
 msgid "Auto Pause"
 msgstr "Automatikus szünet"
-
-msgid "Follow Default"
-msgstr "Kövesse az alapértelmezettet"
-
-msgid "Detection Types"
-msgstr "Észlelési típusok"
-
-msgid "Configure"
-msgstr "Konfigurálás"
 
 msgid "No detection types are available for this printer"
 msgstr "Ehhez a nyomtatóhoz nem állnak rendelkezésre észlelési típusok"
@@ -1805,41 +1790,8 @@ msgstr "Ehhez a nyomtatóhoz nem állnak rendelkezésre észlelési típusok"
 msgid "Safe mode"
 msgstr "Biztonságos mód"
 
-msgid "Applied"
-msgstr "Alkalmazva"
-
-msgid "Synced"
-msgstr "Szinkronizálva"
-
-msgid "Applied locally"
-msgstr "Helyben alkalmazva"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Helyben alkalmazva, felhő szinkronizálásra vár"
-
 msgid "Applying on this printer"
 msgstr "Jelentkezés ezen a nyomtatón"
-
-msgid "Waiting for cloud sync"
-msgstr "Várakozás a felhő szinkronizálására"
-
-msgid "Syncing with cloud"
-msgstr "Szinkronizálás felhővel"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Helyi alkalmazás, felhőbeállítások egyesítése"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Helyileg alkalmazva, a felhőbeállítások ütköznek"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Helyileg alkalmazva, a felhőszinkronizálás nem sikerült"
-
-msgid "Sync failed"
-msgstr "A szinkronizálás nem sikerült"
-
-msgid "Unsaved changes"
-msgstr "Nem mentett módosítások"
 
 msgid "Reloading current settings"
 msgstr "A jelenlegi beállítások újratöltése"
@@ -1921,9 +1873,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Ki"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "A nyomtatás előtti idegen objektumok ellenőrzéséhez a Kritikus funkció csak akkor tiltja le a nyomtatást, ha az Automatikus szünet van kiválasztva."
@@ -2455,3 +2404,133 @@ msgstr "A telepített módosítások nem lettek visszavonva. A helyreállítási
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Megszakítja ezt a sikertelen frissítést? A feladat befejeződik a telepített módosítások visszavonása nélkül. A helyreállítási fájlok megmaradnak. Használat előtt ellenőrizze a nyomtatót."
+
+msgid "Agree and Participate"
+msgstr "Elfogadom és csatlakozom"
+
+msgid "Allow Live View"
+msgstr "Élőkép engedélyezése"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "A hozzáférésre jogosult felhasználók a MINGDA szolgáltatásain keresztül láthatják a nyomtató élőképét. Ez a beállítás nem kapcsolja be az MI-észlelésekhez tartozó képek mentését vagy feltöltését, és nem ad engedélyt az MI tanítására. Bármikor kikapcsolhatod anélkül, hogy ez érintené a nyomtató helyi MI-alapú hibaészlelését."
+
+msgid "Allow remote live view?"
+msgstr "Engedélyezed a távoli élőképet?"
+
+msgid "Applying privacy settings..."
+msgstr "Adatvédelmi beállítások alkalmazása…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "A hozzáférésre jogosult felhasználók a MINGDA3D alkalmazásban láthatják a nyomtató élőképét. A távoli megfigyelés nem ad engedélyt az MI tanítására. A megfigyelést bármikor kikapcsolhatod."
+
+msgid "Camera Privacy"
+msgstr "A kamera adatvédelme"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Nem sikerült megerősíteni a médiaátvitel leállását."
+
+msgid "Device settings unavailable."
+msgstr "Az eszközbeállítások nem érhetők el."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Engedélyezd, hogy a hozzáférésre jogosult felhasználók láthassák az élőképet a MINGDA3D alkalmazásban."
+
+msgid "Loading privacy settings..."
+msgstr "Adatvédelmi beállítások betöltése…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Ezzel a nyomtatószoftverrel az új hibaeseményekről készült képek csak akkor jelennek meg az alkalmazásban, ha az MI-fejlesztési programban való részvétel és a távoli élőkép is be van kapcsolva."
+
+msgid "Participate in AI Improvement"
+msgstr "Részvétel az MI-fejlesztési programban"
+
+msgid "Privacy Terms"
+msgstr "Adatvédelmi feltételek"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Az adatvédelmi beállításokat máshol módosították. Újabb próbálkozás előtt ellenőrizd az aktuális beállításokat."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Nem sikerült megerősíteni az adatvédelmi beállításokat. Az eszköz állapotának újbóli betöltése folyamatban van."
+
+msgid "Remote Live View"
+msgstr "Távoli élőkép"
+
+msgid "Remote Monitoring"
+msgstr "Távoli megfigyelés"
+
+msgid "Retry Closing Media"
+msgstr "Médiaátvitel leállításának újrapróbálása"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "A beállításokat mentettük a nyomtatón. Várakozás a felhővel való szinkronizálásra."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "A nyomtatásról készült, kiválasztott képek és az észlelési eredmények elküldése a MINGDA részére."
+
+msgid "Stopping media transmission..."
+msgstr "Médiaátvitel leállítása…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "A feltételek verziója: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Frissítsd az SDK-t, hogy külön szabályozhasd a távoli élőképet és az MI-észlelésekhez tartozó képek mentését, illetve feltöltését. A már megadott engedélyeket továbbra is visszavonhatod."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Frissítsd az SDK-t, hogy külön engedélyeket használhass a videóhoz és a képekhez."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Ha kikapcsolod a programban való részvételt, az MI észleléseit dokumentáló új képeket a nyomtató akkor sem menti vagy tölti fel, ha a távoli megfigyelés be van kapcsolva."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "A hozzájárulásoddal a MINGDA feltölti a nyomtatásról készült, kiválasztott képeket és az észlelési eredményeket, hogy tanítsa, értékelje és fejlessze a nyomtatási hibákat felismerő modelleket. A képeken a kinyomtatott modelljeid és azok környezete is látható lehet."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Bármikor kiléphetsz a programból. A részvétel elutasítása vagy a kilépés nem érinti a helyi MI-alapú hibaészlelést és a távoli megfigyelést."
+
+msgid "Your choice"
+msgstr "A te döntésed"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Ha csatlakozol a programhoz, a nyomtatód feltölti a kiválasztott nyomtatási képeket és az észlelési eredményeket a MINGDA felhőjébe a nyomtatási hibákat észlelő modellek tanításához és értékeléséhez. A programból bármikor kiléphetsz."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Az MI-fejlesztési program jelenleg nem érhető el."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Figyeli a nyomtatási hibákat, és értesíthet vagy szüneteltetheti a nyomtatást."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Észleli a sikertelen nyomtatás során összegubancolódott szálat."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Észleli a fúvóka körül felhalmozódó anyagot."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Nyomtatás előtt ellenőrzi, van-e idegen tárgy a nyomtatólapon."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Észleli az elégtelen extrudálásból eredő hézagokat."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Észleli a túlzott extrudálásból eredő anyagtöbbletet."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Észleli a nyomtatólapról felváló széleket."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Szünetelteti a nyomtatást, és értesít a súlyos hibákról."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Értesít, ha hibát észlel. A nyomtatás folytatódik."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Egyes észlelési típusok automatikus szünetet használnak. Ezzel a kapcsolóval mindegyikre beállítható."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Az automatikus szünet nem érhető el. Az észlelés csak értesítést küld."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "Az AI-észlelés ki van kapcsolva. A beállítások megmaradnak."

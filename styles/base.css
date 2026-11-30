@@ -382,13 +382,9 @@ trough {
     padding: .2em .45em .35em;
 }
 
-.ai-body {
-    padding: .05em 0;
-}
-
 .ai-status-bar,
-.ai-save-bar,
-.ai-card {
+.ai-card,
+.ai-defects-card {
     background-color: alpha(@text, .045);
     border: .05em solid alpha(@text, .14);
     border-radius: .75em;
@@ -404,19 +400,15 @@ trough {
     border-left-color: @color4;
 }
 
-.ai-status-watching,
-.ai-save-synced {
+.ai-status-watching {
     border-left-color: @echo;
 }
 
-.ai-status-idle,
-.ai-save-warning,
-.ai-save-dirty {
+.ai-status-idle {
     border-left-color: @warning;
 }
 
-.ai-status-offline,
-.ai-save-error {
+.ai-status-offline {
     border-left-color: @error;
 }
 
@@ -437,16 +429,30 @@ trough {
     padding: .45em .6em .55em;
 }
 
-.ai-defaults-card {
-    padding: .18em .5em;
-}
-
 .ai-card-disabled {
     opacity: .58;
 }
 
+.ai-status-title,
 .ai-section-title {
-    padding: .05em .1em .2em;
+    font-size: 1.12em;
+}
+
+.ai-section-title {
+    padding: 0;
+}
+
+.ai-page-short .ai-card {
+    padding: .15em .55em .20em;
+}
+
+.ai-page-short .ai-section-title {
+    padding: 0;
+}
+
+.ai-page-short .ai-defect-row {
+    padding-top: .30em;
+    padding-bottom: .55em;
 }
 
 .ai-muted {
@@ -454,27 +460,46 @@ trough {
     font-size: .88em;
 }
 
-.ai-compact-row {
-    min-height: 2.25em;
-}
-
-.ai-setting-row,
 .ai-defect-row {
-    background-color: transparent;
-    border: 0;
-    border-top: .05em solid alpha(@text, .12);
-    border-radius: 0;
-    margin: 0;
-    padding: .08em .25em;
+    border-top: 1px solid alpha(@text, .30);
+    padding: .50em .15em .75em;
 }
 
-.ai-defect-row {
-    padding-left: .4em;
+.ai-defects-card {
+    padding: .42em .65em .05em;
 }
 
-.ai-global-setting {
-    border-top: 0;
-    padding: .04em .4em;
+.ai-intro {
+    padding: .08em .15em .65em;
+}
+
+.ai-action-label {
+    font-size: .88em;
+}
+
+.ai-description {
+    color: alpha(@text, .82);
+    font-size: .78em;
+}
+
+.ai-sensitivity-row {
+    padding-top: .20em;
+}
+
+.ai-field-label {
+    color: alpha(@text, .84);
+    font-size: .80em;
+}
+
+.ai-status-bar .ai-muted {
+    font-size: .80em;
+}
+
+/* Keep help text readable on the smaller printer displays. */
+.ai-page-short .ai-description,
+.ai-page-short .ai-field-label,
+.ai-page-short .ai-status-bar .ai-muted {
+    font-size: .88em;
 }
 
 switch.ai-compact-switch {
@@ -485,32 +510,41 @@ switch.ai-compact-switch {
 }
 
 switch.ai-compact-switch slider {
+    background-image: image(@theme_base_color);
     min-width: 1.55em;
     min-height: 1.55em;
     margin: .12em;
     border-radius: 2em;
 }
 
-combobox.ai-combo box button {
-    background-color: alpha(@text, .07);
-    border: .05em solid alpha(@text, .16);
-    border-radius: .55em;
-    margin: .12em 0;
-    padding: .35em .65em;
+.ai-choice-strip {
+    background-color: alpha(@text, .09);
+    border-radius: .38em;
+    padding: .10em;
 }
 
-button.ai-config-button {
+button.ai-choice {
     background-color: transparent;
-    border: 0;
-    border-radius: 2em;
-    margin: .08em;
-    min-height: 2em;
-    min-width: 2em;
-    padding: .1em;
+    border: 2px solid transparent;
+    border-radius: .30em;
+    margin: 0;
+    min-height: 1.55em;
+    padding: .10em .15em;
 }
 
-button.ai-config-button:active {
-    background-color: @active;
+button.ai-choice:hover,
+button.ai-choice:active {
+    background-color: alpha(@text, .10);
+}
+
+button.ai-choice:checked {
+    background-color: mix(@bg, @echo, .18);
+    border-color: mix(@echo, @text, .40);
+}
+
+button.ai-choice:checked label {
+    color: mix(@echo, @text, .65);
+    font-weight: bold;
 }
 
 .ai-settings-panel button:disabled,
@@ -518,40 +552,90 @@ switch.ai-compact-switch:disabled {
     opacity: .52;
 }
 
-.ai-save-bar {
-    min-height: 2.65em;
-    padding: .3em .4em .3em .55em;
-    border-left-width: .24em;
+/* Keep the normal appearance while autosave holds the input lock. */
+.ai-save-lock button.ai-choice:disabled,
+.ai-save-lock switch.ai-compact-switch:disabled,
+switch.ai-compact-switch.ai-save-lock:disabled {
+    opacity: 1;
 }
 
-.ai-save-loading {
-    border-left-color: @color4;
+.ai-save-lock button.ai-choice:disabled label {
+    color: inherit;
 }
 
-button.ai-apply-button {
-    background-color: @color3;
-    border: 0;
-    border-radius: .65em;
-    margin: .1em;
-    min-height: 2.4em;
-    padding: .15em .65em;
-    font-weight: 600;
+.ai-save-lock button.ai-choice:disabled:checked label {
+    color: mix(@echo, @text, .65);
 }
 
-button.ai-apply-button:active {
+.frame-item.privacy-setting-row,
+button.frame-item.privacy-navigation {
+    padding: .45em .6em;
+}
+
+.privacy-setting-row switch:not(:checked) {
+    background-color: mix(@bg, @text, .20);
+    border: 1px solid alpha(@text, .44);
+}
+
+/* Match the <big><b> headings used by Settings and Network. */
+.privacy-title,
+button.privacy-navigation label {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.privacy-description {
+    color: alpha(@text, .87);
+}
+
+button.privacy-navigation {
+    margin: 0;
+    min-height: 3.5em;
+}
+
+button.privacy-navigation label {
+    margin: 0;
+}
+
+.privacy-status {
+    padding: .25em .6em;
+    border-left: .14em solid alpha(@text, .48);
+}
+
+button.privacy-retry-button {
+    margin: 0;
+    padding: .12em .65em;
+    border: .05em solid alpha(@text, .24);
+    border-radius: .55em;
+    background-color: alpha(@text, .06);
+}
+
+button.privacy-navigation:hover,
+button.privacy-retry-button:hover {
+    background-color: alpha(@text, .10);
+}
+
+button.privacy-navigation:active,
+button.privacy-retry-button:active {
     background-color: @active;
 }
 
-button.ai-apply-button:disabled {
-    background-color: alpha(@text, .055);
-    opacity: .48;
+button.privacy-navigation:focus,
+button.privacy-retry-button:focus,
+.privacy-setting-row switch:focus,
+.ai-page button:focus {
+    outline-color: @text;
+    outline-style: solid;
+    outline-width: 2px;
+    outline-offset: -3px;
 }
 
-.ai-popover {
-    background-color: @bg;
-    border: .05em solid alpha(@text, .18);
-    border-radius: .7em;
-    padding: .55em .65em;
+.privacy-terms-page {
+    padding: .6em .95em .9em;
+}
+
+.privacy-terms-section {
+    padding: .15em 0;
 }
 
 .heatergraph {

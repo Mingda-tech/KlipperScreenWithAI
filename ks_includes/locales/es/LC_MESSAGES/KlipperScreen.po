@@ -1971,9 +1971,6 @@ msgstr "Monitoreo"
 msgid "Not Watching"
 msgstr "No monitorear"
 
-msgid "Default Settings"
-msgstr "Configuración predeterminada"
-
 msgid "Sensitivity"
 msgstr "Sensibilidad"
 
@@ -1983,23 +1980,11 @@ msgstr "Bajo"
 msgid "High"
 msgstr "Alto"
 
-msgid "Action"
-msgstr "acción"
-
 msgid "Notify Only"
 msgstr "Notificar sólo"
 
 msgid "Auto Pause"
 msgstr "Pausa automática"
-
-msgid "Follow Default"
-msgstr "Seguir predeterminado"
-
-msgid "Detection Types"
-msgstr "Tipos de detección"
-
-msgid "Configure"
-msgstr "Configurar"
 
 msgid "No detection types are available for this printer"
 msgstr "No hay tipos de detección disponibles para esta impresora"
@@ -2007,41 +1992,8 @@ msgstr "No hay tipos de detección disponibles para esta impresora"
 msgid "Safe mode"
 msgstr "Modo seguro"
 
-msgid "Applied"
-msgstr "Aplicado"
-
-msgid "Synced"
-msgstr "Sincronizado"
-
-msgid "Applied locally"
-msgstr "Aplicado localmente"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Aplicado localmente, esperando sincronización en la nube"
-
 msgid "Applying on this printer"
 msgstr "Aplicar en esta impresora"
-
-msgid "Waiting for cloud sync"
-msgstr "Esperando sincronización en la nube"
-
-msgid "Syncing with cloud"
-msgstr "Sincronización con la nube"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Aplicado localmente, fusionando configuraciones de nube"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Aplicado localmente, la configuración de la nube entra en conflicto"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Aplicado localmente, la sincronización en la nube falló"
-
-msgid "Sync failed"
-msgstr "Error de sincronización"
-
-msgid "Unsaved changes"
-msgstr "Cambios no guardados"
 
 msgid "Reloading current settings"
 msgstr "Recargar la configuración actual"
@@ -2123,9 +2075,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Apagado"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Para la verificación de objetos extraños previa a la impresión, Crítico bloquea la impresión solo cuando se selecciona Pausa automática."
@@ -2657,3 +2606,133 @@ msgstr "Los cambios instalados no se han deshecho. Se han conservado los archivo
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "¿Cancelar esta actualización fallida? Se finalizará la tarea sin deshacer los cambios instalados. Se conservarán los archivos de recuperación. Compruebe la impresora antes de usarla."
+
+msgid "Agree and Participate"
+msgstr "Aceptar y participar"
+
+msgid "Allow Live View"
+msgstr "Permitir vídeo en directo"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Permita que las cuentas autorizadas vean el vídeo en directo de esta impresora a través de los servicios de MINGDA. Este ajuste no activa el guardado ni la subida de imágenes de detección por IA, ni autoriza el entrenamiento de la IA. Puede desactivarlo en cualquier momento sin que la detección local por IA se vea afectada."
+
+msgid "Allow remote live view?"
+msgstr "¿Permitir el vídeo en directo a distancia?"
+
+msgid "Applying privacy settings..."
+msgstr "Aplicando los ajustes de privacidad…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Las cuentas autorizadas pueden ver el vídeo en directo de esta impresora en la aplicación MINGDA3D. La supervisión remota no autoriza el entrenamiento de la IA. Puede desactivarla en cualquier momento."
+
+msgid "Camera Privacy"
+msgstr "Privacidad de la cámara"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "No se ha podido confirmar que se haya detenido la transmisión de contenido multimedia."
+
+msgid "Device settings unavailable."
+msgstr "Los ajustes del dispositivo no están disponibles."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Permitir que las cuentas autorizadas vean el vídeo en directo en la aplicación MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "Cargando los ajustes de privacidad…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Con esta versión del software de la impresora, las nuevas fotos de incidentes solo están disponibles en la aplicación si se han activado tanto la participación en el programa de mejora de la IA como el vídeo en directo a distancia."
+
+msgid "Participate in AI Improvement"
+msgstr "Participar en el programa de mejora de la IA"
+
+msgid "Privacy Terms"
+msgstr "Condiciones de privacidad"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Los ajustes de privacidad se han modificado desde otro lugar. Revise los ajustes actuales antes de volver a intentarlo."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "No se han podido confirmar los ajustes de privacidad. Se está volviendo a cargar el estado del dispositivo."
+
+msgid "Remote Live View"
+msgstr "Vídeo en directo a distancia"
+
+msgid "Remote Monitoring"
+msgstr "Supervisión remota"
+
+msgid "Retry Closing Media"
+msgstr "Reintentar detener la transmisión"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Ajustes guardados en la impresora. Pendiente de sincronización con la nube."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Enviar a MINGDA una selección de imágenes de impresión y los resultados de detección."
+
+msgid "Stopping media transmission..."
+msgstr "Deteniendo la transmisión de contenido multimedia…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Versión de las condiciones: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Actualice el SDK para gestionar el vídeo remoto por separado del guardado y la subida de imágenes de detección por IA. Puede seguir desactivando los permisos existentes."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Actualice el SDK para utilizar permisos independientes para los vídeos y las imágenes."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Si el programa está desactivado, no se guardan ni se suben nuevas imágenes que documenten las detecciones de la IA, aunque la supervisión remota esté activada."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Con su consentimiento, MINGDA subirá una selección de imágenes de impresión y los resultados de detección para entrenar, evaluar y mejorar los modelos de detección de defectos de impresión. Las imágenes pueden mostrar sus modelos impresos y su entorno."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Puede salir del programa en cualquier momento. Rechazar la participación o salir del programa no afecta a la detección local por IA ni a la supervisión remota."
+
+msgid "Your choice"
+msgstr "Su elección"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Si participa en el programa, su impresora subirá a la nube de MINGDA imágenes de impresión seleccionadas y los resultados de detección para entrenar y evaluar modelos de detección de defectos de impresión. Puede salir del programa en cualquier momento."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "El programa de mejora de la IA no está disponible en este momento."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Supervisa defectos de impresión y puede avisarte o pausar la impresión."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Detecta filamento enredado por fallos de impresión."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Detecta material acumulado alrededor de la boquilla."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Comprueba si hay objetos extraños en la placa antes de imprimir."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Detecta huecos causados por una extrusión insuficiente."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Detecta material sobrante por una extrusión excesiva."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Detecta bordes de la pieza que se levantan de la placa."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Pausa la impresión y te avisa de defectos graves."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Te avisa cuando se detecta un defecto. La impresión continúa."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Algunos tipos de detección usan la pausa automática. Cambia este interruptor para aplicarla a todos."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "La pausa automática no está disponible. Las detecciones solo enviarán avisos."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "La detección con IA está desactivada. Se conserva tu configuración."

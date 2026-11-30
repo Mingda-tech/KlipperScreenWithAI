@@ -1878,9 +1878,6 @@ msgstr "İzleme"
 msgid "Not Watching"
 msgstr "İzlenmiyor"
 
-msgid "Default Settings"
-msgstr "Varsayılan Ayarlar"
-
 msgid "Sensitivity"
 msgstr "Hassasiyet"
 
@@ -1890,23 +1887,11 @@ msgstr "Düşük"
 msgid "High"
 msgstr "Yüksek"
 
-msgid "Action"
-msgstr "Eylem"
-
 msgid "Notify Only"
 msgstr "Yalnızca Bildir"
 
 msgid "Auto Pause"
 msgstr "Otomatik Duraklatma"
-
-msgid "Follow Default"
-msgstr "Varsayılanı Takip Et"
-
-msgid "Detection Types"
-msgstr "Algılama Türleri"
-
-msgid "Configure"
-msgstr "Yapılandır"
 
 msgid "No detection types are available for this printer"
 msgstr "Bu yazıcı için algılama türü mevcut değil"
@@ -1914,41 +1899,8 @@ msgstr "Bu yazıcı için algılama türü mevcut değil"
 msgid "Safe mode"
 msgstr "Güvenli mod"
 
-msgid "Applied"
-msgstr "Uygulandı"
-
-msgid "Synced"
-msgstr "Senkronize edildi"
-
-msgid "Applied locally"
-msgstr "Yerel olarak uygulanır"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Yerel olarak uygulandı, bulut senkronizasyonu bekleniyor"
-
 msgid "Applying on this printer"
 msgstr "Bu yazıcıda uygulanıyor"
-
-msgid "Waiting for cloud sync"
-msgstr "Bulut senkronizasyonu bekleniyor"
-
-msgid "Syncing with cloud"
-msgstr "Bulutla senkronizasyon"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Yerel olarak uygulanır, bulut ayarları birleştirilir"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Yerel olarak uygulandı, bulut ayarları çakışıyor"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Yerel olarak uygulandı, bulut senkronizasyonu başarısız oldu"
-
-msgid "Sync failed"
-msgstr "Senkronizasyon başarısız oldu"
-
-msgid "Unsaved changes"
-msgstr "Kaydedilmemiş değişiklikler"
 
 msgid "Reloading current settings"
 msgstr "Mevcut ayarlar yeniden yükleniyor"
@@ -2030,9 +1982,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Kapalı"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Baskı öncesi yabancı nesne kontrolü için Kritik, yalnızca Otomatik Duraklat seçildiğinde yazdırmayı engeller."
@@ -2561,3 +2510,133 @@ msgstr "Yüklenen değişiklikler geri alınmadı. Kurtarma dosyaları saklandı
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Başarısız güncelleme iptal edilsin mi? Yüklenen değişiklikler geri alınmadan görev sonlandırılır. Kurtarma dosyaları saklanır. Kullanmadan önce yazıcıyı kontrol edin."
+
+msgid "Agree and Participate"
+msgstr "Onayla ve katıl"
+
+msgid "Allow Live View"
+msgstr "Canlı izlemeye izin ver"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Yetkili hesapların MINGDA hizmetleri üzerinden bu yazıcıdan canlı görüntü izlemesine izin verir. Bu ayar, yapay zekâ tespit görüntülerinin kaydedilmesini veya yüklenmesini etkinleştirmez ve yapay zekâ eğitimine izin vermez. Yazıcıdaki yapay zekâ tespitini etkilemeden bu ayarı istediğiniz zaman kapatabilirsiniz."
+
+msgid "Allow remote live view?"
+msgstr "Uzaktan canlı izlemeye izin verilsin mi?"
+
+msgid "Applying privacy settings..."
+msgstr "Gizlilik ayarları uygulanıyor…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Yetkili hesaplar MINGDA3D uygulamasında bu yazıcıdan canlı görüntü izleyebilir. Uzaktan izleme, yapay zekâ eğitimine izin vermez. Uzaktan izlemeyi istediğiniz zaman kapatabilirsiniz."
+
+msgid "Camera Privacy"
+msgstr "Kamera gizliliği"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Medya aktarımının durduğu doğrulanamadı."
+
+msgid "Device settings unavailable."
+msgstr "Cihaz ayarlarına erişilemiyor."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Yetkili hesapların MINGDA3D uygulamasında canlı görüntü izlemesine izin verir."
+
+msgid "Loading privacy settings..."
+msgstr "Gizlilik ayarları yükleniyor…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Yazıcı yazılımının bu sürümünde, yeni baskı sorunlarına ait fotoğraflar uygulamada yalnızca hem yapay zekâ geliştirme programı hem de uzaktan canlı izleme açıkken görüntülenebilir."
+
+msgid "Participate in AI Improvement"
+msgstr "Yapay zekâ geliştirme programına katıl"
+
+msgid "Privacy Terms"
+msgstr "Gizlilik koşulları"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Gizlilik ayarları başka bir yerden değiştirildi. Yeniden denemeden önce güncel ayarları gözden geçirin."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Gizlilik ayarları doğrulanamadı. Cihazın durumu yeniden yükleniyor."
+
+msgid "Remote Live View"
+msgstr "Uzaktan canlı izleme"
+
+msgid "Remote Monitoring"
+msgstr "Uzaktan izleme"
+
+msgid "Retry Closing Media"
+msgstr "Medya aktarımını durdurmayı yeniden dene"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Ayarlar yazıcıya kaydedildi. Bulutla eşitleme bekleniyor."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Seçili baskı görüntülerini ve tespit sonuçlarını MINGDA'ya gönderir."
+
+msgid "Stopping media transmission..."
+msgstr "Medya aktarımı durduruluyor…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Koşulların sürümü: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Uzaktan video izlemeyi yapay zekâ tespit görüntülerinin kaydedilmesi ve yüklenmesinden ayırmak için SDK'yı güncelleyin. Mevcut izinleri yine de kapatabilirsiniz."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Video ve görüntüler için ayrı izinler kullanmak üzere SDK'yı güncelleyin."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Program kapalıyken, uzaktan izleme açık olsa bile yapay zekâ tespitlerini belgeleyen yeni görüntüler kaydedilmez ve yüklenmez."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Onay verirseniz MINGDA, baskı kusurlarını tespit eden modelleri eğitmek, değerlendirmek ve iyileştirmek için seçili baskı görüntülerini ve tespit sonuçlarını yükler. Görüntülerde bastığınız modeller ve çevreleri görünebilir."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Programdan istediğiniz zaman ayrılabilirsiniz. Katılmamanız veya ayrılmanız, yazıcıdaki yapay zekâ tespitini ya da uzaktan izlemeyi etkilemez."
+
+msgid "Your choice"
+msgstr "Tercihiniz"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Programa katılırsanız yazıcınız, baskı kusurlarını tespit eden modelleri eğitmek ve değerlendirmek için seçilen baskı görüntülerini ve tespit sonuçlarını MINGDA bulutuna yükler. Programdan istediğiniz zaman ayrılabilirsiniz."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Yapay zekâ geliştirme programı şu anda kullanılamıyor."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Baskı kusurlarını izler, bildirim gönderebilir veya baskıyı duraklatabilir."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Başarısız baskı nedeniyle dolaşan filamenti algılar."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Nozul çevresinde biriken malzemeyi algılar."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Baskı öncesinde tablaya yabancı cisim kontrolü yapar."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Yetersiz ekstrüzyondan kaynaklanan boşlukları algılar."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Aşırı ekstrüzyondan kaynaklanan malzeme fazlalığını algılar."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Model kenarlarının tabladan kalkmasını algılar."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Ciddi kusurlarda baskıyı duraklatır ve bildirim gönderir."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Bir kusur algılandığında bildirim gönderir. Baskı devam eder."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Bazı algılama türleri Otomatik Duraklatma kullanır. Tümüne uygulamak için bu anahtarı değiştirin."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Otomatik Duraklatma kullanılamıyor. Algılamalar yalnızca bildirim gönderecek."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "Yapay zekâ algılama kapalı. Ayarlarınız korunur."

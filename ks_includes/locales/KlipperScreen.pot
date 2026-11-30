@@ -648,9 +648,6 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-msgid "Default Settings"
-msgstr ""
-
 msgid "No detection types are available for this printer"
 msgstr ""
 
@@ -819,24 +816,6 @@ msgstr ""
 msgid "mm³/s"
 msgstr ""
 
-msgid "Unsaved changes"
-msgstr ""
-
-msgid "Synced"
-msgstr ""
-
-msgid "Syncing with cloud"
-msgstr ""
-
-msgid "Applied locally, merging cloud settings"
-msgstr ""
-
-msgid "Applied locally, cloud settings conflict"
-msgstr ""
-
-msgid "Applied locally, cloud sync failed"
-msgstr ""
-
 msgid "Reloading current settings"
 msgstr ""
 
@@ -874,9 +853,6 @@ msgid "Print state is unavailable"
 msgstr ""
 
 msgid "AI model version mismatch"
-msgstr ""
-
-msgid "Off"
 msgstr ""
 
 msgid "Danger: Water-cooling system has low water level!"
@@ -922,43 +898,16 @@ msgstr ""
 msgid "High"
 msgstr ""
 
-msgid "Action"
-msgstr ""
-
 msgid "Notify Only"
 msgstr ""
 
 msgid "Auto Pause"
 msgstr ""
 
-msgid "Follow Default"
-msgstr ""
-
-msgid "Detection Types"
-msgstr ""
-
-msgid "Configure"
-msgstr ""
-
 msgid "Safe mode"
 msgstr ""
 
-msgid "Applied"
-msgstr ""
-
-msgid "Applied locally"
-msgstr ""
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr ""
-
 msgid "Applying on this printer"
-msgstr ""
-
-msgid "Waiting for cloud sync"
-msgstr ""
-
-msgid "Sync failed"
 msgstr ""
 
 msgid "Disabled by user"
@@ -1435,4 +1384,209 @@ msgid "Installed changes were not undone. Recovery files were kept. Check the pr
 msgstr ""
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+msgstr ""
+
+
+msgid "AI Improvement Plan Details"
+msgstr ""
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr ""
+
+msgid "AI improvement is unavailable until its storage region and retention information are configured. You can still leave the plan."
+msgstr ""
+
+msgid "Agree and Enable"
+msgstr ""
+
+msgid "Agree and Participate"
+msgstr ""
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr ""
+
+msgid "Allow authorized accounts to view live video in the App. This setting does not enable AI image saving or uploads."
+msgstr ""
+
+msgid "Applied locally. Cloud permission update is pending."
+msgstr ""
+
+msgid "Applying privacy settings..."
+msgstr ""
+
+msgid "AI image saving, uploads and remote video are off. Text-only incident alerts remain available."
+msgstr ""
+
+msgid "Enable Remote Monitoring"
+msgstr ""
+
+msgid "Loading privacy settings..."
+msgstr ""
+
+msgid "Not Now"
+msgstr ""
+
+msgid "Participate in AI Improvement"
+msgstr ""
+
+msgid "Privacy and Remote Access"
+msgstr ""
+
+msgid "Privacy settings applied."
+msgstr ""
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr ""
+
+msgid "Privacy settings could not be applied. Closing media transmission has not been confirmed; retry or check the device service."
+msgstr ""
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr ""
+
+msgid "Privacy settings unavailable. Refresh to read the device state."
+msgstr ""
+
+msgid "Remote Monitoring"
+msgstr ""
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is off."
+msgstr ""
+
+msgid "Retry Closing Media"
+msgstr ""
+
+msgid "Stopping media transmission..."
+msgstr ""
+
+msgid "These settings do not change local AI detection, automatic pause or local camera preview."
+msgstr ""
+
+msgid "Voluntarily share print images and detection results to improve AI detection."
+msgstr ""
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr ""
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr ""
+
+msgid "Participation is optional. This setting takes effect separately from AI detection settings."
+msgstr ""
+
+msgid "Refresh Settings"
+msgstr ""
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is on."
+msgstr ""
+
+msgid "Remote video is on. AI image saving and uploads are off; text-only incident alerts remain available."
+msgstr ""
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr ""
+
+msgid "AI Improvement"
+msgstr ""
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr ""
+
+msgid "Privacy Terms"
+msgstr ""
+
+msgid "Device settings unavailable."
+msgstr ""
+
+msgid "Could not confirm that media transmission stopped."
+msgstr ""
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr ""
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr ""
+
+msgid "Your choice"
+msgstr ""
+
+msgid "Terms version: {version}"
+msgstr ""
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr ""
+
+msgid "Camera Privacy"
+msgstr ""
+
+msgid "Remote Live View"
+msgstr ""
+
+msgid "Share AI Training Images"
+msgstr ""
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr ""
+
+msgid "Share AI training images?"
+msgstr ""
+
+msgid "Allow remote live view?"
+msgstr ""
+
+msgid "Authorized accounts can watch this printer live in the MINGDA3D app. This permission covers live video only. You can turn it off at any time."
+msgstr ""
+
+msgid "Allow Sharing"
+msgstr ""
+
+msgid "Allow Live View"
+msgstr ""
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr ""
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr ""
+
+msgid "The AI improvement program is currently unavailable."
+msgstr ""
+
+msgid "Spaghetti Detection"
+msgstr ""
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr ""
+
+msgid "Detects material building up around the nozzle."
+msgstr ""
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr ""
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr ""
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr ""
+
+msgid "Detects print edges lifting off the build plate."
+msgstr ""
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr ""
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr ""
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr ""
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr ""
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr ""
+
+msgid "Notifies you when a defect is detected. Printing continues."
 msgstr ""

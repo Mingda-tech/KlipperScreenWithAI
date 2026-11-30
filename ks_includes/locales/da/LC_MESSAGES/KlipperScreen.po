@@ -594,7 +594,7 @@ msgid "Retraction Speed"
 msgstr ""
 
 msgid "Retry"
-msgstr ""
+msgstr "Prøv igen"
 
 msgid "Retrying"
 msgstr ""
@@ -1803,9 +1803,6 @@ msgstr "Overvågning"
 msgid "Not Watching"
 msgstr "Ikke overvågning"
 
-msgid "Default Settings"
-msgstr "Standardindstillinger"
-
 msgid "Sensitivity"
 msgstr "Følsomhed"
 
@@ -1815,23 +1812,11 @@ msgstr "Lav"
 msgid "High"
 msgstr "Høj"
 
-msgid "Action"
-msgstr "Handling"
-
 msgid "Notify Only"
 msgstr "Giv kun besked"
 
 msgid "Auto Pause"
-msgstr "Auto Pause"
-
-msgid "Follow Default"
-msgstr "Følg standard"
-
-msgid "Detection Types"
-msgstr "Detektionstyper"
-
-msgid "Configure"
-msgstr "Konfigurer"
+msgstr "Automatisk pause"
 
 msgid "No detection types are available for this printer"
 msgstr "Ingen registreringstyper er tilgængelige for denne printer"
@@ -1839,41 +1824,8 @@ msgstr "Ingen registreringstyper er tilgængelige for denne printer"
 msgid "Safe mode"
 msgstr "Sikker tilstand"
 
-msgid "Applied"
-msgstr "Anvendt"
-
-msgid "Synced"
-msgstr "Synkroniseret"
-
-msgid "Applied locally"
-msgstr "Anvendes lokalt"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Anvendt lokalt, venter på skysynkronisering"
-
 msgid "Applying on this printer"
 msgstr "Ansøger på denne printer"
-
-msgid "Waiting for cloud sync"
-msgstr "Venter på skysynkronisering"
-
-msgid "Syncing with cloud"
-msgstr "Synkroniserer med skyen"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Anvendt lokalt, fletning af skyindstillinger"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Anvendt lokalt, skyindstillinger er i konflikt"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Anvendt lokalt, skysynkronisering mislykkedes"
-
-msgid "Sync failed"
-msgstr "Synkronisering mislykkedes"
-
-msgid "Unsaved changes"
-msgstr "Ikke-gemte ændringer"
 
 msgid "Reloading current settings"
 msgstr "Genindlæser aktuelle indstillinger"
@@ -1955,9 +1907,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Fra"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Til tjek af fremmedobjekt før udskrivning blokerer Kritisk kun udskrivning, når Auto Pause er valgt."
@@ -2489,3 +2438,133 @@ msgstr "Installerede ændringer er ikke blevet fortrudt. Gendannelsesfiler er be
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Annuller denne mislykkede opdatering? Opgaven afsluttes uden at fortryde installerede ændringer. Gendannelsesfiler bevares. Kontrollér printeren før brug."
+
+msgid "Agree and Participate"
+msgstr "Acceptér og deltag"
+
+msgid "Allow Live View"
+msgstr "Tillad livevisning"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Giv konti med den nødvendige adgang lov til at se livevideo fra denne printer via MINGDAs tjenester. Denne indstilling aktiverer hverken lagring eller upload af billeder til AI og giver ikke samtykke til AI-træning. Du kan altid slå den fra uden at påvirke den lokale AI-detektion."
+
+msgid "Allow remote live view?"
+msgstr "Tillad livevisning på afstand?"
+
+msgid "Applying privacy settings..."
+msgstr "Anvender privatlivsindstillinger …"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Konti med den nødvendige adgang kan se livevideo fra denne printer i MINGDA3D-appen. Fjernovervågning giver ikke samtykke til AI-træning. Du kan til enhver tid slå fjernovervågning fra."
+
+msgid "Camera Privacy"
+msgstr "Privatliv for kameraet"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Det kunne ikke bekræftes, at medieoverførslen er stoppet."
+
+msgid "Device settings unavailable."
+msgstr "Enhedsindstillingerne er ikke tilgængelige."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Lad konti med den nødvendige adgang se livevideo i MINGDA3D-appen."
+
+msgid "Loading privacy settings..."
+msgstr "Indlæser privatlivsindstillinger …"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Med denne printersoftware vises nye billeder af hændelser kun i appen, når både AI-forbedringsprogrammet og livevisning på afstand er slået til."
+
+msgid "Participate in AI Improvement"
+msgstr "Deltag i AI-forbedringsprogrammet"
+
+msgid "Privacy Terms"
+msgstr "Privatlivsvilkår"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Privatlivsindstillingerne er ændret et andet sted. Tjek de aktuelle indstillinger, før du prøver igen."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Privatlivsindstillingerne kunne ikke bekræftes. Enhedens status indlæses igen."
+
+msgid "Remote Live View"
+msgstr "Livevisning på afstand"
+
+msgid "Remote Monitoring"
+msgstr "Fjernovervågning"
+
+msgid "Retry Closing Media"
+msgstr "Prøv at stoppe medieoverførslen igen"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Gemt på printeren. Venter på synkronisering med skyen."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Send udvalgte billeder fra udskrivningen og detektionsresultater til MINGDA."
+
+msgid "Stopping media transmission..."
+msgstr "Stopper medieoverførslen …"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Vilkårenes version: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Opdater SDK'et for at adskille adgang til livevideo på afstand fra lagring og upload af billeder til AI. Du kan stadig trække eksisterende tilladelser tilbage."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Opdater SDK'et for at kunne give særskilte tilladelser til video og billeder."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Når programmet er slået fra, bliver nye billeder, der dokumenterer AI-detektioner, hverken gemt eller uploadet, selv om fjernovervågning er slået til."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Med dit samtykke uploader MINGDA udvalgte billeder fra udskrivningen og detektionsresultater for at træne, evaluere og forbedre modeller til at opdage printfejl. Dine printede modeller og deres omgivelser kan ses på billederne."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Du kan til enhver tid afslutte din deltagelse. Det påvirker hverken lokal AI-detektion eller fjernovervågning, hvis du afslår eller afslutter din deltagelse."
+
+msgid "Your choice"
+msgstr "Dit valg"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Hvis du deltager, uploader din printer udvalgte billeder af printprocessen og resultater fra fejlregistreringen til MINGDA-skyen for at træne og evaluere modeller, der registrerer printfejl. Du kan til enhver tid afslutte din deltagelse."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "AI-forbedringsprogrammet er ikke tilgængeligt i øjeblikket."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Overvåger printfejl og kan give besked eller sætte printet på pause."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Registrerer sammenfiltret filament ved mislykkede print."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Registrerer materiale, der samler sig omkring dysen."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Kontrollerer byggepladen for fremmedlegemer før print."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Registrerer huller på grund af for lidt ekstrudering."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Registrerer overskydende materiale ved for meget ekstrudering."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Registrerer printkanter, der løfter sig fra byggepladen."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Sætter printet på pause og giver besked om alvorlige fejl."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Giver besked, når en fejl registreres. Printet fortsætter."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Nogle registreringstyper bruger automatisk pause. Skift denne indstilling for at anvende den på alle."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Automatisk pause er ikke tilgængelig. Registreringer giver kun besked."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI-registrering er slået fra. Dine indstillinger er bevaret."

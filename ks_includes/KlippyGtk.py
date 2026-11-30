@@ -311,3 +311,16 @@ class KlippyGtk:
         if self.screen._config.get_main_config().getboolean("show_scroll_steppers", fallback=True) and steppers:
             scroll.get_vscrollbar().get_style_context().add_class("with-steppers")
         return scroll
+
+    def ScrolledColumn(self, child, width_em, steppers=True, available_width=None):
+        """Center wide content while allowing compact touchscreens to use the full viewport."""
+        scroll = self.ScrolledWindow(steppers=steppers)
+        scroll.set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC)
+        # 1152 is the content width of the 1280-wide display after its action bar.
+        column_width = max(1152, round(width_em * self.font_size))
+        width = self.content_width if available_width is None else available_width
+        inset = max(0, (width - column_width) // 2)
+        scroll.set_margin_start(inset)
+        scroll.set_margin_end(inset)
+        scroll.add(child)
+        return scroll

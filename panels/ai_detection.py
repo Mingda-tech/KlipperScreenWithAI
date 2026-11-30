@@ -8,6 +8,7 @@ not evaluate confidence, aggregate detections, or decide printer actions.
 import logging
 import threading
 import uuid
+from copy import deepcopy
 
 import gi
 
@@ -24,17 +25,23 @@ from ks_includes.screen_panel import ScreenPanel
 
 PROTOCOL_VERSION = "AI_PLATFORM_V3"
 POLICY_SCHEMA_VERSION = 3
-SENSITIVITIES = ("LOW", "MEDIUM", "HIGH")
-ACTIONS = ("NOTIFY_ONLY", "AUTO_PAUSE")
-INHERIT = "INHERIT"
+AUTO_APPLY_DELAY_MS = 350
 DEFECT_TYPES = tuple(DEFECT_MODEL_KEYS)
 DEFECT_NAMES = {
-    "SPAGHETTI": "Spaghetti",
+    "SPAGHETTI": "Spaghetti Detection",
     "NOZZLE_BLOB": "Nozzle Blob",
     "FOREIGN_OBJECT": "Foreign Object",
     "UNDER_EXTRUSION": "Under Extrusion",
     "OVER_EXTRUSION": "Over Extrusion",
     "WARPING": "Warping",
+}
+DEFECT_DESCRIPTIONS = {
+    "SPAGHETTI": "Detects tangled filament caused by failed prints.",
+    "NOZZLE_BLOB": "Detects material building up around the nozzle.",
+    "FOREIGN_OBJECT": "Checks the build plate for foreign objects before printing.",
+    "UNDER_EXTRUSION": "Detects gaps caused by insufficient extrusion.",
+    "OVER_EXTRUSION": "Detects excess material caused by too much extrusion.",
+    "WARPING": "Detects print edges lifting off the build plate.",
 }
 REASON_NAMES = {
     "DISABLED_BY_USER": "Disabled by user",
@@ -58,25 +65,6 @@ REASON_NAMES = {
     "NO_VALID_POLICY": "No valid AI policy",
     "POLICY_NOT_READY": "No valid AI policy",
     "POLICY_SIGNATURE_INVALID": "Policy verification failed",
-}
-SYNC_NAMES = {
-    "SYNCED": "Synced",
-    "APPLIED": "Applied",
-    "LOCAL_APPLIED": "Applied locally",
-    "LOCAL_READY": "Applied locally",
-    "CACHE_LOADED": "Applied locally",
-    "LOCAL_APPLIED_PENDING": "Applied locally, waiting for cloud sync",
-    "LOCAL_PENDING_SYNC": "Applied locally, waiting for cloud sync",
-    "PENDING_LOCAL": "Applying on this printer",
-    "PENDING_CLOUD": "Waiting for cloud sync",
-    "WAITING_FOR_CLOUD_SYNC": "Applied locally, waiting for cloud sync",
-    "SYNCING": "Syncing with cloud",
-    "REBASING": "Applied locally, merging cloud settings",
-    "CONFLICT": "Applied locally, cloud settings conflict",
-    "FAILED": "Applied locally, cloud sync failed",
-    "ERROR": "Applied locally, cloud sync failed",
-    "FAILED_RETRYABLE": "Applied locally, cloud sync failed",
-    "FAILED_PERMANENT": "Applied locally, cloud sync failed",
 }
 SYNC_ONLY_REASONS = {
     "CLOUD_OFFLINE", "CLOUD_SYNC_FAILED", "CLOUD_SYNC_PENDING",
@@ -111,44 +99,6 @@ SYNC_FAILED_STATES = {
 
 def _translation_strings():
     """Keep dynamic strings discoverable by the gettext extractor."""
-    _("AI Detection")
-    _("Checking...")
-    _("Offline")
-    _("Watching")
-    _("Not Watching")
-    _("Settings")
-    _("Default Settings")
-    _("Enabled")
-    _("Sensitivity")
-    _("Low")
-    _("Medium")
-    _("High")
-    _("Action")
-    _("Notify Only")
-    _("Auto Pause")
-    _("Follow Default")
-    _("Detection Types")
-    _("Configure")
-    _("No detection types are available for this printer")
-    _("Safe mode")
-    _("Saved")
-    _("Error")
-    _("Applied")
-    _("Synced")
-    _("Applied locally")
-    _("Applied locally, waiting for cloud sync")
-    _("Applying on this printer")
-    _("Waiting for cloud sync")
-    _("Syncing with cloud")
-    _("Applied locally, merging cloud settings")
-    _("Applied locally, cloud settings conflict")
-    _("Applied locally, cloud sync failed")
-    _("Sync failed")
-    _("Unsaved changes")
-    _("Reloading current settings")
-    _("Settings could not be applied")
-    _("Settings unavailable")
-    _("Policy changed elsewhere. Latest settings will be reloaded.")
     _("Disabled by user")
     _("Unsupported printer model")
     _("AI Agent unavailable")
@@ -166,19 +116,20 @@ def _translation_strings():
     _("Muted for this print")
     _("All detection types are disabled")
     _("No valid AI policy")
-    _("AI configuration is being prepared")
     _("Policy verification failed")
-    _("Spaghetti")
+    _("Spaghetti Detection")
     _("Nozzle Blob")
     _("Under Extrusion")
     _("Over Extrusion")
     _("Warping")
     _("Foreign Object")
-    _("Off")
-    _("For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected.")
-    _("Safe mode is active. The pre-print check will notify only and will not block printing.")
+    _("Detects tangled filament caused by failed prints.")
+    _("Detects material building up around the nozzle.")
+    _("Checks the build plate for foreign objects before printing.")
+    _("Detects gaps caused by insufficient extrusion.")
+    _("Detects excess material caused by too much extrusion.")
+    _("Detects print edges lifting off the build plate.")
     _("AI Platform V3 is required")
-    _("Close")
 
 
 def _unwrap_response(response, expected_key=None):
@@ -200,41 +151,76 @@ def _policy_version(policy):
         return 0
 
 
+def _sensitivity(value, fallback=None):
+    level = str(value or "").upper()
+    return level if level in ("HIGH", "MEDIUM", "LOW") else fallback
+
+
+def _defect_settings_map(policy, key):
+    entries = canonical_defect_map(policy.get(key))
+    return {kind: item for kind, item in entries.items() if isinstance(item, dict)}
+
+
+class SensitivityChoices(Gtk.Box):
+    """Display the effective level and remember which level the device supplied."""
+
+    def __init__(self, title, on_changed):
+        super().__init__(orientation=Gtk.Orientation.HORIZONTAL, homogeneous=True, spacing=2)
+        self.get_style_context().add_class("ai-choice-strip")
+        self.buttons = {}
+        group = None
+        for value, text in (("HIGH", _("High")), ("MEDIUM", _("Medium")), ("LOW", _("Low"))):
+            button = Gtk.RadioButton.new_with_label_from_widget(group, text)
+            button.set_mode(False)
+            button.set_size_request(44, 44)
+            button.get_style_context().add_class("ai-choice")
+            button.get_accessible().set_name("{}: {}".format(title, text))
+            label = button.get_child()
+            label.set_line_wrap(True)
+            label.set_line_wrap_mode(Pango.WrapMode.WORD_CHAR)
+            label.set_justify(Gtk.Justification.CENTER)
+            self.pack_start(button, True, True, 0)
+            self.buttons[value] = button
+            group = button
+        self.load("MEDIUM")
+        for button in self.buttons.values():
+            button.connect("toggled", on_changed)
+
+    def load(self, value):
+        self.loaded_value = value
+        self.buttons[value].set_active(True)
+
+    def get_active_id(self):
+        return next(value for value, button in self.buttons.items() if button.get_active())
+
+
 class Panel(ScreenPanel):
     def __init__(self, screen, title):
         super().__init__(screen, title)
         self.menu = ["main_menu"]
         self._active = False
-        self._refreshing = False
+        self._client = screen.apiclient
+        self._refresh_generation = None
         self._refresh_pending = False
         self._updating_controls = False
-        self._saving = False
-        self._save_failed = False
-        self._conflict_reloading = False
+        self._apply_timer = None
+        self._save_request_id = None
+        self._unconfirmed_settings = None
+        self._action_mode_override = None
         self._dirty = False
         self._policy_loaded = False
-        self._refresh_completed = False
         self._protocol_ready = False
         self._status_request_ok = False
-        self._policy_request_ok = False
         self._policy_compatible = False
-        self._policy_generation = 0
-        self._pending_request_id = None
+        # KlipperScreen can reinitialize this same panel object for a different printer.
+        self._policy_generation = getattr(self, "_policy_generation", -1) + 1
         self._baseline_settings = None
-        self._editing_defect = None
         self._icon_cache = {}
         self.status_timeout = None
         self.status = {}
         self.policy = {}
         self.supported_defects = set()
-        self.defect_drafts = {
-            defect_type: {"sensitivity": INHERIT, "actionMode": INHERIT}
-            for defect_type in DEFECT_TYPES
-        }
-
         self.labels["main_menu"] = self._build_main_page()
-        self._build_defect_popover()
-        self._update_sync_summary()
         self._update_control_sensitivity()
         self._set_icon("status_icon", "info", 1.35)
         self.content.add(self.labels["main_menu"])
@@ -244,23 +230,21 @@ class Panel(ScreenPanel):
         return defect_type.lower()
 
     def _build_main_page(self):
-        page = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=10)
+        short_screen = self._screen.height <= 600
+        gap = 4 if short_screen else 10
+        page = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=gap)
         page.get_style_context().add_class("ai-page")
+        if short_screen:
+            page.get_style_context().add_class("ai-page-short")
         page.pack_start(self._build_status_bar(), False, False, 0)
 
-        body = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=10)
-        body.get_style_context().add_class("ai-body")
-        defaults = self._build_defaults_panel()
         defects = self._build_defects_panel()
-        self.labels["defaults_panel"] = defaults
         self.labels["defects_panel"] = defects
-        body.pack_start(defaults, False, False, 0)
-        body.pack_start(defects, False, False, 0)
 
         scroll = self._gtk.ScrolledWindow()
-        scroll.add(body)
+        scroll.set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC)
+        scroll.add(defects)
         page.pack_start(scroll, True, True, 0)
-        page.pack_end(self._build_save_bar(), False, False, 0)
         return page
 
     def _build_status_bar(self):
@@ -280,6 +264,7 @@ class Panel(ScreenPanel):
         text = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=1)
         text.set_valign(Gtk.Align.CENTER)
         self.labels["status"] = Gtk.Label(label=_("Checking..."))
+        self.labels["status"].get_style_context().add_class("ai-status-title")
         self.labels["status"].set_halign(Gtk.Align.START)
         self.labels["status"].set_xalign(0)
         self.labels["status_detail"] = Gtk.Label()
@@ -307,41 +292,61 @@ class Panel(ScreenPanel):
         bar.pack_end(master, False, False, 0)
         return bar
 
-    def _build_defaults_panel(self):
-        vertical = self._screen.vertical_mode
-        panel = Gtk.Box(
-            orientation=(Gtk.Orientation.VERTICAL if vertical else Gtk.Orientation.HORIZONTAL),
-            spacing=8,
+    def _sensitivity_row(self, defect_type):
+        row = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=5)
+        row.get_style_context().add_class("ai-sensitivity-row")
+        title = _("Sensitivity")
+        label = Gtk.Label(label=title, xalign=0)
+        label.set_line_wrap(True)
+        label.get_style_context().add_class("ai-field-label")
+        row.pack_start(label, False, False, 0)
+        name = "{}: {}".format(_(DEFECT_NAMES[defect_type]), title)
+        control = SensitivityChoices(name, self._on_choice_changed)
+        control.set_halign(Gtk.Align.START)
+        control.set_size_request(
+            round(min(self._gtk.content_width * 0.68, self._gtk.font_size * 24)), -1
         )
-        panel.get_style_context().add_class("ai-settings-panel")
-        panel.get_style_context().add_class("ai-card")
-        panel.get_style_context().add_class("ai-defaults-card")
-        panel.set_valign(Gtk.Align.START)
-        self.labels["sensitivity"] = self._combo(
-            _("Sensitivity"),
-            (("LOW", _("Low")), ("MEDIUM", _("Medium")), ("HIGH", _("High"))),
-            self._on_global_combo_changed,
-        )
-        sensitivity_row = self._setting_row(_("Sensitivity"), self.labels["sensitivity"])
-        sensitivity_row.get_style_context().add_class("ai-global-setting")
-        panel.pack_start(sensitivity_row, True, True, 0)
-        self.labels["action"] = self._combo(
-            _("Action"),
-            (("NOTIFY_ONLY", _("Notify Only")), ("AUTO_PAUSE", _("Auto Pause"))),
-            self._on_global_combo_changed,
-        )
-        action_row = self._setting_row(_("Action"), self.labels["action"])
-        action_row.get_style_context().add_class("ai-global-setting")
-        panel.pack_start(action_row, True, True, 0)
-        return panel
+        self.labels["defect_{}_sensitivity".format(self._defect_key(defect_type))] = control
+        row.pack_start(control, True, True, 0)
+        return row
 
     def _build_defects_panel(self):
-        panel = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=5)
+        panel = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
         panel.get_style_context().add_class("ai-settings-panel")
-        panel.get_style_context().add_class("ai-card")
         panel.get_style_context().add_class("ai-defects-card")
         panel.set_valign(Gtk.Align.START)
-        panel.pack_start(self._section_title(_("Detection Types")), False, False, 2)
+        intro = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+        intro.get_style_context().add_class("ai-intro")
+        header = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+        title = self._section_title(_("AI Detection"))
+        title.set_valign(Gtk.Align.CENTER)
+        header.pack_start(title, True, True, 0)
+        action = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        action.set_halign(Gtk.Align.END)
+        action.set_valign(Gtk.Align.CENTER)
+        spinner = Gtk.Spinner()
+        spinner.set_size_request(max(16, round(self._gtk.font_size * .7)), -1)
+        spinner.get_accessible().set_name(_("Applying on this printer"))
+        self.labels["action_saving"] = spinner
+        action.pack_start(spinner, False, False, 0)
+        action_label = Gtk.Label(label=_("Auto Pause"))
+        action_label.set_line_wrap(True)
+        action_label.set_line_wrap_mode(Pango.WrapMode.WORD_CHAR)
+        action_label.set_max_width_chars(18)
+        action_label.get_style_context().add_class("ai-action-label")
+        action.pack_start(action_label, False, False, 0)
+        self.labels["auto_pause"] = self._switch(_("Auto Pause"))
+        self.labels["auto_pause"].connect("notify::active", self._on_auto_pause_changed)
+        action.pack_end(self.labels["auto_pause"], False, False, 0)
+        header.pack_end(action, False, False, 0)
+        header.connect("size-allocate", self._on_intro_size_allocate, title, action)
+        intro.pack_start(header, False, False, 0)
+        description = self._description(_(
+            "Monitors for print defects and can notify you or pause printing."
+        ))
+        self.labels["ai_description"] = description
+        intro.pack_start(description, False, False, 0)
+        panel.pack_start(intro, False, False, 0)
         state = Gtk.Label(label=_("Checking..."))
         state.set_halign(Gtk.Align.START)
         state.set_xalign(0)
@@ -355,189 +360,67 @@ class Panel(ScreenPanel):
             panel.pack_start(self._build_defect_row(defect_type), False, False, 0)
         return panel
 
+    @staticmethod
+    def _on_intro_size_allocate(header, allocation, title, action):
+        # Use a second line for long translations instead of shrinking touch targets.
+        required = title.get_preferred_width()[1] + action.get_preferred_width()[1] + header.get_spacing()
+        orientation = Gtk.Orientation.HORIZONTAL if allocation.width >= required else Gtk.Orientation.VERTICAL
+        if header.get_orientation() != orientation:
+            header.set_orientation(orientation)
+
     def _build_defect_row(self, defect_type):
         key = self._defect_key(defect_type)
-        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
-        row.get_style_context().add_class("ai-compact-row")
+        row = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=5)
         row.get_style_context().add_class("ai-defect-row")
-        row.set_size_request(-1, max(48, round(self._gtk.font_size * 2.35)))
-        self.labels["defect_{}_row".format(key)] = row
-        name = Gtk.Label()
+        header = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        name = Gtk.Label(xalign=0)
         name.set_markup("<b>{}</b>".format(GLib.markup_escape_text(_(DEFECT_NAMES[defect_type]))))
-        name.set_halign(Gtk.Align.START)
-        name.set_xalign(0)
-        name.set_hexpand(True)
-        summary = Gtk.Label()
-        summary.set_halign(Gtk.Align.START)
-        summary.set_xalign(0)
-        summary.set_ellipsize(Pango.EllipsizeMode.END)
-        summary.set_single_line_mode(True)
-        summary.set_no_show_all(True)
-        summary.get_style_context().add_class("ai-muted")
-        self.labels["defect_{}_summary".format(key)] = summary
-        if self._screen.vertical_mode:
-            text = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=1)
-            text.set_valign(Gtk.Align.CENTER)
-            text.pack_start(name, False, False, 0)
-            text.pack_start(summary, False, False, 0)
-            row.pack_start(text, True, True, 4)
-        else:
-            summary.set_size_request(max(210, round(self._gtk.font_size * 9.5)), -1)
-            row.pack_start(name, True, True, 4)
-            row.pack_start(summary, False, False, 4)
-
-        controls = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=6)
-        controls.set_valign(Gtk.Align.CENTER)
+        name.set_line_wrap(True)
+        header.pack_start(name, True, True, 0)
         switch = self._switch(_(DEFECT_NAMES[defect_type]))
-        switch.connect("notify::active", self._on_defect_enabled_changed, defect_type)
+        switch.connect("notify::active", self._on_enabled_changed)
         self.labels["defect_{}_enabled".format(key)] = switch
-        controls.pack_start(switch, False, False, 0)
-        configure = self._gtk.Button(
-            "arrow-right", None, "ai-config-button", scale=0.38,
-        )
-        configure.set_no_show_all(True)
-        configure.set_hexpand(False)
-        configure.set_vexpand(False)
-        configure.set_size_request(
-            max(48, round(self._gtk.font_size * 2.2)),
-            max(48, round(self._gtk.font_size * 2.2)),
-        )
-        configure.get_accessible().set_name(
-            "{}: {}".format(_(DEFECT_NAMES[defect_type]), _("Configure"))
-        )
-        configure.connect("clicked", self._show_defect_editor, defect_type)
-        self.labels["defect_{}_configure".format(key)] = configure
-        controls.pack_start(configure, False, False, 0)
-        row.pack_end(controls, False, False, 2)
+        header.pack_end(switch, False, False, 0)
+        row.pack_start(header, False, False, 0)
+        description = self._description(_(DEFECT_DESCRIPTIONS[defect_type]))
+        self.labels["defect_{}_description".format(key)] = description
+        row.pack_start(description, False, False, 0)
+
+        settings = self._sensitivity_row(defect_type)
+        row.pack_start(settings, False, False, 0)
+        self.labels["defect_{}_settings".format(key)] = settings
+        if defect_type == "FOREIGN_OBJECT":
+            preflight = Gtk.Label(xalign=0)
+            preflight.set_line_wrap(True)
+            preflight.set_line_wrap_mode(Pango.WrapMode.WORD_CHAR)
+            preflight.get_style_context().add_class("ai-muted")
+            row.pack_start(preflight, False, False, 0)
+            self.labels["preflight"] = preflight
+
         row.show_all()
+        settings.set_no_show_all(True)
         row.hide()
         row.set_no_show_all(True)
+        self.labels["defect_{}_row".format(key)] = row
         return row
 
-    def _build_save_bar(self):
-        bar = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
-        bar.get_style_context().add_class("ai-save-bar")
-        bar.get_style_context().add_class("ai-save-loading")
-        self.labels["save_bar"] = bar
-        self.labels["sync_icon"] = Gtk.Image()
-        bar.pack_start(self.labels["sync_icon"], False, False, 4)
-        self.labels["sync_summary"] = Gtk.Label(label=_("Checking..."))
-        self.labels["sync_summary"].set_halign(Gtk.Align.START)
-        self.labels["sync_summary"].set_xalign(0)
-        self.labels["sync_summary"].set_line_wrap(True)
-        bar.pack_start(self.labels["sync_summary"], True, True, 0)
-        save = self._gtk.Button(
-            "complete", _("Apply"), "ai-apply-button", scale=0.48,
-            position=Gtk.PositionType.LEFT, lines=1
-        )
-        save.set_hexpand(False)
-        save.set_vexpand(False)
-        save.set_size_request(
-            max(128, round(self._gtk.font_size * 6.3)),
-            max(52, round(self._gtk.font_size * 2.65)),
-        )
-        save.connect("clicked", self.save_settings)
-        self.labels["save"] = save
-        bar.pack_end(save, False, False, 4)
-        return bar
-
-    def _build_defect_popover(self):
-        content = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=7)
-        content.get_style_context().add_class("ai-popover")
-        content.set_size_request(
-            min(round(self._gtk.font_size * 18), round(self._gtk.content_width * 0.58)), -1
-        )
-        self.labels["defect_editor_title"] = self._section_title("")
-        content.pack_start(self.labels["defect_editor_title"], False, False, 0)
-        self.labels["defect_editor_sensitivity"] = self._combo(
-            _("Sensitivity"),
-            ((INHERIT, _("Follow Default")), ("LOW", _("Low")),
-             ("MEDIUM", _("Medium")), ("HIGH", _("High"))),
-            self._on_defect_combo_changed,
-        )
-        content.pack_start(
-            self._setting_row(_("Sensitivity"), self.labels["defect_editor_sensitivity"]),
-            False, False, 0
-        )
-        self.labels["defect_editor_action"] = self._combo(
-            _("Action"),
-            ((INHERIT, _("Follow Default")), ("NOTIFY_ONLY", _("Notify Only")),
-             ("AUTO_PAUSE", _("Auto Pause"))),
-            self._on_defect_combo_changed,
-        )
-        content.pack_start(
-            self._setting_row(_("Action"), self.labels["defect_editor_action"]),
-            False, False, 0
-        )
-        preflight = Gtk.Label(
-            label=_(
-                "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
-            )
-        )
-        preflight.set_halign(Gtk.Align.START)
-        preflight.set_xalign(0)
-        preflight.set_line_wrap(True)
-        preflight.set_no_show_all(True)
-        self.labels["defect_editor_preflight"] = preflight
-        content.pack_start(preflight, False, False, 2)
-        close = self._gtk.Button(None, _("Close"), "color2", lines=1)
-        close.set_vexpand(False)
-        close.set_size_request(-1, round(self._gtk.font_size * 2.8))
-        close.connect("clicked", self._close_defect_editor)
-        content.pack_end(close, False, False, 0)
-        popover = Gtk.Popover()
-        popover.set_position(
-            Gtk.PositionType.BOTTOM if self._screen.vertical_mode else Gtk.PositionType.LEFT
-        )
-        popover.add(content)
-        self.labels["defect_popover"] = popover
+    @staticmethod
+    def _description(text):
+        label = Gtk.Label(label=text, xalign=0)
+        label.set_line_wrap(True)
+        label.set_line_wrap_mode(Pango.WrapMode.WORD_CHAR)
+        label.set_max_width_chars(1)
+        label.get_style_context().add_class("ai-description")
+        return label
 
     @staticmethod
     def _section_title(title):
         label = Gtk.Label()
-        label.set_markup("<big><b>{}</b></big>".format(GLib.markup_escape_text(title)))
+        label.set_markup("<b>{}</b>".format(GLib.markup_escape_text(title)))
         label.set_halign(Gtk.Align.START)
         label.set_xalign(0)
         label.get_style_context().add_class("ai-section-title")
         return label
-
-    def _setting_row(self, title, control):
-        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
-        row.get_style_context().add_class("ai-compact-row")
-        row.get_style_context().add_class("ai-setting-row")
-        row.set_size_request(-1, max(48, round(self._gtk.font_size * 2.35)))
-        label = Gtk.Label()
-        label.set_markup("<b>{}</b>".format(GLib.markup_escape_text(title)))
-        label.set_halign(Gtk.Align.START)
-        label.set_xalign(0)
-        label.set_hexpand(True)
-        row.pack_start(label, True, True, 6)
-        row.pack_end(control, False, False, 5)
-        return row
-
-    def _combo(self, accessible_name, choices, callback):
-        combo = Gtk.ComboBoxText()
-        combo.get_style_context().add_class("ai-combo")
-        for value, label in choices:
-            combo.append(value, label)
-        combo.set_active(0)
-        combo.set_size_request(
-            max(152, round(self._gtk.font_size * 6.7)),
-            max(44, round(self._gtk.font_size * 2.05)),
-        )
-        combo.get_accessible().set_name(accessible_name)
-        combo.connect("changed", callback)
-        return combo
-
-    @staticmethod
-    def _set_combo(combo, value, choices, default):
-        selected = value if value in choices else default
-        if not combo.set_active_id(selected):
-            combo.set_active(0)
-
-    @staticmethod
-    def _combo_value(combo, default):
-        return str(combo.get_active_id() or default).upper()
 
     @staticmethod
     def _set_optional_text(label, text):
@@ -565,24 +448,19 @@ class Panel(ScreenPanel):
     def activate(self):
         self._active = True
         self.refresh()
+        if self.status_timeout is not None:
+            GLib.source_remove(self.status_timeout)
         self.status_timeout = GLib.timeout_add_seconds(15, self.refresh)
 
     def deactivate(self):
         self._active = False
+        if self._apply_timer is not None:
+            GLib.source_remove(self._apply_timer)
+            self._apply_changes()
         self._refresh_pending = False
         if self.status_timeout:
             GLib.source_remove(self.status_timeout)
             self.status_timeout = None
-        popover = self.labels.get("defect_popover")
-        if popover and popover.get_visible():
-            popover.popdown()
-
-    def back(self):
-        popover = self.labels.get("defect_popover")
-        if popover and popover.get_visible():
-            popover.popdown()
-            return True
-        return False
 
     def process_update(self, action, data):
         if action in (
@@ -594,15 +472,16 @@ class Panel(ScreenPanel):
     def refresh(self):
         if not self._active:
             return False
-        if self._refreshing:
+        if self._refresh_generation is not None:
             self._refresh_pending = True
             return True
-        self._refreshing = True
         generation = self._policy_generation
+        self._refresh_generation = generation
+        client = self._client
 
         def request():
-            status = self._request("server/ai_detection/status")
-            policy = self._request("server/ai_detection/policy")
+            status = self._request(client, "server/ai_detection/status")
+            policy = self._request(client, "server/ai_detection/policy")
             GLib.idle_add(
                 self._apply_response, status, policy, generation
             )
@@ -610,23 +489,26 @@ class Panel(ScreenPanel):
         threading.Thread(target=request, daemon=True).start()
         return True
 
-    def _request(self, endpoint):
+    @staticmethod
+    def _request(client, endpoint):
         try:
-            response = self._screen.apiclient.send_request(endpoint)
+            response = client.send_request(endpoint)
             return response if isinstance(response, dict) else None
         except Exception as error:
             logging.warning("AI Platform V3 endpoint %s unavailable: %s", endpoint, error)
             return None
 
     def _apply_response(self, status_response, policy_response, generation):
-        self._refreshing = False
+        if generation != self._policy_generation:
+            if self._refresh_generation == generation:
+                self._refresh_generation = None
+                self._refresh_pending = False
+                self.refresh()
+            return False
+        self._refresh_generation = None
         status = _unwrap_response(status_response, "status")
         policy = _unwrap_response(policy_response, "policy")
-        self._refresh_completed = True
         self._status_request_ok = status is not None
-        policy_response_is_current = generation == self._policy_generation
-        if policy_response_is_current:
-            self._policy_request_ok = policy is not None
         self.status = status if status is not None else {}
         status_v3 = bool(
             self._status_request_ok
@@ -638,40 +520,21 @@ class Panel(ScreenPanel):
             and policy.get("protocolVersion") == PROTOCOL_VERSION
             and str(policy.get("policySchemaVersion") or "") == str(POLICY_SCHEMA_VERSION)
         )
-        if policy_response_is_current:
-            self._policy_compatible = policy_v3
-        self._protocol_ready = bool(status_v3 and self._policy_compatible)
+        current_policy = policy_v3 and _policy_version(policy) >= _policy_version(self.policy)
+        self._policy_compatible = policy_v3
+        self._protocol_ready = status_v3 and current_policy
 
-        incoming_version = _policy_version(policy)
-        current_version = _policy_version(self.policy)
-        policy_not_older = current_version <= 0 or incoming_version >= current_version
-        conflict_policy_is_newer = incoming_version > current_version
-
-        if (
-            policy_response_is_current
-            and policy_v3
-            and self._conflict_reloading
-            and conflict_policy_is_newer
-        ):
-            self._conflict_reloading = False
-            self._save_failed = False
-            self._dirty = False
+        if current_policy and not self._dirty and not self._save_request_id:
             self.policy = policy
             self._apply_policy()
-        elif (
-            policy_response_is_current
-            and policy_v3
-            and policy_not_older
-            and not self._dirty
-            and not self._saving
-        ):
-            self.policy = policy
-            self._apply_policy()
+            if self._unconfirmed_settings is not None:
+                if self._baseline_settings != self._unconfirmed_settings and self._client is self._screen.apiclient:
+                    self._screen.show_popup_message(_("Settings could not be applied"), 2)
+                self._unconfirmed_settings = None
         else:
             self._update_control_sensitivity()
         self._apply_status()
-        self._update_defect_summaries()
-        self._update_sync_summary()
+        self._update_defect_rows()
         if self._refresh_pending and self._active:
             self._refresh_pending = False
             GLib.idle_add(self._run_pending_refresh)
@@ -753,22 +616,6 @@ class Panel(ScreenPanel):
         except (TypeError, ValueError):
             return 0
 
-    def _agent_sync_text(self, policy=None):
-        state = self._policy_sync_state(policy)
-        outbox_depth = self._policy_outbox_depth(policy)
-        sync_error = self._policy_sync_error(policy)
-        if state == "CONFLICT":
-            return _("Applied locally, cloud settings conflict")
-        if state == "REBASING":
-            return _("Applied locally, merging cloud settings")
-        if state == "SYNCING":
-            return _("Syncing with cloud")
-        if state in SYNC_PENDING_STATES or outbox_depth > 0:
-            return _("Applied locally, waiting for cloud sync")
-        if state in SYNC_FAILED_STATES or sync_error:
-            return _("Applied locally, cloud sync failed")
-        return _(SYNC_NAMES.get(state or "APPLIED", state or "APPLIED"))
-
     def _apply_status(self):
         online = bool(
             self._status_request_ok
@@ -807,7 +654,7 @@ class Panel(ScreenPanel):
             state_text = _("Offline")
             icon_name = "check_fail"
         self.labels["status"].set_markup(
-            "<big><b>{}</b></big>".format(GLib.markup_escape_text(state_text))
+            "<b>{}</b>".format(GLib.markup_escape_text(state_text))
         )
         self._set_icon("status_icon", icon_name, 1.35)
         if loading_policy:
@@ -831,6 +678,8 @@ class Panel(ScreenPanel):
         if not online:
             details.append(_("AI Platform V3 is required") if self._status_request_ok
                            else _("AI Agent unavailable"))
+        if online and not self._policy_compatible:
+            details.append(_("Settings unavailable"))
         if safe_degraded and not reason:
             details.append("{} · {}".format(_("Safe mode"), _("Notify Only")))
         self._set_optional_text(self.labels["status_detail"], " · ".join(details))
@@ -838,6 +687,7 @@ class Panel(ScreenPanel):
     def _apply_policy(self):
         self._updating_controls = True
         try:
+            self._action_mode_override = None
             supported = self.policy.get("supportedDefectTypes")
             if not isinstance(supported, list):
                 supported = list((self.policy.get("defectPolicies") or {}).keys())
@@ -864,35 +714,24 @@ class Panel(ScreenPanel):
             self.labels["enabled"].set_active(
                 bool(self.supported_defects and self.policy.get("enabled", True))
             )
-            self._set_combo(
-                self.labels["sensitivity"], str(self.policy.get("sensitivity") or "MEDIUM").upper(),
-                SENSITIVITIES, "MEDIUM"
-            )
-            self._set_combo(
-                self.labels["action"], str(self.policy.get("actionMode") or "NOTIFY_ONLY").upper(),
-                ACTIONS, "NOTIFY_ONLY"
-            )
-            overrides = canonical_defect_map(self.policy.get("defectOverrides"))
+            default_sensitivity = self._policy_defaults()["sensitivity"]
+            overrides = _defect_settings_map(self.policy, "defectOverrides")
+            effective = _defect_settings_map(self.policy, "defectPolicies")
             for defect_type in DEFECT_TYPES:
                 key = self._defect_key(defect_type)
-                override = overrides.get(defect_type) or {}
-                if not isinstance(override, dict):
-                    override = {}
+                override = overrides.get(defect_type, {})
                 self.labels["defect_{}_enabled".format(key)].set_active(
                     bool(override.get("enabled", True))
                 )
-                sensitivity = str(override.get("sensitivity") or INHERIT).upper()
-                action = str(override.get("actionMode") or INHERIT).upper()
-                self.defect_drafts[defect_type] = {
-                    "sensitivity": sensitivity if sensitivity in (INHERIT,) + SENSITIVITIES else INHERIT,
-                    "actionMode": action if action in (INHERIT,) + ACTIONS else INHERIT,
-                }
+                level = (_sensitivity(effective.get(defect_type, {}).get("sensitivity"))
+                         or _sensitivity(override.get("sensitivity"), default_sensitivity))
+                self.labels["defect_{}_sensitivity".format(key)].load(level)
             self._policy_loaded = True
             self._dirty = False
             self._baseline_settings = self._settings_snapshot()
         finally:
             self._updating_controls = False
-        self._update_defect_summaries()
+        self._update_defect_rows()
         self._update_control_sensitivity()
 
     def _safe_degraded(self):
@@ -909,34 +748,82 @@ class Panel(ScreenPanel):
         controls_ready = bool(
             self._protocol_ready and self.supported_defects
             and not self._no_valid_policy()
-            and not self._saving and not self._conflict_reloading
         )
         subordinate_ready = controls_ready and self.labels["enabled"].get_active()
-        for panel_key in ("defaults_panel", "defects_panel"):
-            panel = self.labels.get(panel_key)
-            if panel:
-                context = panel.get_style_context()
-                if subordinate_ready:
-                    context.remove_class("ai-card-disabled")
-                else:
-                    context.add_class("ai-card-disabled")
-        self.labels["enabled"].set_sensitive(controls_ready)
-        self.labels["sensitivity"].set_sensitive(subordinate_ready)
-        action_ready = subordinate_ready and not self._safe_degraded()
-        self.labels["action"].set_sensitive(action_ready)
+        context = self.labels["defects_panel"].get_style_context()
+        if subordinate_ready:
+            context.remove_class("ai-card-disabled")
+        else:
+            context.add_class("ai-card-disabled")
+        # A short write lock prevents duplicate input without changing the displayed policy state.
+        saving = bool(self._save_request_id)
+        for widget, temporarily_locked in (
+            (self.labels["enabled"], saving and controls_ready),
+            (self.labels["defects_panel"], saving and subordinate_ready),
+        ):
+            style = widget.get_style_context()
+            if temporarily_locked:
+                style.add_class("ai-save-lock")
+            else:
+                style.remove_class("ai-save-lock")
+        self.labels["enabled"].set_sensitive(controls_ready and not saving)
+        self.labels["auto_pause"].set_sensitive(subordinate_ready and not saving)
         for defect_type in DEFECT_TYPES:
             key = self._defect_key(defect_type)
             supported = defect_type in self.supported_defects
-            self.labels["defect_{}_enabled".format(key)].set_sensitive(subordinate_ready and supported)
-            self.labels["defect_{}_configure".format(key)].set_sensitive(subordinate_ready and supported)
-        editor_ready = subordinate_ready and self._editing_defect in self.supported_defects
-        self.labels["defect_editor_sensitivity"].set_sensitive(editor_ready)
-        self.labels["defect_editor_action"].set_sensitive(
-            editor_ready and not self._safe_degraded()
-        )
-        self.labels["save"].set_sensitive(controls_ready and self._dirty and not self._saving)
+            editable = subordinate_ready and supported and not saving
+            self.labels["defect_{}_enabled".format(key)].set_sensitive(editable)
+            self.labels["defect_{}_settings".format(key)].set_sensitive(editable)
+        self._update_auto_pause()
 
-    def _update_defect_summaries(self):
+    def _configured_action_modes(self):
+        if self._action_mode_override is not None:
+            return {self._action_mode_override}
+        default = self._policy_defaults()["actionMode"]
+        overrides = _defect_settings_map(self.policy, "defectOverrides")
+        modes = set()
+        for defect_type in self.supported_defects:
+            key = self._defect_key(defect_type)
+            if self.labels["defect_{}_enabled".format(key)].get_active():
+                action = str(overrides.get(defect_type, {}).get("actionMode") or "").upper()
+                modes.add(action if action in ("AUTO_PAUSE", "NOTIFY_ONLY") else default)
+        return modes or {default}
+
+    def _update_auto_pause(self):
+        spinner = self.labels["action_saving"]
+        if self._dirty or self._save_request_id:
+            spinner.start()
+        else:
+            spinner.stop()
+        if not self._policy_loaded:
+            return
+        modes = self._configured_action_modes()
+        auto_pause = "AUTO_PAUSE" in modes
+        updating = self._updating_controls
+        self._updating_controls = True
+        try:
+            self.labels["auto_pause"].set_active(auto_pause)
+        finally:
+            self._updating_controls = updating
+
+        allowed = self._agent_policy_value("allowedActions")
+        pause_unavailable = self._safe_degraded() or (
+            isinstance(allowed, (list, tuple)) and "PAUSE" not in {str(item).upper() for item in allowed}
+        )
+        if not self.labels["enabled"].get_active():
+            text = _("AI detection is disabled. Your settings are kept.")
+        elif pause_unavailable:
+            text = _("Auto Pause is unavailable. Detections will only send notifications.")
+        elif len(modes) > 1:
+            text = _("Some detection types use Auto Pause. Change this switch to apply to all.")
+        elif auto_pause:
+            text = _("Pauses printing and notifies you about critical defects.")
+        else:
+            text = _("Notifies you when a defect is detected. Printing continues.")
+        self.labels["ai_description"].set_text(text)
+        self.labels["auto_pause"].get_accessible().set_description(text)
+
+    def _update_defect_rows(self):
         if not self._policy_loaded:
             self.labels["defects_state"].set_text(_("Checking..."))
             self.labels["defects_state"].show()
@@ -947,182 +834,50 @@ class Panel(ScreenPanel):
         self.labels["defects_state"].set_text(empty_text)
         has_supported_defects = bool(self.supported_defects)
         self.labels["defects_state"].set_visible(not has_supported_defects)
-        self.labels["defaults_panel"].set_visible(has_supported_defects)
-        global_sensitivity = self._combo_value(self.labels["sensitivity"], "MEDIUM")
-        global_action = self._combo_value(self.labels["action"], "NOTIFY_ONLY")
-        sensitivity_names = {"LOW": _("Low"), "MEDIUM": _("Medium"), "HIGH": _("High")}
-        action_names = {"NOTIFY_ONLY": _("Notify Only"), "AUTO_PAUSE": _("Auto Pause")}
-        effective_policies = canonical_defect_map(
-            self.policy.get("defectPolicies")
-        )
         for defect_type in DEFECT_TYPES:
             key = self._defect_key(defect_type)
             supported = defect_type in self.supported_defects
             self.labels["defect_{}_row".format(key)].set_visible(supported)
             enabled = self.labels["defect_{}_enabled".format(key)].get_active()
-            draft = self.defect_drafts[defect_type]
-            sensitivity = draft.get("sensitivity", INHERIT)
-            action = draft.get("actionMode", INHERIT)
-            effective_sensitivity = global_sensitivity if sensitivity == INHERIT else sensitivity
-            effective_action = global_action if action == INHERIT else action
-            server_effective = effective_policies.get(defect_type)
-            if not self._dirty and isinstance(server_effective, dict):
-                effective_sensitivity = str(server_effective.get("sensitivity") or effective_sensitivity).upper()
-                effective_action = str(server_effective.get("actionMode") or effective_action).upper()
-            if self._safe_degraded() and effective_action == "AUTO_PAUSE":
-                effective_action = "NOTIFY_ONLY"
-            if not supported:
-                summary = ""
-            elif not enabled:
-                summary = _("Off")
-            else:
-                summary = "{} · {}".format(
-                    sensitivity_names.get(effective_sensitivity, _("Medium")),
-                    action_names.get(effective_action, _("Notify Only")),
-                )
-            summary_label = self.labels["defect_{}_summary".format(key)]
-            summary_label.set_text(summary)
-            summary_label.set_visible(bool(summary))
-            self.labels["defect_{}_configure".format(key)].set_visible(supported)
+            expanded = supported and enabled and self.labels["enabled"].get_active()
+            self.labels["defect_{}_settings".format(key)].set_visible(expanded)
+            if defect_type == "FOREIGN_OBJECT":
+                preflight = self.labels["preflight"]
+                preflight.set_text(_(
+                    "Safe mode is active. The pre-print check will notify only and will not block printing."
+                ) if self._safe_degraded() else _(
+                    "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
+                ))
+                preflight.set_visible(expanded)
+        self._update_auto_pause()
 
-    def _update_sync_summary(self):
-        if self._saving:
-            value = _("Applying on this printer")
-            state_class = "ai-save-loading"
-            icon_name = "hourglass"
-        elif self._conflict_reloading:
-            value = _("Reloading current settings")
-            state_class = "ai-save-warning"
-            icon_name = "warning"
-        elif self._save_failed:
-            value = _("Settings could not be applied")
-            state_class = "ai-save-error"
-            icon_name = "check_fail"
-        elif self._dirty:
-            value = _("Unsaved changes")
-            state_class = "ai-save-dirty"
-            icon_name = "warning"
-        elif self._refresh_completed and not self._policy_compatible:
-            value = _("Settings unavailable")
-            state_class = "ai-save-error"
-            icon_name = "check_fail"
-        elif not self._policy_loaded:
-            value = _("Checking...")
-            state_class = "ai-save-loading"
-            icon_name = "hourglass"
-        else:
-            value = self._agent_sync_text()
-            sync_state = self._policy_sync_state()
-            if (
-                sync_state in SYNC_FAILED_STATES or sync_state == "CONFLICT"
-                or self._policy_sync_error()
-            ):
-                state_class = "ai-save-error"
-                icon_name = "check_fail"
-            elif (
-                sync_state in SYNC_PENDING_STATES
-                or sync_state in ("REBASING", "SYNCING")
-                or self._policy_outbox_depth() > 0
-            ):
-                state_class = "ai-save-warning"
-                icon_name = "hourglass"
-            else:
-                state_class = "ai-save-synced"
-                icon_name = "check_pass"
-        self._replace_style_class(
-            self.labels["save_bar"],
-            ("ai-save-loading", "ai-save-dirty", "ai-save-warning",
-             "ai-save-error", "ai-save-synced"),
-            state_class,
-        )
-        self._set_icon("sync_icon", icon_name, 0.8)
-        self.labels["sync_summary"].set_markup(
-            "<b>{}</b>".format(GLib.markup_escape_text(value))
-        )
-
-    def _mark_dirty(self):
-        if self._updating_controls or self._saving:
+    def _schedule_apply(self):
+        if self._updating_controls or self._save_request_id or not self._protocol_ready:
             return
-        if self._save_failed:
-            self._pending_request_id = None
-        self._save_failed = False
-        current_settings = self._settings_snapshot()
-        self._dirty = bool(
-            self._baseline_settings is None
-            or current_settings != self._baseline_settings
-        )
-        if self._dirty and not self._pending_request_id:
-            self._pending_request_id = str(uuid.uuid4())
-        elif not self._dirty:
-            self._pending_request_id = None
-        self._update_sync_summary()
-        self._update_control_sensitivity()
+        if self._apply_timer is not None:
+            GLib.source_remove(self._apply_timer)
+            self._apply_timer = None
+        self._dirty = self._settings_snapshot() != self._baseline_settings
+        if self._dirty:
+            self._apply_timer = GLib.timeout_add(AUTO_APPLY_DELAY_MS, self._apply_changes)
+        self._update_auto_pause()
+
+    def _on_auto_pause_changed(self, switch, param):
+        if self._updating_controls:
+            return
+        self._action_mode_override = "AUTO_PAUSE" if switch.get_active() else "NOTIFY_ONLY"
+        self._schedule_apply()
 
     def _on_enabled_changed(self, switch, param):
         if self._updating_controls:
             return
-        self._mark_dirty()
+        self._schedule_apply()
+        self._update_defect_rows()
         self._update_control_sensitivity()
 
-    def _on_defect_enabled_changed(self, switch, param, defect_type):
-        if self._updating_controls:
-            return
-        self._mark_dirty()
-        self._update_defect_summaries()
-
-    def _on_global_combo_changed(self, combo):
-        if self._updating_controls or combo.get_active_id() is None:
-            return
-        self._mark_dirty()
-        self._update_defect_summaries()
-
-    def _on_defect_combo_changed(self, combo):
-        if self._updating_controls or self._editing_defect not in DEFECT_TYPES:
-            return
-        self.defect_drafts[self._editing_defect] = {
-            "sensitivity": self._combo_value(self.labels["defect_editor_sensitivity"], INHERIT),
-            "actionMode": self._combo_value(self.labels["defect_editor_action"], INHERIT),
-        }
-        self._mark_dirty()
-        self._update_defect_summaries()
-
-    def _show_defect_editor(self, widget, defect_type):
-        if defect_type not in self.supported_defects:
-            return
-        self._editing_defect = defect_type
-        draft = self.defect_drafts[defect_type]
-        self._updating_controls = True
-        try:
-            self.labels["defect_editor_title"].set_markup(
-                "<big><b>{}</b></big>".format(GLib.markup_escape_text(_(DEFECT_NAMES[defect_type])))
-            )
-            self._set_combo(
-                self.labels["defect_editor_sensitivity"], draft.get("sensitivity", INHERIT),
-                (INHERIT,) + SENSITIVITIES, INHERIT
-            )
-            self._set_combo(
-                self.labels["defect_editor_action"], draft.get("actionMode", INHERIT),
-                (INHERIT,) + ACTIONS, INHERIT
-            )
-        finally:
-            self._updating_controls = False
-        self._update_control_sensitivity()
-        popover = self.labels["defect_popover"]
-        popover.set_relative_to(widget)
-        popover.show_all()
-        if defect_type == "FOREIGN_OBJECT":
-            preflight_text = _(
-                "Safe mode is active. The pre-print check will notify only and will not block printing."
-            ) if self._safe_degraded() else _(
-                "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
-            )
-            self.labels["defect_editor_preflight"].set_text(preflight_text)
-            self.labels["defect_editor_preflight"].show()
-        else:
-            self.labels["defect_editor_preflight"].hide()
-
-    def _close_defect_editor(self, widget):
-        self.labels["defect_popover"].popdown()
+    def _on_choice_changed(self, button):
+        if not self._updating_controls and button.get_active():
+            self._schedule_apply()
 
     def _set_icon(self, label_key, icon_name, scale):
         cache_key = (icon_name, scale)
@@ -1137,137 +892,111 @@ class Panel(ScreenPanel):
             self.labels[label_key].clear()
 
     def _build_defect_overrides(self):
-        overrides = {}
+        saved = _defect_settings_map(self.policy, "defectOverrides")
+        # The endpoint replaces the complete map, including currently hidden types.
+        overrides = deepcopy(saved)
         for defect_type in DEFECT_TYPES:
             if defect_type not in self.supported_defects:
                 continue
             key = self._defect_key(defect_type)
-            item = {"enabled": self.labels["defect_{}_enabled".format(key)].get_active()}
-            draft = self.defect_drafts[defect_type]
-            if draft.get("sensitivity", INHERIT) != INHERIT:
-                item["sensitivity"] = draft["sensitivity"]
-            if draft.get("actionMode", INHERIT) != INHERIT:
-                item["actionMode"] = draft["actionMode"]
-            overrides[defect_type] = item
+            item = overrides.setdefault(defect_type, {})
+            item["enabled"] = self.labels["defect_{}_enabled".format(key)].get_active()
+            previous = saved.get(defect_type, {})
+            control = self.labels["defect_{}_sensitivity".format(key)]
+            sensitivity = control.get_active_id()
+            if sensitivity == control.loaded_value:
+                # Leave an inherited level inherited when editing another field.
+                sensitivity = _sensitivity(previous.get("sensitivity"))
+            if sensitivity is not None:
+                item["sensitivity"] = sensitivity
+            else:
+                item.pop("sensitivity", None)
+        if self._action_mode_override is not None:
+            for item in overrides.values():
+                item.pop("actionMode", None)
         return overrides
+
+    def _policy_defaults(self):
+        action = str(self.policy.get("actionMode") or "").upper()
+        return {
+            "sensitivity": _sensitivity(self.policy.get("sensitivity"), "MEDIUM"),
+            "actionMode": action if action in ("NOTIFY_ONLY", "AUTO_PAUSE") else "NOTIFY_ONLY",
+        }
 
     def _settings_snapshot(self):
         return {
             "enabled": self.labels["enabled"].get_active(),
-            "sensitivity": self._combo_value(self.labels["sensitivity"], "MEDIUM"),
-            "actionMode": self._combo_value(self.labels["action"], "NOTIFY_ONLY"),
+            **self._policy_defaults(),
+            "actionMode": self._action_mode_override or self._policy_defaults()["actionMode"],
             "defectOverrides": self._build_defect_overrides(),
         }
 
-    def save_settings(self, widget):
-        if self._saving or not self._dirty:
-            return
-        if not self.supported_defects:
-            self._screen.show_popup_message(_("Unsupported printer model"), 2)
-            return
-        if not self._protocol_ready:
-            self._screen.show_popup_message(_("AI Agent unavailable"), 2)
-            return
-        if not self._pending_request_id:
-            self._pending_request_id = str(uuid.uuid4())
+    def _apply_changes(self):
+        self._apply_timer = None
+        if self._save_request_id or not self._dirty:
+            return False
+        if not self._protocol_ready or not self.supported_defects or self._no_valid_policy():
+            self._reload_after_failure(_("Settings unavailable"))
+            return False
+
+        request_id = str(uuid.uuid4())
         payload = {
             "protocolVersion": PROTOCOL_VERSION,
             "policySchemaVersion": POLICY_SCHEMA_VERSION,
             "basePolicyVersion": int(
                 self.policy.get("policyVersion") or self.policy.get("basePolicyVersion") or 0
             ),
-            "enabled": self.labels["enabled"].get_active(),
-            "sensitivity": self._combo_value(self.labels["sensitivity"], "MEDIUM"),
-            "actionMode": self._combo_value(self.labels["action"], "NOTIFY_ONLY"),
-            "defectOverrides": self._build_defect_overrides(),
-            "clientRequestId": self._pending_request_id,
+            **self._settings_snapshot(),
+            "clientRequestId": request_id,
         }
-        self._saving = True
-        self._gtk.Button_busy(self.labels["save"], True)
-        self._update_sync_summary()
+        client = self._client
+        self._save_request_id = request_id
         self._update_control_sensitivity()
 
         def request():
             try:
-                response = self._screen.apiclient.post_request(
-                    "server/ai_detection/policy", json=payload
-                )
+                response = client.post_request("server/ai_detection/policy", json=payload)
                 policy = _unwrap_response(response, "policy")
-                if policy is None:
-                    status = str(getattr(self._screen.apiclient, "status", "") or "")
-                    GLib.idle_add(self._settings_failed, status)
-                else:
-                    GLib.idle_add(self._settings_saved, policy)
-            except Exception as error:
-                logging.warning("AI Platform V3 settings update failed: %s", error)
-                GLib.idle_add(self._settings_failed, str(error))
+                error = "" if policy is not None else str(client.status or "")
+            except Exception as exc:
+                logging.warning("AI Platform V3 settings update failed: %s", exc)
+                policy, error = None, str(exc)
+            GLib.idle_add(self._apply_finished, request_id, policy, error)
 
         threading.Thread(target=request, daemon=True).start()
+        return False
 
-    def _settings_saved(self, policy):
-        valid = bool(
+    def _apply_finished(self, request_id, policy, error):
+        if request_id != self._save_request_id:
+            return False
+        self._save_request_id = None
+        valid = (
             isinstance(policy, dict) and policy.get("protocolVersion") == PROTOCOL_VERSION
-            and int(policy.get("policySchemaVersion") or 0) == POLICY_SCHEMA_VERSION
+            and str(policy.get("policySchemaVersion")) == str(POLICY_SCHEMA_VERSION)
         )
-        legacy_apply_status = str(policy.get("applyStatus") or "APPLIED").upper()
-        explicit_sync_state = policy.get("policySyncState") is not None
-        if not valid or (
-            not explicit_sync_state and legacy_apply_status in ("FAILED", "ERROR")
-        ):
-            return self._settings_failed(legacy_apply_status)
-        self._saving = False
-        self._save_failed = False
-        self._dirty = False
-        self._pending_request_id = None
+        if not valid:
+            if "409" in error:
+                self._reload_after_failure(_("Policy changed elsewhere. Latest settings will be reloaded."))
+            else:
+                self._unconfirmed_settings = self._settings_snapshot()
+                self._reload_after_failure(_("Reloading current settings"))
+            return False
+        if (policy.get("policySyncState") is None
+                and str(policy.get("applyStatus") or "").upper() in ("ERROR", "FAILED")):
+            self._reload_after_failure(_("Settings could not be applied"))
+            return False
+
         self._policy_generation += 1
-        self._policy_request_ok = True
-        self._policy_compatible = True
         self.policy = policy
-        self._gtk.Button_busy(self.labels["save"], False)
         self._apply_policy()
-        self._update_sync_summary()
-        sync_state = self._policy_sync_state(policy)
-        if sync_state == "PENDING_LOCAL":
-            message = _("Applying on this printer")
-        elif (
-            sync_state in SYNC_PENDING_STATES
-            or sync_state in SYNC_FAILED_STATES
-            or sync_state in ("CONFLICT", "REBASING", "SYNCING")
-            or self._policy_outbox_depth(policy) > 0
-            or self._policy_sync_error(policy)
-        ):
-            message = self._agent_sync_text(policy)
-        else:
-            message = _("Saved")
-        self._screen.show_popup_message(message, 1)
         self.refresh()
         return False
 
-    def _settings_failed(self, error_status=""):
-        self._saving = False
-        self._gtk.Button_busy(self.labels["save"], False)
-        if "409" in str(error_status):
-            self._save_failed = False
-            self._conflict_reloading = True
-            self._dirty = True
-            self._pending_request_id = None
-            self._policy_generation += 1
-            self._update_control_sensitivity()
-            self._update_sync_summary()
-            self._screen.show_popup_message(
-                _("Policy changed elsewhere. Latest settings will be reloaded."), 2
-            )
-            self.refresh()
-        else:
-            self._save_failed = True
-            self._dirty = True
-            if (
-                "400" in str(error_status)
-                or "426" in str(error_status)
-                or str(error_status).upper() in ("FAILED", "ERROR")
-            ):
-                self._pending_request_id = None
-            self._update_control_sensitivity()
-            self._update_sync_summary()
-            self._screen.show_popup_message(_("Error"), 2)
-        return False
+    def _reload_after_failure(self, message):
+        # A lost reply can follow a successful write. Read back before accepting another edit.
+        self._policy_generation += 1
+        self._protocol_ready = False
+        self._apply_policy()
+        if self._client is self._screen.apiclient:
+            self._screen.show_popup_message(message, 2)
+        self.refresh()

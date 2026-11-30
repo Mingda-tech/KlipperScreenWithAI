@@ -2008,9 +2008,6 @@ msgstr "Giám sát"
 msgid "Not Watching"
 msgstr "Không giám sát"
 
-msgid "Default Settings"
-msgstr "Cài đặt mặc định"
-
 msgid "Sensitivity"
 msgstr "Độ nhạy"
 
@@ -2020,23 +2017,11 @@ msgstr "Thấp"
 msgid "High"
 msgstr "Cao"
 
-msgid "Action"
-msgstr "hành động"
-
 msgid "Notify Only"
 msgstr "Chỉ thông báo"
 
 msgid "Auto Pause"
 msgstr "Tự động tạm dừng"
-
-msgid "Follow Default"
-msgstr "Theo mặc định"
-
-msgid "Detection Types"
-msgstr "Các loại phát hiện"
-
-msgid "Configure"
-msgstr "Cấu hình"
 
 msgid "No detection types are available for this printer"
 msgstr "Không có loại phát hiện nào cho máy in này"
@@ -2044,41 +2029,8 @@ msgstr "Không có loại phát hiện nào cho máy in này"
 msgid "Safe mode"
 msgstr "Chế độ an toàn"
 
-msgid "Applied"
-msgstr "Đã áp dụng"
-
-msgid "Synced"
-msgstr "Đã đồng bộ hóa"
-
-msgid "Applied locally"
-msgstr "Áp dụng tại địa phương"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Áp dụng cục bộ, chờ đồng bộ hóa trên đám mây"
-
 msgid "Applying on this printer"
 msgstr "Áp dụng trên máy in này"
-
-msgid "Waiting for cloud sync"
-msgstr "Đang chờ đồng bộ hóa trên đám mây"
-
-msgid "Syncing with cloud"
-msgstr "Đồng bộ hóa với đám mây"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Áp dụng cục bộ, hợp nhất cài đặt đám mây"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Áp dụng cục bộ, xung đột cài đặt đám mây"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Đã áp dụng cục bộ, đồng bộ hóa trên đám mây không thành công"
-
-msgid "Sync failed"
-msgstr "Đồng bộ hóa không thành công"
-
-msgid "Unsaved changes"
-msgstr "Những thay đổi chưa được lưu"
 
 msgid "Reloading current settings"
 msgstr "Đang tải lại cài đặt hiện tại"
@@ -2160,9 +2112,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Tắt"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Để kiểm tra vật thể lạ trước khi in, Chỉ chặn in ấn quan trọng khi Tự động tạm dừng được chọn."
@@ -2691,3 +2640,133 @@ msgstr "Các thay đổi đã cài đặt chưa được hoàn tác. Các tệp 
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Hủy bản cập nhật bị lỗi này? Tác vụ sẽ kết thúc mà không hoàn tác các thay đổi đã cài đặt. Các tệp khôi phục sẽ được giữ lại. Kiểm tra máy in trước khi sử dụng."
+
+msgid "Agree and Participate"
+msgstr "Đồng ý và tham gia"
+
+msgid "Allow Live View"
+msgstr "Cho phép xem trực tiếp"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Cho phép các tài khoản có quyền xem video trực tiếp từ máy in này qua dịch vụ của MINGDA. Riêng cài đặt này không bật chức năng lưu hoặc tải lên ảnh do AI ghi nhận và cũng không cấp phép huấn luyện AI. Bạn có thể tắt bất cứ lúc nào mà không ảnh hưởng đến chức năng phát hiện bằng AI trên máy in."
+
+msgid "Allow remote live view?"
+msgstr "Cho phép xem trực tiếp từ xa?"
+
+msgid "Applying privacy settings..."
+msgstr "Đang áp dụng cài đặt quyền riêng tư…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Các tài khoản được cấp quyền có thể xem video trực tiếp từ máy in này trong ứng dụng MINGDA3D. Việc bật giám sát từ xa không đồng nghĩa với việc cho phép huấn luyện AI. Bạn có thể tắt giám sát từ xa bất cứ lúc nào."
+
+msgid "Camera Privacy"
+msgstr "Quyền riêng tư của camera"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Không thể xác nhận việc truyền hình ảnh và video đã dừng."
+
+msgid "Device settings unavailable."
+msgstr "Không thể tải cài đặt thiết bị."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Cho phép các tài khoản được cấp quyền xem video trực tiếp trong ứng dụng MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "Đang tải cài đặt quyền riêng tư…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Với phần mềm máy in này, bạn chỉ có thể xem ảnh của sự cố mới trong ứng dụng khi bật cả “Tham gia chương trình cải thiện AI” và “Xem trực tiếp từ xa”."
+
+msgid "Participate in AI Improvement"
+msgstr "Tham gia chương trình cải thiện AI"
+
+msgid "Privacy Terms"
+msgstr "Điều khoản về quyền riêng tư"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Cài đặt quyền riêng tư đã được thay đổi ở nơi khác. Hãy kiểm tra cài đặt mới nhất trước khi thử lại."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Không thể xác nhận cài đặt quyền riêng tư. Đang tải lại trạng thái thiết bị."
+
+msgid "Remote Live View"
+msgstr "Xem trực tiếp từ xa"
+
+msgid "Remote Monitoring"
+msgstr "Giám sát từ xa"
+
+msgid "Retry Closing Media"
+msgstr "Thử dừng truyền hình ảnh và video lần nữa"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Đã lưu trên máy in. Đang chờ đồng bộ với đám mây."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Gửi một số ảnh chụp quá trình in và kết quả phát hiện đã chọn đến MINGDA."
+
+msgid "Stopping media transmission..."
+msgstr "Đang dừng truyền hình ảnh và video…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Phiên bản điều khoản: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Hãy cập nhật SDK để quản lý riêng quyền xem video từ xa và quyền lưu, tải lên ảnh do AI ghi nhận. Bạn vẫn có thể tắt các quyền đã cấp."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Hãy cập nhật SDK để quản lý riêng quyền đối với video và hình ảnh."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Khi bạn không tham gia chương trình, ảnh mới ghi nhận kết quả phát hiện của AI sẽ không được lưu hoặc tải lên, kể cả khi tính năng giám sát từ xa đang bật."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Nếu bạn đồng ý, MINGDA sẽ tải lên một số ảnh chụp quá trình in và kết quả phát hiện đã chọn để huấn luyện, đánh giá và cải thiện mô hình phát hiện lỗi in. Ảnh có thể ghi lại mẫu in của bạn và khu vực xung quanh."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Bạn có thể rời chương trình bất cứ lúc nào. Việc từ chối tham gia hoặc rời chương trình không ảnh hưởng đến chức năng phát hiện bằng AI trên máy in hay chức năng giám sát từ xa."
+
+msgid "Your choice"
+msgstr "Lựa chọn của bạn"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Nếu bạn tham gia, máy in sẽ tải các ảnh in đã chọn và kết quả phát hiện lên đám mây MINGDA để huấn luyện và đánh giá mô hình phát hiện lỗi in. Bạn có thể rời chương trình bất cứ lúc nào."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Chương trình cải thiện AI hiện không khả dụng."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Theo dõi lỗi in và có thể thông báo hoặc tạm dừng in."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Phát hiện sợi nhựa rối do in thất bại."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Phát hiện vật liệu tích tụ quanh đầu phun."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Kiểm tra dị vật trên bàn in trước khi in."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Phát hiện khe hở do đùn thiếu vật liệu."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Phát hiện vật liệu dư thừa do đùn quá nhiều."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Phát hiện mép mẫu in bị nhấc khỏi bàn in."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Tạm dừng in và thông báo khi có lỗi nghiêm trọng."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Thông báo khi phát hiện lỗi. Quá trình in vẫn tiếp tục."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Một số loại phát hiện dùng Tự động tạm dừng. Đổi công tắc này để áp dụng cho tất cả."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Tự động tạm dừng không khả dụng. Khi phát hiện lỗi, chỉ gửi thông báo."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "Phát hiện AI đã tắt. Các cài đặt của bạn được giữ lại."

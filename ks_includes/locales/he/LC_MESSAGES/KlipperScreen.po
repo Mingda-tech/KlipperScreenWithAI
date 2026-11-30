@@ -600,7 +600,7 @@ msgid "Retraction Speed"
 msgstr "מהירות משיכה"
 
 msgid "Retry"
-msgstr ""
+msgstr "ניסיון חוזר"
 
 msgid "Retrying"
 msgstr "מנסה שוב"
@@ -1988,9 +1988,6 @@ msgstr "ניטור"
 msgid "Not Watching"
 msgstr "לא במעקב"
 
-msgid "Default Settings"
-msgstr "הגדרות ברירת מחדל"
-
 msgid "Sensitivity"
 msgstr "רגישות"
 
@@ -2000,23 +1997,11 @@ msgstr "נמוך"
 msgid "High"
 msgstr "גבוה"
 
-msgid "Action"
-msgstr "פעולה"
-
 msgid "Notify Only"
 msgstr "הודעה בלבד"
 
 msgid "Auto Pause"
 msgstr "השהייה אוטומטית"
-
-msgid "Follow Default"
-msgstr "עקוב אחר ברירת מחדל"
-
-msgid "Detection Types"
-msgstr "סוגי זיהוי"
-
-msgid "Configure"
-msgstr "הגדר"
 
 msgid "No detection types are available for this printer"
 msgstr "אין סוגי זיהוי זמינים עבור מדפסת זו"
@@ -2024,41 +2009,8 @@ msgstr "אין סוגי זיהוי זמינים עבור מדפסת זו"
 msgid "Safe mode"
 msgstr "מצב בטוח"
 
-msgid "Applied"
-msgstr "הוחל"
-
-msgid "Synced"
-msgstr "מסונכרן"
-
-msgid "Applied locally"
-msgstr "מיושם באופן מקומי"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "הוחל באופן מקומי, ממתין לסנכרון בענן"
-
 msgid "Applying on this printer"
 msgstr "יישום במדפסת זו"
-
-msgid "Waiting for cloud sync"
-msgstr "ממתין לסנכרון בענן"
-
-msgid "Syncing with cloud"
-msgstr "סנכרון עם ענן"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "מיושם באופן מקומי, מיזוג הגדרות ענן"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "מיושם באופן מקומי, הגדרות ענן מתנגשות"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "הוחל באופן מקומי, סנכרון הענן נכשל"
-
-msgid "Sync failed"
-msgstr "הסנכרון נכשל"
-
-msgid "Unsaved changes"
-msgstr "שינויים שלא נשמרו"
 
 msgid "Reloading current settings"
 msgstr "טוען מחדש את ההגדרות הנוכחיות"
@@ -2140,9 +2092,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "כבוי"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "עבור בדיקת אובייקט זר מראש, קריטי חוסם הדפסה רק כאשר השהייה אוטומטית נבחרה."
@@ -2671,3 +2620,133 @@ msgstr "השינויים שהותקנו לא בוטלו. קובצי השחזור
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "לבטל את העדכון שנכשל? המשימה תסתיים ללא ביטול השינויים שהותקנו. קובצי השחזור יישמרו. יש לבדוק את המדפסת לפני השימוש."
+
+msgid "Agree and Participate"
+msgstr "אישור והצטרפות"
+
+msgid "Allow Live View"
+msgstr "אישור צפייה בשידור חי"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "הגדרה זו מאפשרת לחשבונות מורשים לצפות בשידור חי ממדפסת זו דרך שירותי MINGDA. היא אינה מפעילה שמירה או העלאה של תמונות ממערכת הזיהוי בבינה מלאכותית ואינה מעניקה אישור לאימון המודלים. אפשר לכבות אותה בכל עת בלי להשפיע על הזיהוי המקומי בבינה מלאכותית."
+
+msgid "Allow remote live view?"
+msgstr "לאפשר צפייה בשידור חי מרחוק?"
+
+msgid "Applying privacy settings..."
+msgstr "הגדרות הפרטיות מוחלות…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "חשבונות מורשים יכולים לצפות בשידור חי ממדפסת זו באפליקציית MINGDA3D. ניטור מרחוק אינו מעניק אישור לאימון מודלים של בינה מלאכותית. אפשר לכבות את הניטור בכל עת."
+
+msgid "Camera Privacy"
+msgstr "פרטיות המצלמה"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "לא ניתן היה לוודא שהעברת המדיה נעצרה."
+
+msgid "Device settings unavailable."
+msgstr "הגדרות המכשיר אינן זמינות."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "מתן אפשרות לחשבונות מורשים לצפות בשידור חי באפליקציית MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "הגדרות הפרטיות נטענות…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "בגרסה זו של תוכנת המדפסת, תמונות של תקלות הדפסה חדשות זמינות באפליקציה רק כאשר גם התוכנית לשיפור הבינה המלאכותית וגם הצפייה בשידור חי מרחוק מופעלות."
+
+msgid "Participate in AI Improvement"
+msgstr "הצטרפות לתוכנית לשיפור הבינה המלאכותית"
+
+msgid "Privacy Terms"
+msgstr "תנאי הפרטיות"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "הגדרות הפרטיות שונו ממקום אחר. יש לבדוק את ההגדרות העדכניות לפני ניסיון נוסף."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "לא ניתן היה לאשר את הגדרות הפרטיות. מצב המכשיר נטען מחדש."
+
+msgid "Remote Live View"
+msgstr "צפייה בשידור חי מרחוק"
+
+msgid "Remote Monitoring"
+msgstr "ניטור מרחוק"
+
+msgid "Retry Closing Media"
+msgstr "ניסיון נוסף לעצור את העברת המדיה"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "ההגדרות נשמרו במדפסת. בהמתנה לסנכרון עם הענן."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "שליחת תמונות נבחרות מתהליך ההדפסה ותוצאות הזיהוי אל MINGDA."
+
+msgid "Stopping media transmission..."
+msgstr "העברת המדיה נעצרת…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "גרסת התנאים: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "יש לעדכן את ערכת הפיתוח (SDK) כדי להפריד בין צפייה בווידאו מרחוק לבין שמירה והעלאה של תמונות ממערכת הזיהוי בבינה מלאכותית. עדיין אפשר לבטל הרשאות קיימות."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "יש לעדכן את ערכת הפיתוח (SDK) כדי להשתמש בהרשאות נפרדות לווידאו ולתמונות."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "כשהתוכנית כבויה, תמונות חדשות המתעדות את ממצאי הזיהוי בבינה מלאכותית אינן נשמרות ואינן מועלות, גם אם הניטור מרחוק מופעל."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "בהסכמתך, MINGDA תעלה תמונות נבחרות מתהליך ההדפסה ותוצאות זיהוי כדי לאמן, להעריך ולשפר מודלים לזיהוי פגמי הדפסה. התמונות עשויות להראות את הדגמים שהדפסת ואת סביבתם."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "אפשר לפרוש בכל עת. החלטה שלא להצטרף או לפרוש אינה משפיעה על הזיהוי המקומי בבינה מלאכותית או על הניטור מרחוק."
+
+msgid "Your choice"
+msgstr "הבחירה שלך"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "עם ההצטרפות לתוכנית, המדפסת תעלה תמונות הדפסה נבחרות ותוצאות זיהוי לענן MINGDA לצורך אימון והערכה של מודלים לזיהוי פגמי הדפסה. אפשר לפרוש בכל עת."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "התוכנית לשיפור הבינה המלאכותית אינה זמינה כעת."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "מנטר פגמי הדפסה ויכול להתריע או להשהות את ההדפסה."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "מזהה חוט הדפסה שהסתבך עקב כשל בהדפסה."
+
+msgid "Detects material building up around the nozzle."
+msgstr "מזהה הצטברות חומר סביב הפייה."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "בודק אם יש עצמים זרים על משטח ההדפסה לפני ההדפסה."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "מזהה מרווחים שנגרמו משיחול חסר."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "מזהה עודפי חומר שנגרמו משיחול יתר."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "מזהה קצוות של הדגם שמתרוממים ממשטח ההדפסה."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "משהה את ההדפסה ומתריע על פגמים חמורים."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "מתריע כשמזוהה פגם. ההדפסה ממשיכה."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "חלק מסוגי הזיהוי משתמשים בהשהייה אוטומטית. שינוי המתג יחיל את ההגדרה על כולם."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "השהייה אוטומטית אינה זמינה. הזיהוי ישלח התראות בלבד."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "זיהוי באמצעות בינה מלאכותית מושבת. ההגדרות שלך נשמרו."

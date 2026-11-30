@@ -1940,9 +1940,6 @@ msgstr "監測中"
 msgid "Not Watching"
 msgstr "未監測"
 
-msgid "Default Settings"
-msgstr "預設設定"
-
 msgid "Sensitivity"
 msgstr "靈敏度"
 
@@ -1952,23 +1949,11 @@ msgstr "低"
 msgid "High"
 msgstr "高"
 
-msgid "Action"
-msgstr "處理方式"
-
 msgid "Notify Only"
 msgstr "僅通知"
 
 msgid "Auto Pause"
 msgstr "自動暫停"
-
-msgid "Follow Default"
-msgstr "跟隨預設"
-
-msgid "Detection Types"
-msgstr "檢測項目"
-
-msgid "Configure"
-msgstr "設定"
 
 msgid "No detection types are available for this printer"
 msgstr "目前印表機暫無可用偵測項目"
@@ -1976,41 +1961,8 @@ msgstr "目前印表機暫無可用偵測項目"
 msgid "Safe mode"
 msgstr "安全降級"
 
-msgid "Applied"
-msgstr "已生效"
-
-msgid "Synced"
-msgstr "已同步"
-
-msgid "Applied locally"
-msgstr "本機已生效"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "本機已生效，等待雲端同步"
-
 msgid "Applying on this printer"
 msgstr "正在印表機上應用"
-
-msgid "Waiting for cloud sync"
-msgstr "等待雲端同步"
-
-msgid "Syncing with cloud"
-msgstr "正在同步雲端"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "本機已生效，正在合併雲端設置"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "本機已生效，雲端設定有衝突"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "本機已生效，雲端同步失敗"
-
-msgid "Sync failed"
-msgstr "同步失敗"
-
-msgid "Unsaved changes"
-msgstr "有未儲存的更改"
 
 msgid "Reloading current settings"
 msgstr "正在重新加載當前設置"
@@ -2092,9 +2044,6 @@ msgstr "擠料過多"
 
 msgid "Warping"
 msgstr "翹邊"
-
-msgid "Off"
-msgstr "關閉"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "預先列印異物檢查中，只有在選擇「自動暫停」時，嚴重風險才會阻止開始列印。"
@@ -2623,3 +2572,204 @@ msgstr "已安裝的變更未被撤銷，復原檔案已保留。使用前請檢
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "取消此次失敗的更新？這會結束工作，但不會撤銷已安裝的變更。復原檔案將保留，使用前請檢查印表機。"
+
+msgid "AI Improvement Plan Details"
+msgstr "AI 改進計畫說明"
+
+msgid "AI improvement is unavailable until its storage region and retention information are configured. You can still leave the plan."
+msgstr "設定儲存地區與保留期限後，才能參與 AI 改進計畫。你仍可退出計畫。"
+
+msgid "Agree and Enable"
+msgstr "同意並啟用"
+
+msgid "Agree and Participate"
+msgstr "同意並參與"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "允許已授權的帳號透過 MINGDA 服務查看這台印表機的即時影像。此設定不會開啟 AI 圖片儲存或上傳，也不授權 AI 訓練。你可隨時關閉，不影響本機 AI 偵測。"
+
+msgid "Allow authorized accounts to view live video in the App. This setting does not enable AI image saving or uploads."
+msgstr "允許已授權的帳號在 App 中查看即時影像。此設定不會開啟 AI 圖片儲存或上傳。"
+
+msgid "Applied locally. Cloud permission update is pending."
+msgstr "本機設定已生效，雲端權限仍待更新。"
+
+msgid "Applying privacy settings..."
+msgstr "正在套用隱私設定…"
+
+msgid "AI image saving, uploads and remote video are off. Text-only incident alerts remain available."
+msgstr "AI 圖片儲存、上傳及遠端影像皆已關閉，仍可接收純文字異常通知。"
+
+msgid "Enable Remote Monitoring"
+msgstr "啟用遠端監控"
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "關閉此計畫後，即使遠端監控開啟，也不再儲存或上傳新的 AI 證據圖片。"
+
+msgid "Loading privacy settings..."
+msgstr "正在載入隱私設定…"
+
+msgid "Not Now"
+msgstr "暫不參與"
+
+msgid "Participate in AI Improvement"
+msgstr "參與 AI 改進計畫"
+
+msgid "Participation is optional. This setting takes effect separately from AI detection settings."
+msgstr "自願參與，此設定與 AI 偵測設定分別生效。"
+
+msgid "Privacy and Remote Access"
+msgstr "隱私與遠端存取"
+
+msgid "Privacy settings applied."
+msgstr "隱私設定已生效。"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "隱私設定已在其他位置變更，請確認最新設定後再試。"
+
+msgid "Privacy settings could not be applied. Closing media transmission has not been confirmed; retry or check the device service."
+msgstr "無法套用隱私設定，尚未確認媒體傳輸已關閉；請重試或檢查裝置服務。"
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "無法確認隱私設定，正在重新載入裝置狀態。"
+
+msgid "Privacy settings unavailable. Refresh to read the device state."
+msgstr "目前無法取得隱私設定，請重新整理以讀取裝置狀態。"
+
+msgid "Refresh Settings"
+msgstr "重新整理設定"
+
+msgid "Remote Monitoring"
+msgstr "遠端監控"
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is off."
+msgstr "已允許為 AI 改進計畫儲存及上傳圖片。遠端影像已關閉。"
+
+msgid "Retry Closing Media"
+msgstr "重試關閉媒體傳輸"
+
+msgid "Stopping media transmission..."
+msgstr "正在停止媒體傳輸…"
+
+msgid "These settings do not change local AI detection, automatic pause or local camera preview."
+msgstr "這些設定不影響本機 AI 偵測、自動暫停或本機相機預覽。"
+
+msgid "Voluntarily share print images and detection results to improve AI detection."
+msgstr "自願分享列印圖片與偵測結果，用於改進 AI 偵測。"
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "經你同意後，MINGDA 將上傳選取的列印圖片與偵測結果，用於訓練、評估及改進列印瑕疵偵測模型。圖片可能包含你列印的模型及周圍環境。"
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "你可隨時退出。拒絕或退出計畫不影響本機 AI 偵測或遠端監控。"
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is on."
+msgstr "已允許為 AI 改進計畫儲存及上傳圖片。遠端影像已開啟。"
+
+msgid "Remote video is on. AI image saving and uploads are off; text-only incident alerts remain available."
+msgstr "遠端影像已開啟，AI 圖片儲存及上傳已關閉，仍可接收純文字異常通知。"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "更新 SDK 後，遠端影像與 AI 圖片儲存、上傳才能獨立控制。你仍可關閉現有權限。"
+
+msgid "AI Improvement"
+msgstr "AI 改進計畫"
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "允許已授權的帳號在 MINGDA3D App 中觀看即時影像。"
+
+msgid "Privacy Terms"
+msgstr "隱私條款"
+
+msgid "Device settings unavailable."
+msgstr "暫時無法讀取裝置設定。"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "無法確認媒體傳輸是否已停止。"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "已儲存至印表機，正在等待雲端同步。"
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "更新 SDK 後即可分別設定影片與圖片權限。"
+
+msgid "Your choice"
+msgstr "你的選擇"
+
+msgid "Terms version: {version}"
+msgstr "條款版本：{version}"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "已授權的帳號可以在 MINGDA3D App 中觀看這台列印機的即時影像。開啟遠端監控不代表授權 AI 訓練。你可以隨時關閉遠端監控。"
+
+msgid "Camera Privacy"
+msgstr "攝影機隱私"
+
+msgid "Remote Live View"
+msgstr "遠端即時影像"
+
+msgid "Share AI Training Images"
+msgstr "分享影像用於 AI 訓練"
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "將選取的列印圖片與偵測結果傳送給 MINGDA。"
+
+msgid "Share AI training images?"
+msgstr "分享 AI 訓練影像？"
+
+msgid "Allow remote live view?"
+msgstr "允許遠端觀看即時影像？"
+
+msgid "Authorized accounts can watch this printer live in the MINGDA3D app. This permission covers live video only. You can turn it off at any time."
+msgstr "已授權的帳號可以在 MINGDA3D App 中觀看這台列印機的即時影像。此授權僅限即時影像，你可以隨時關閉。"
+
+msgid "Allow Sharing"
+msgstr "允許分享"
+
+msgid "Allow Live View"
+msgstr "允許即時觀看"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "在此版本中，只有同時開啟「參與 AI 改進計畫」和「遠端即時影像」，才能在 App 中查看新的異常照片。"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "加入後，印表機會將選取的列印影像與偵測結果上傳至 MINGDA 雲端平台，用於訓練及評估列印瑕疵偵測模型。你可以隨時退出。"
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "目前無法參與 AI 改進計畫。"
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "監測列印異常，發現問題時可傳送通知或暫停列印。"
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "偵測列印失敗時產生的散亂、纏繞耗材。"
+
+msgid "Detects material building up around the nozzle."
+msgstr "偵測噴嘴周圍堆積、黏附的耗材。"
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "列印前檢查列印平台上是否有異物。"
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "偵測擠出不足造成的缺料和空隙。"
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "偵測擠出過量造成的材料堆積。"
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "偵測模型邊緣是否翹起、脫離列印平台。"
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "偵測到嚴重異常時，暫停列印並通知。"
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "偵測到異常時僅傳送通知，列印繼續。"
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "部分偵測項目會自動暫停，切換此開關可統一設定。"
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "自動暫停目前無法使用，偵測到異常時僅傳送通知。"
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI 偵測已關閉，目前設定已保留。"

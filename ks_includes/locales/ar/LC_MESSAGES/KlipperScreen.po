@@ -1828,9 +1828,6 @@ msgstr "المراقبة"
 msgid "Not Watching"
 msgstr "لا مراقبة"
 
-msgid "Default Settings"
-msgstr "الإعدادات الافتراضية"
-
 msgid "Sensitivity"
 msgstr "الحساسية"
 
@@ -1840,23 +1837,11 @@ msgstr "منخفض"
 msgid "High"
 msgstr "عالية"
 
-msgid "Action"
-msgstr "العمل"
-
 msgid "Notify Only"
 msgstr "إعلام فقط"
 
 msgid "Auto Pause"
 msgstr "الإيقاف المؤقت التلقائي"
-
-msgid "Follow Default"
-msgstr "اتبع الافتراضي"
-
-msgid "Detection Types"
-msgstr "أنواع الكشف"
-
-msgid "Configure"
-msgstr "تكوين"
 
 msgid "No detection types are available for this printer"
 msgstr "لا تتوفر أي أنواع كشف لهذه الطابعة"
@@ -1864,41 +1849,8 @@ msgstr "لا تتوفر أي أنواع كشف لهذه الطابعة"
 msgid "Safe mode"
 msgstr "الوضع الآمن"
 
-msgid "Applied"
-msgstr "مطبق"
-
-msgid "Synced"
-msgstr "تمت المزامنة"
-
-msgid "Applied locally"
-msgstr "تطبق محليا"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "يتم تطبيقه محليًا، في انتظار المزامنة السحابية"
-
 msgid "Applying on this printer"
 msgstr "تنطبق على هذه الطابعة"
-
-msgid "Waiting for cloud sync"
-msgstr "في انتظار المزامنة السحابية"
-
-msgid "Syncing with cloud"
-msgstr "المزامنة مع السحابة"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "يتم تطبيقه محليًا، ودمج إعدادات السحابة"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "يتم تطبيقه محليًا، وتتعارض إعدادات السحابة"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "تم تطبيقه محليًا، فشلت المزامنة السحابية"
-
-msgid "Sync failed"
-msgstr "فشلت المزامنة"
-
-msgid "Unsaved changes"
-msgstr "التغييرات غير المحفوظة"
 
 msgid "Reloading current settings"
 msgstr "إعادة تحميل الإعدادات الحالية"
@@ -1980,9 +1932,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "إيقاف"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "بالنسبة لفحص الأجسام الغريبة قبل الطباعة، يمنع الطباعة الحرجة فقط عند تحديد إيقاف مؤقت تلقائي."
@@ -2514,3 +2463,133 @@ msgstr "لم يتم التراجع عن التغييرات المثبتة. تم 
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "هل تريد إلغاء هذا التحديث الفاشل؟ ستنتهي المهمة دون التراجع عن التغييرات المثبتة. سيتم الاحتفاظ بملفات الاسترداد. افحص الطابعة قبل استخدامها."
+
+msgid "Agree and Participate"
+msgstr "الموافقة والمشاركة"
+
+msgid "Allow Live View"
+msgstr "السماح بالمشاهدة المباشرة"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "السماح للحسابات المخوّلة بمشاهدة بث مباشر من هذه الطابعة عبر خدمات MINGDA. لا يتيح هذا الإعداد حفظ صور الكشف بالذكاء الاصطناعي أو رفعها، ولا يمنح الإذن بتدريب الذكاء الاصطناعي. يمكنك إيقافه في أي وقت دون التأثير في الكشف المحلي بالذكاء الاصطناعي."
+
+msgid "Allow remote live view?"
+msgstr "هل تسمح بالمشاهدة المباشرة عن بُعد؟"
+
+msgid "Applying privacy settings..."
+msgstr "جارٍ تطبيق إعدادات الخصوصية…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "يمكن للحسابات المخوّلة مشاهدة بث مباشر من هذه الطابعة في تطبيق MINGDA3D. لا تمنح المراقبة عن بُعد إذنًا بتدريب الذكاء الاصطناعي. يمكنك إيقاف المراقبة في أي وقت."
+
+msgid "Camera Privacy"
+msgstr "خصوصية الكاميرا"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "تعذّر التأكد من توقف إرسال الوسائط."
+
+msgid "Device settings unavailable."
+msgstr "إعدادات الجهاز غير متاحة."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "السماح للحسابات المخوّلة بمشاهدة البث المباشر في تطبيق MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "جارٍ تحميل إعدادات الخصوصية…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "في هذا الإصدار من برنامج الطابعة، لا تتوفر صور حوادث الطباعة الجديدة في التطبيق إلا عند تفعيل كلٍّ من برنامج تحسين الذكاء الاصطناعي والمشاهدة المباشرة عن بُعد."
+
+msgid "Participate in AI Improvement"
+msgstr "المشاركة في برنامج تحسين الذكاء الاصطناعي"
+
+msgid "Privacy Terms"
+msgstr "شروط الخصوصية"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "تغيّرت إعدادات الخصوصية من مكان آخر. راجع أحدث الإعدادات قبل المحاولة مجددًا."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "تعذّر تأكيد إعدادات الخصوصية. جارٍ إعادة تحميل حالة الجهاز."
+
+msgid "Remote Live View"
+msgstr "المشاهدة المباشرة عن بُعد"
+
+msgid "Remote Monitoring"
+msgstr "المراقبة عن بُعد"
+
+msgid "Retry Closing Media"
+msgstr "إعادة محاولة إيقاف إرسال الوسائط"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "حُفظت الإعدادات على الطابعة. في انتظار المزامنة مع السحابة."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "إرسال صور مختارة من عمليات الطباعة ونتائج الكشف إلى MINGDA."
+
+msgid "Stopping media transmission..."
+msgstr "جارٍ إيقاف إرسال الوسائط…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "إصدار الشروط: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "حدّث حزمة تطوير البرمجيات (SDK) لفصل الفيديو عن بُعد عن حفظ صور الكشف بالذكاء الاصطناعي ورفعها. ما زال بإمكانك إلغاء الأذونات الحالية."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "حدّث حزمة تطوير البرمجيات (SDK) لاستخدام أذونات منفصلة للفيديو والصور."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "عند إيقاف البرنامج، لا تُحفظ الصور الجديدة التي توثّق نتائج الكشف بالذكاء الاصطناعي ولا تُرفع، حتى مع تفعيل المراقبة عن بُعد."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "بموافقتك، سترفع MINGDA صورًا مختارة من عمليات الطباعة ونتائج الكشف لتدريب نماذج اكتشاف عيوب الطباعة وتقييمها وتحسينها. قد تُظهر الصور نماذجك المطبوعة وما يحيط بها."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "يمكنك الانسحاب في أي وقت. لا يؤثر رفض المشاركة أو الانسحاب في الكشف المحلي بالذكاء الاصطناعي أو في المراقبة عن بُعد."
+
+msgid "Your choice"
+msgstr "خيارك"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "عند المشاركة، سترفع الطابعة صورًا مختارة لعمليات الطباعة ونتائج الكشف إلى سحابة MINGDA لتدريب نماذج كشف عيوب الطباعة وتقييمها. يمكنك الانسحاب في أي وقت."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "برنامج تحسين الذكاء الاصطناعي غير متاح حاليًا."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "يراقب عيوب الطباعة ويمكنه إشعارك أو إيقاف الطباعة مؤقتًا."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "يكتشف تشابك خيوط الطباعة الناتج عن فشل الطباعة."
+
+msgid "Detects material building up around the nozzle."
+msgstr "يكتشف تراكم المادة حول الفوهة."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "يفحص منصة الطباعة بحثًا عن أجسام غريبة قبل الطباعة."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "يكتشف الفراغات الناتجة عن نقص البثق."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "يكتشف تراكم المادة الناتج عن فرط البثق."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "يكتشف ارتفاع حواف النموذج عن منصة الطباعة."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "يوقف الطباعة مؤقتًا ويُشعرك بالعيوب الخطيرة."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "يُشعرك عند اكتشاف عيب. تستمر الطباعة."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "تستخدم بعض أنواع الكشف الإيقاف المؤقت التلقائي. غيّر هذا المفتاح لتطبيقه على الكل."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "الإيقاف المؤقت التلقائي غير متاح. سيُرسل الكشف إشعارات فقط."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "الكشف بالذكاء الاصطناعي معطّل. إعداداتك محفوظة."

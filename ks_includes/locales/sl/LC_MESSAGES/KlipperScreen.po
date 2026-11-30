@@ -1880,7 +1880,7 @@ msgid "Spaghetti"
 msgstr "Spaghetti"
 
 msgid "Spaghetti Detection"
-msgstr "Zaznavanje spaghetti"
+msgstr "Zaznavanje špagetov"
 
 msgid "Unknown"
 msgstr "Neznano"
@@ -2006,9 +2006,6 @@ msgstr "Spremljanje"
 msgid "Not Watching"
 msgstr "Ne spremljanje"
 
-msgid "Default Settings"
-msgstr "Privzete nastavitve"
-
 msgid "Sensitivity"
 msgstr "Občutljivost"
 
@@ -2018,23 +2015,11 @@ msgstr "Nizka"
 msgid "High"
 msgstr "visoko"
 
-msgid "Action"
-msgstr "Akcija"
-
 msgid "Notify Only"
 msgstr "Samo obvestilo"
 
 msgid "Auto Pause"
-msgstr "Samodejna premor"
-
-msgid "Follow Default"
-msgstr "Sledi privzeto"
-
-msgid "Detection Types"
-msgstr "Vrste odkrivanja"
-
-msgid "Configure"
-msgstr "Konfiguriraj"
+msgstr "Samodejni premor"
 
 msgid "No detection types are available for this printer"
 msgstr "Za ta tiskalnik ni na voljo nobena vrsta zaznavanja"
@@ -2042,41 +2027,8 @@ msgstr "Za ta tiskalnik ni na voljo nobena vrsta zaznavanja"
 msgid "Safe mode"
 msgstr "Varen način"
 
-msgid "Applied"
-msgstr "Uporabljeno"
-
-msgid "Synced"
-msgstr "Sinhronizirano"
-
-msgid "Applied locally"
-msgstr "Uporablja se lokalno"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Uporabljeno lokalno, čakanje na sinhronizacijo v oblaku"
-
 msgid "Applying on this printer"
 msgstr "Prijavljanje na tem tiskalniku"
-
-msgid "Waiting for cloud sync"
-msgstr "Čakanje na sinhronizacijo v oblaku"
-
-msgid "Syncing with cloud"
-msgstr "Sinhronizacija z oblakom"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Uporabljeno lokalno, združuje nastavitve oblaka"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Uporabljeno lokalno, nastavitve oblaka so v nasprotju"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Uporabljeno lokalno, sinhronizacija v oblaku ni uspela"
-
-msgid "Sync failed"
-msgstr "Sinhronizacija ni uspela"
-
-msgid "Unsaved changes"
-msgstr "Neshranjene spremembe"
 
 msgid "Reloading current settings"
 msgstr "Ponovno nalaganje trenutnih nastavitev"
@@ -2158,9 +2110,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Izključeno"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Za preverjanje tujkov pred tiskanjem Kritično blokira tiskanje le, če je izbrana možnost Auto Pause."
@@ -2689,3 +2638,133 @@ msgstr "Nameščene spremembe niso bile razveljavljene. Obnovitvene datoteke so 
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Prekličem to neuspešno posodobitev? Opravilo se bo končalo brez razveljavitve nameščenih sprememb. Obnovitvene datoteke bodo ohranjene. Pred uporabo preverite tiskalnik."
+
+msgid "Agree and Participate"
+msgstr "Strinjam se in želim sodelovati"
+
+msgid "Allow Live View"
+msgstr "Dovoli ogled v živo"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Uporabnikom s pravico dostopa dovolite ogled slike s tega tiskalnika v živo prek storitev MINGDA. Ta nastavitev ne omogoči shranjevanja ali nalaganja slik zaznav umetne inteligence in ne pomeni soglasja za učenje modelov. Kadar koli jo lahko izklopite, ne da bi to vplivalo na lokalno zaznavanje napak z umetno inteligenco."
+
+msgid "Allow remote live view?"
+msgstr "Dovolite ogled v živo na daljavo?"
+
+msgid "Applying privacy settings..."
+msgstr "Uveljavljanje nastavitev zasebnosti …"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Uporabniki s pravico dostopa si lahko v aplikaciji MINGDA3D ogledajo sliko s tega tiskalnika v živo. Nadzor na daljavo ne pomeni soglasja za učenje modelov umetne inteligence. Kadar koli ga lahko izklopite."
+
+msgid "Camera Privacy"
+msgstr "Zasebnost kamere"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Ni bilo mogoče potrditi, da se je prenos večpredstavnostnih vsebin ustavil."
+
+msgid "Device settings unavailable."
+msgstr "Nastavitve naprave niso na voljo."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Uporabnikom s pravico dostopa dovolite ogled slike v živo v aplikaciji MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "Nalaganje nastavitev zasebnosti …"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "S to različico programske opreme tiskalnika so slike novih napak pri tiskanju v aplikaciji na voljo le, če sta vklopljena sodelovanje v programu za izboljševanje umetne inteligence in ogled v živo na daljavo."
+
+msgid "Participate in AI Improvement"
+msgstr "Sodelovanje v programu za izboljševanje umetne inteligence"
+
+msgid "Privacy Terms"
+msgstr "Pogoji zasebnosti"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Nastavitve zasebnosti so bile spremenjene drugje. Pred ponovnim poskusom preverite trenutne nastavitve."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Nastavitev zasebnosti ni bilo mogoče potrditi. Stanje naprave se znova nalaga."
+
+msgid "Remote Live View"
+msgstr "Ogled v živo na daljavo"
+
+msgid "Remote Monitoring"
+msgstr "Nadzor na daljavo"
+
+msgid "Retry Closing Media"
+msgstr "Znova poskusi ustaviti prenos"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Nastavitve so shranjene v tiskalniku. Čakanje na sinhronizacijo z oblakom."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Pošljite izbrane slike tiskanja in rezultate zaznavanja podjetju MINGDA."
+
+msgid "Stopping media transmission..."
+msgstr "Ustavljanje prenosa večpredstavnostnih vsebin …"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Različica pogojev: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Posodobite SDK, da boste lahko ločeno upravljali ogled videa na daljavo ter shranjevanje in nalaganje slik zaznav umetne inteligence. Obstoječa dovoljenja lahko še vedno prekličete."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Posodobite SDK, da boste lahko ločeno nastavili dovoljenja za video in slike."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Ko je sodelovanje v programu izklopljeno, se nove slike, ki dokumentirajo zaznave umetne inteligence, ne shranjujejo in ne nalagajo, tudi če je nadzor na daljavo vklopljen."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Z vašim soglasjem bo MINGDA naložila izbrane slike tiskanja in rezultate zaznavanja za učenje, vrednotenje in izboljševanje modelov za zaznavanje napak pri tiskanju. Na slikah so lahko vidni vaši natisnjeni modeli in njihova okolica."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Iz programa lahko kadar koli izstopite. Če sodelovanje zavrnete ali iz programa izstopite, to ne vpliva na lokalno zaznavanje napak z umetno inteligenco ali na nadzor na daljavo."
+
+msgid "Your choice"
+msgstr "Vaša izbira"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Če se pridružite programu, bo vaš tiskalnik izbrane slike tiskanja in rezultate zaznavanja naložil v oblak MINGDA za učenje in vrednotenje modelov za zaznavanje napak pri tiskanju. Iz programa lahko kadar koli izstopite."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Program za izboljševanje umetne inteligence trenutno ni na voljo."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Spremlja napake pri tiskanju in lahko obvesti ali začasno ustavi tiskanje."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Zazna zapleten filament pri neuspelem tiskanju."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Zazna kopičenje materiala okoli šobe."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Pred tiskanjem preveri, ali so na plošči tujki."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Zazna vrzeli zaradi premajhnega iztiskanja."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Zazna presežek materiala zaradi prevelikega iztiskanja."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Zazna robove modela, ki se dvigajo s plošče."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Začasno ustavi tiskanje in obvesti o resnih napakah."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Obvesti, ko zazna napako. Tiskanje se nadaljuje."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Nekatere vrste zaznavanja uporabljajo samodejni premor. S tem stikalom ga nastavite za vse."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Samodejni premor ni na voljo. Zaznavanje bo pošiljalo le obvestila."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "Zaznavanje z UI je izklopljeno. Vaše nastavitve so ohranjene."

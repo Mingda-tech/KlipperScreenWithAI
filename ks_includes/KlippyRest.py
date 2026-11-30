@@ -66,8 +66,8 @@ class KlippyRest:
             logging.error(self.status.replace('\n', '>>'))
         return response_data
 
-    def post_request(self, method, data=None, json=None, json_response=True):
-        return self._do_request(method, "post", data, json, json_response)
+    def post_request(self, method, data=None, json=None, json_response=True, timeout=3):
+        return self._do_request(method, "post", data, json, json_response, timeout=timeout)
 
     def send_request(self, method, json=True, timeout=3):
         return self._do_request(method, "get", json_response=json, timeout=timeout)

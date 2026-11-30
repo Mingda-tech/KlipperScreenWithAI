@@ -1816,7 +1816,7 @@ msgid "Spaghetti"
 msgstr "Spaghetti"
 
 msgid "Spaghetti Detection"
-msgstr "Spaghetti tuvastus"
+msgstr "Spageti tuvastus"
 
 msgid "Unknown"
 msgstr "Tundmatu"
@@ -1945,9 +1945,6 @@ msgstr "Järelevalve"
 msgid "Not Watching"
 msgstr "Ei jälgi"
 
-msgid "Default Settings"
-msgstr "Vaikesätted"
-
 msgid "Sensitivity"
 msgstr "Tundlikkus"
 
@@ -1957,23 +1954,11 @@ msgstr "Madal"
 msgid "High"
 msgstr "Kõrge"
 
-msgid "Action"
-msgstr "Tegevus"
-
 msgid "Notify Only"
 msgstr "Ainult teata"
 
 msgid "Auto Pause"
 msgstr "Automaatne paus"
-
-msgid "Follow Default"
-msgstr "Jälgi vaikeseadet"
-
-msgid "Detection Types"
-msgstr "Tuvastamise tüübid"
-
-msgid "Configure"
-msgstr "Seadistage"
 
 msgid "No detection types are available for this printer"
 msgstr "Selle printeri jaoks pole tuvastustüüpe saadaval"
@@ -1981,41 +1966,8 @@ msgstr "Selle printeri jaoks pole tuvastustüüpe saadaval"
 msgid "Safe mode"
 msgstr "Turvarežiim"
 
-msgid "Applied"
-msgstr "Rakendatud"
-
-msgid "Synced"
-msgstr "Sünkroonitud"
-
-msgid "Applied locally"
-msgstr "Kohaldatakse kohapeal"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Rakendatud kohapeal, pilvesünkroonimise ootel"
-
 msgid "Applying on this printer"
 msgstr "Sellele printerile rakendamine"
-
-msgid "Waiting for cloud sync"
-msgstr "Pilvesünkroonimise ootel"
-
-msgid "Syncing with cloud"
-msgstr "Pilvega sünkroonimine"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Rakendatakse kohapeal, ühendades pilvesätted"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Kohaldatud, pilvesätted konfliktis"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Kohalikult rakendatud, pilvesünkroonimine ebaõnnestus"
-
-msgid "Sync failed"
-msgstr "Sünkroonimine ebaõnnestus"
-
-msgid "Unsaved changes"
-msgstr "Salvestamata muudatused"
 
 msgid "Reloading current settings"
 msgstr "Praeguste seadete uuesti laadimine"
@@ -2097,9 +2049,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Väljas"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Prindieelse võõrobjekti kontrollimiseks blokeerib Kriitiline printimine ainult siis, kui on valitud Auto Pause."
@@ -2631,3 +2580,133 @@ msgstr "Paigaldatud muudatusi ei võetud tagasi. Taastefailid säilitati. Kontro
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Kas tühistada ebaõnnestunud uuendus? Ülesanne lõpetatakse paigaldatud muudatusi tagasi võtmata. Taastefailid säilitatakse. Kontrollige printerit enne kasutamist."
+
+msgid "Agree and Participate"
+msgstr "Nõustu ja osale"
+
+msgid "Allow Live View"
+msgstr "Luba otsevaade"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Lubage juurdepääsuõigusega kontodel vaadata MINGDA teenuste kaudu selle printeri otsepilti. See säte ei luba tehisintellekti tuvastuspilte salvestada ega üles laadida ega anna nõusolekut mudelite treenimiseks. Võite sätte igal ajal välja lülitada, ilma et see mõjutaks printeri kohalikku veatuvastust."
+
+msgid "Allow remote live view?"
+msgstr "Kas lubada otsevaade kaugelt?"
+
+msgid "Applying privacy settings..."
+msgstr "Privaatsusseadete rakendamine…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Juurdepääsuõigusega kontodelt saab MINGDA3D rakenduses vaadata selle printeri otsepilti. Kaugjälgimine ei anna nõusolekut tehisintellekti treenimiseks. Võite kaugjälgimise igal ajal välja lülitada."
+
+msgid "Camera Privacy"
+msgstr "Kaamera privaatsus"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Ei õnnestunud kinnitada, et meediaedastus on peatunud."
+
+msgid "Device settings unavailable."
+msgstr "Seadme seaded pole saadaval."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Lubage juurdepääsuõigusega kontodel vaadata otsepilti MINGDA3D rakenduses."
+
+msgid "Loading privacy settings..."
+msgstr "Privaatsusseadete laadimine…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "Printeri selle tarkvaraversiooni puhul näeb rakenduses uute tõrgete fotosid ainult siis, kui sisse on lülitatud nii tehisintellekti täiustamise programmis osalemine kui ka kaugelt otsepildi vaatamine."
+
+msgid "Participate in AI Improvement"
+msgstr "Osale tehisintellekti täiustamise programmis"
+
+msgid "Privacy Terms"
+msgstr "Privaatsustingimused"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Privaatsusseadeid muudeti mujal. Enne uuesti proovimist kontrollige praegusi seadeid."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Privaatsusseadeid ei õnnestunud kinnitada. Seadme olek laaditakse uuesti."
+
+msgid "Remote Live View"
+msgstr "Otsevaade kaugelt"
+
+msgid "Remote Monitoring"
+msgstr "Kaugjälgimine"
+
+msgid "Retry Closing Media"
+msgstr "Proovi meediaedastust uuesti peatada"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Seaded on printerisse salvestatud. Oodatakse pilvega sünkroonimist."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Saatke MINGDA-le valitud pildid printimisest ja tuvastustulemused."
+
+msgid "Stopping media transmission..."
+msgstr "Meediaedastuse peatamine…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Tingimuste versioon: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Värskendage SDK-d, et kaugelt otsepildi vaatamist ning tehisintellekti tuvastuspiltide salvestamist ja üleslaadimist saaks juhtida eraldi. Olemasolevad load saate endiselt välja lülitada."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Värskendage SDK-d, et kasutada video ja piltide jaoks eraldi lubasid."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Kui programmis osalemine on välja lülitatud, ei salvestata ega laadita üles uusi tehisintellekti tuvastust dokumenteerivaid pilte, isegi kui kaugjälgimine on sisse lülitatud."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "Teie nõusolekul laadib MINGDA üles valitud pilte printimisest ja tuvastustulemusi, et treenida, hinnata ja täiustada prindivigade tuvastamise mudeleid. Piltidel võivad olla näha teie prinditud mudelid ja nende ümbrus."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Võite programmist igal ajal lahkuda. Osalemisest loobumine või programmist lahkumine ei mõjuta printeri kohalikku veatuvastust ega kaugjälgimist."
+
+msgid "Your choice"
+msgstr "Teie valik"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Kui liitute programmiga, laadib printer valitud prindipildid ja tuvastustulemused MINGDA pilve, et treenida ja hinnata printimisvigade tuvastamise mudeleid. Võite programmist igal ajal lahkuda."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Tehisintellekti täiustamise programm pole praegu saadaval."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Jälgib prindivigu ning saab teavitada või printimise peatada."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Tuvastab ebaõnnestunud printimisel tekkinud sassis filamendi."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Tuvastab düüsi ümber koguneva materjali."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Kontrollib enne printimist, kas prindialusel on võõrkehi."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Tuvastab vähesest ekstrusioonist tekkinud tühimikud."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Tuvastab liigsest ekstrusioonist tekkinud materjalikuhjad."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Tuvastab prindialuselt üles kerkivad detaili servad."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Peatab printimise ja teavitab tõsistest vigadest."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Teavitab vea tuvastamisel. Printimine jätkub."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Mõned tuvastustüübid kasutavad automaatset pausi. Muuda seda lülitit, et määrata see kõigile."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Automaatne paus pole saadaval. Tuvastamisel saadetakse ainult teavitus."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI-tuvastus on välja lülitatud. Sinu seaded säilivad."

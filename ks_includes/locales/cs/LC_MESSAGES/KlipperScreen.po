@@ -1575,7 +1575,7 @@ msgid "Spaghetti"
 msgstr "Spaghetti"
 
 msgid "Spaghetti Detection"
-msgstr "Detekce spaghetti"
+msgstr "Detekce špaget"
 
 msgid "Unknown"
 msgstr "Neznámé"
@@ -1701,9 +1701,6 @@ msgstr "Sledování"
 msgid "Not Watching"
 msgstr "Ne sledování"
 
-msgid "Default Settings"
-msgstr "Výchozí nastavení"
-
 msgid "Sensitivity"
 msgstr "Citlivost"
 
@@ -1713,23 +1710,11 @@ msgstr "Nízká"
 msgid "High"
 msgstr "Vysoká"
 
-msgid "Action"
-msgstr "Akce"
-
 msgid "Notify Only"
 msgstr "Pouze upozorňovat"
 
 msgid "Auto Pause"
 msgstr "Automatická pauza"
-
-msgid "Follow Default"
-msgstr "Postupujte podle výchozího nastavení"
-
-msgid "Detection Types"
-msgstr "Typy detekce"
-
-msgid "Configure"
-msgstr "Konfigurovat"
 
 msgid "No detection types are available for this printer"
 msgstr "Pro tuto tiskárnu nejsou k dispozici žádné typy detekce"
@@ -1737,41 +1722,8 @@ msgstr "Pro tuto tiskárnu nejsou k dispozici žádné typy detekce"
 msgid "Safe mode"
 msgstr "Nouzový režim"
 
-msgid "Applied"
-msgstr "Aplikováno"
-
-msgid "Synced"
-msgstr "Synchronizováno"
-
-msgid "Applied locally"
-msgstr "Aplikováno lokálně"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Aplikováno místně, čeká se na synchronizaci s cloudem"
-
 msgid "Applying on this printer"
 msgstr "Používá se na této tiskárně"
-
-msgid "Waiting for cloud sync"
-msgstr "Čekání na synchronizaci s cloudem"
-
-msgid "Syncing with cloud"
-msgstr "Synchronizace s cloudem"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Aplikováno lokálně, sloučení nastavení cloudu"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Při použití místně dochází ke konfliktu nastavení cloudu"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Aplikováno místně, synchronizace s cloudem se nezdařila"
-
-msgid "Sync failed"
-msgstr "Synchronizace se nezdařila"
-
-msgid "Unsaved changes"
-msgstr "Neuložené změny"
 
 msgid "Reloading current settings"
 msgstr "Opětovné načtení aktuálního nastavení"
@@ -1853,9 +1805,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Vypnuto"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "Pro předtiskovou kontrolu cizích objektů, Kritické blokuje tisk pouze při volbě Auto Pause."
@@ -2387,3 +2336,133 @@ msgstr "Nainstalované změny nebyly vráceny. Soubory pro obnovení byly zachov
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Zrušit tuto neúspěšnou aktualizaci? Úloha skončí bez vrácení nainstalovaných změn. Soubory pro obnovení budou zachovány. Před použitím tiskárnu zkontrolujte."
+
+msgid "Agree and Participate"
+msgstr "Souhlasím a chci se zapojit"
+
+msgid "Allow Live View"
+msgstr "Povolit živý náhled"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Umožněte uživatelům s oprávněním sledovat živý obraz z této tiskárny prostřednictvím služeb MINGDA. Toto nastavení nezapíná ukládání ani nahrávání snímků z detekce pomocí AI a neuděluje souhlas s trénováním AI. Můžete ho kdykoli vypnout. Místní detekce vad pomocí AI bude fungovat i nadále."
+
+msgid "Allow remote live view?"
+msgstr "Povolit vzdálený živý náhled?"
+
+msgid "Applying privacy settings..."
+msgstr "Používá se nastavení soukromí…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Uživatelé s oprávněním mohou v aplikaci MINGDA3D sledovat živý obraz z této tiskárny. Vzdálené sledování neznamená souhlas s trénováním AI. Můžete ho kdykoli vypnout."
+
+msgid "Camera Privacy"
+msgstr "Soukromí kamery"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Nepodařilo se potvrdit zastavení přenosu médií."
+
+msgid "Device settings unavailable."
+msgstr "Nastavení zařízení není k dispozici."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Umožněte uživatelům s oprávněním sledovat živý obraz v aplikaci MINGDA3D."
+
+msgid "Loading privacy settings..."
+msgstr "Načítá se nastavení soukromí…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "V této verzi softwaru tiskárny jsou snímky nových incidentů v aplikaci k dispozici jen tehdy, když je zapnutá účast v programu zlepšování AI i vzdálený živý náhled."
+
+msgid "Participate in AI Improvement"
+msgstr "Zapojit se do programu zlepšování AI"
+
+msgid "Privacy Terms"
+msgstr "Zásady ochrany soukromí"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Nastavení soukromí se změnilo na jiném místě. Než to zkusíte znovu, zkontrolujte aktuální nastavení."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Nastavení soukromí se nepodařilo potvrdit. Znovu se načítá stav zařízení."
+
+msgid "Remote Live View"
+msgstr "Vzdálený živý náhled"
+
+msgid "Remote Monitoring"
+msgstr "Vzdálené sledování"
+
+msgid "Retry Closing Media"
+msgstr "Znovu zastavit přenos médií"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Nastavení bylo uloženo do tiskárny. Čeká se na synchronizaci s cloudem."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Odesílat společnosti MINGDA vybrané snímky z tisku a výsledky detekce."
+
+msgid "Stopping media transmission..."
+msgstr "Zastavuje se přenos médií…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "Verze zásad: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Aktualizujte SDK, aby bylo možné ovládat vzdálený přenos videa nezávisle na ukládání a nahrávání snímků z detekce pomocí AI. Dříve udělená oprávnění můžete i nadále odvolat."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Aktualizujte SDK, abyste mohli oprávnění pro video a snímky nastavovat zvlášť."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "Když je účast v programu vypnutá, nové snímky dokládající výsledky detekce pomocí AI se neukládají ani nenahrávají, a to ani při zapnutém vzdáleném sledování."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "S vaším souhlasem bude MINGDA nahrávat vybrané snímky z tisku a výsledky detekce za účelem trénování, vyhodnocování a zlepšování modelů pro detekci vad tisku. Na snímcích mohou být vidět vaše výtisky i jejich okolí."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "Účast můžete kdykoli ukončit. Odmítnutí ani ukončení účasti nemá vliv na místní detekci vad pomocí AI ani na vzdálené sledování."
+
+msgid "Your choice"
+msgstr "Vaše volba"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "Pokud se zapojíte do programu, tiskárna bude do cloudu MINGDA odesílat vybrané snímky tisku a výsledky detekce vad pro trénování a vyhodnocování modelů pro detekci tiskových vad. Účast můžete kdykoli ukončit."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "Program zlepšování AI momentálně není k dispozici."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Sleduje vady tisku a může vás upozornit nebo pozastavit tisk."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Detekuje zamotaný filament při selhání tisku."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Detekuje hromadění materiálu kolem trysky."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Před tiskem kontroluje cizí předměty na tiskové podložce."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Detekuje mezery způsobené nedostatečnou extruzí."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Detekuje přebytečný materiál způsobený nadměrnou extruzí."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Detekuje odlepování okrajů výtisku od podložky."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Pozastaví tisk a upozorní vás na závažné vady."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Upozorní vás při zjištění vady. Tisk pokračuje."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Některé typy detekce používají automatickou pauzu. Změnou tohoto přepínače ji nastavíte pro všechny."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Automatická pauza není dostupná. Detekce bude pouze posílat upozornění."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI detekce je vypnutá. Vaše nastavení zůstává zachováno."

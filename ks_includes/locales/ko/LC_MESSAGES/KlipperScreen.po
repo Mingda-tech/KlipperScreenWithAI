@@ -1865,9 +1865,6 @@ msgstr "감지 중"
 msgid "Not Watching"
 msgstr "감지하지 않음"
 
-msgid "Default Settings"
-msgstr "기본 설정"
-
 msgid "Sensitivity"
 msgstr "감도"
 
@@ -1877,23 +1874,11 @@ msgstr "낮음"
 msgid "High"
 msgstr "높음"
 
-msgid "Action"
-msgstr "액션"
-
 msgid "Notify Only"
 msgstr "알림만"
 
 msgid "Auto Pause"
 msgstr "자동 일시 정지"
-
-msgid "Follow Default"
-msgstr "기본값을 따르세요"
-
-msgid "Detection Types"
-msgstr "탐지 유형"
-
-msgid "Configure"
-msgstr "구성"
 
 msgid "No detection types are available for this printer"
 msgstr "이 프린터에 사용할 수 있는 감지 유형이 없습니다."
@@ -1901,41 +1886,8 @@ msgstr "이 프린터에 사용할 수 있는 감지 유형이 없습니다."
 msgid "Safe mode"
 msgstr "안전 모드"
 
-msgid "Applied"
-msgstr "적용됨"
-
-msgid "Synced"
-msgstr "동기화됨"
-
-msgid "Applied locally"
-msgstr "로컬로 적용"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "로컬에 적용되었으며 클라우드 동기화를 기다리는 중입니다."
-
 msgid "Applying on this printer"
 msgstr "이 프린터에 적용 중"
-
-msgid "Waiting for cloud sync"
-msgstr "클라우드 동기화를 기다리는 중"
-
-msgid "Syncing with cloud"
-msgstr "클라우드와 동기화 중"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "로컬로 적용, 클라우드 설정 병합"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "로컬로 적용됨, 클라우드 설정이 충돌함"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "로컬로 적용했지만 클라우드 동기화에 실패했습니다."
-
-msgid "Sync failed"
-msgstr "동기화 실패"
-
-msgid "Unsaved changes"
-msgstr "저장되지 않은 변경사항"
 
 msgid "Reloading current settings"
 msgstr "현재 설정을 다시 로드하는 중"
@@ -2017,9 +1969,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "끄기"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "인쇄 전 이물질 확인의 경우 Critical은 Auto Pause가 선택된 경우에만 인쇄를 차단합니다."
@@ -2548,3 +2497,133 @@ msgstr "설치된 변경 사항은 되돌려지지 않았습니다. 복구 파�
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "실패한 업데이트를 취소할까요? 설치된 변경 사항을 되돌리지 않고 작업을 종료합니다. 복구 파일은 보관됩니다. 사용 전에 프린터를 확인하세요."
+
+msgid "Agree and Participate"
+msgstr "동의하고 참여"
+
+msgid "Allow Live View"
+msgstr "실시간 영상 보기 허용"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "열람 권한이 있는 계정이 MINGDA 서비스를 통해 이 프린터의 실시간 영상을 볼 수 있도록 허용합니다. 이 설정만으로는 AI 감지 이미지가 저장되거나 업로드되지 않으며, AI 학습도 허용되지 않습니다. 프린터 자체의 AI 감지에 영향을 주지 않고 언제든지 끌 수 있습니다."
+
+msgid "Allow remote live view?"
+msgstr "원격으로 실시간 영상을 볼 수 있도록 허용할까요?"
+
+msgid "Applying privacy settings..."
+msgstr "개인정보 보호 설정을 적용하는 중…"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "열람 권한이 있는 계정은 MINGDA3D 앱에서 이 프린터의 실시간 영상을 볼 수 있습니다. 원격 모니터링을 켜도 AI 학습은 허용되지 않습니다. 원격 모니터링은 언제든지 끌 수 있습니다."
+
+msgid "Camera Privacy"
+msgstr "카메라 개인정보 보호"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "미디어 전송이 중지되었는지 확인할 수 없습니다."
+
+msgid "Device settings unavailable."
+msgstr "기기 설정을 불러올 수 없습니다."
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "열람 권한이 있는 계정이 MINGDA3D 앱에서 실시간 영상을 볼 수 있도록 허용합니다."
+
+msgid "Loading privacy settings..."
+msgstr "개인정보 보호 설정을 불러오는 중…"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "이 프린터 소프트웨어에서는 ‘AI 개선 프로그램 참여’와 ‘원격 실시간 보기’를 모두 켜야 새로 발생한 이상 상황의 사진을 앱에서 볼 수 있습니다."
+
+msgid "Participate in AI Improvement"
+msgstr "AI 개선 프로그램 참여"
+
+msgid "Privacy Terms"
+msgstr "개인정보 보호 약관"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "다른 곳에서 개인정보 보호 설정이 변경되었습니다. 최신 설정을 확인한 후 다시 시도하세요."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "개인정보 보호 설정을 확인할 수 없습니다. 기기 상태를 다시 불러오는 중입니다."
+
+msgid "Remote Live View"
+msgstr "원격 실시간 보기"
+
+msgid "Remote Monitoring"
+msgstr "원격 모니터링"
+
+msgid "Retry Closing Media"
+msgstr "미디어 전송 중지 재시도"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "프린터에 저장했습니다. 클라우드 동기화를 기다리는 중입니다."
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "선별한 출력 이미지와 감지 결과를 MINGDA에 보냅니다."
+
+msgid "Stopping media transmission..."
+msgstr "미디어 전송을 중지하는 중…"
+
+#, python-brace-format
+msgid "Terms version: {version}"
+msgstr "약관 버전: {version}"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "원격 영상 보기와 AI 감지 이미지의 저장 및 업로드를 별도로 설정하려면 SDK를 업데이트하세요. 이미 허용한 권한은 지금도 해제할 수 있습니다."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "영상과 이미지 권한을 별도로 설정하려면 SDK를 업데이트하세요."
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "이 프로그램에 참여하지 않으면 원격 모니터링이 켜져 있어도 AI 감지 결과를 뒷받침하는 새 이미지가 저장되거나 업로드되지 않습니다."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "동의하시면 MINGDA는 출력 결함 감지 모델을 학습시키고 평가·개선하기 위해 선별한 출력 이미지와 감지 결과를 업로드합니다. 이미지에 출력물과 그 주변이 보일 수 있습니다."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "언제든지 참여를 중단할 수 있습니다. 참여를 거부하거나 중단해도 프린터 자체의 AI 감지와 원격 모니터링에는 영향을 주지 않습니다."
+
+msgid "Your choice"
+msgstr "참여 여부 선택"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "참여하면 프린터가 선별된 출력 이미지와 감지 결과를 MINGDA 클라우드에 업로드합니다. 이 자료는 출력 결함 감지 모델을 학습시키고 평가하는 데 사용됩니다. 언제든지 참여를 중단할 수 있습니다."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "현재 AI 개선 프로그램을 이용할 수 없습니다."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "출력 결함을 감시하고 알림을 보내거나 출력을 일시 정지할 수 있습니다."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "출력 실패로 필라멘트가 엉키는 현상을 감지합니다."
+
+msgid "Detects material building up around the nozzle."
+msgstr "노즐 주변에 쌓이는 재료를 감지합니다."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "출력 전에 빌드 플레이트의 이물질을 확인합니다."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "압출 부족으로 생긴 틈을 감지합니다."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "과도한 압출로 재료가 쌓이는 현상을 감지합니다."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "출력물의 가장자리가 빌드 플레이트에서 들뜨는 현상을 감지합니다."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "심각한 결함이 감지되면 출력을 일시 정지하고 알림을 보냅니다."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "결함이 감지되면 알림을 보냅니다. 출력은 계속됩니다."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "일부 감지 항목에서 자동 일시 정지를 사용합니다. 이 스위치를 변경하면 모든 항목에 적용됩니다."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "자동 일시 정지를 사용할 수 없습니다. 감지 시 알림만 보냅니다."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI 감지가 꺼져 있습니다. 설정은 유지됩니다."

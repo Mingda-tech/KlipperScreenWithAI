@@ -591,7 +591,7 @@ msgid "Retraction Speed"
 msgstr ""
 
 msgid "Retry"
-msgstr ""
+msgstr "Retry"
 
 msgid "Retrying"
 msgstr ""
@@ -1766,9 +1766,6 @@ msgstr "Watching"
 msgid "Not Watching"
 msgstr "Not Watching"
 
-msgid "Default Settings"
-msgstr "Default Settings"
-
 msgid "Sensitivity"
 msgstr "Sensitivity"
 
@@ -1778,23 +1775,11 @@ msgstr "Low"
 msgid "High"
 msgstr "High"
 
-msgid "Action"
-msgstr "Action"
-
 msgid "Notify Only"
 msgstr "Notify Only"
 
 msgid "Auto Pause"
 msgstr "Auto Pause"
-
-msgid "Follow Default"
-msgstr "Follow Default"
-
-msgid "Detection Types"
-msgstr "Detection Types"
-
-msgid "Configure"
-msgstr "Configure"
 
 msgid "No detection types are available for this printer"
 msgstr "No detection types are available for this printer"
@@ -1802,41 +1787,8 @@ msgstr "No detection types are available for this printer"
 msgid "Safe mode"
 msgstr "Safe mode"
 
-msgid "Applied"
-msgstr "Applied"
-
-msgid "Synced"
-msgstr "Synced"
-
-msgid "Applied locally"
-msgstr "Applied locally"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "Applied locally, waiting for cloud sync"
-
 msgid "Applying on this printer"
 msgstr "Applying on this printer"
-
-msgid "Waiting for cloud sync"
-msgstr "Waiting for cloud sync"
-
-msgid "Syncing with cloud"
-msgstr "Syncing with cloud"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "Applied locally, merging cloud settings"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "Applied locally, cloud settings conflict"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "Applied locally, cloud sync failed"
-
-msgid "Sync failed"
-msgstr "Sync failed"
-
-msgid "Unsaved changes"
-msgstr "Unsaved changes"
 
 msgid "Reloading current settings"
 msgstr "Reloading current settings"
@@ -1918,9 +1870,6 @@ msgstr "Over Extrusion"
 
 msgid "Warping"
 msgstr "Warping"
-
-msgid "Off"
-msgstr "Off"
 
 msgid "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
 msgstr "For the pre-print foreign-object check, Critical blocks printing only when Auto Pause is selected."
@@ -2361,3 +2310,205 @@ msgstr "Installed changes were not undone. Recovery files were kept. Check the p
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
+
+
+msgid "AI Improvement Plan Details"
+msgstr "AI Improvement Plan Details"
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+
+msgid "AI improvement is unavailable until its storage region and retention information are configured. You can still leave the plan."
+msgstr "AI improvement is unavailable until its storage region and retention information are configured. You can still leave the plan."
+
+msgid "Agree and Enable"
+msgstr "Agree and Enable"
+
+msgid "Agree and Participate"
+msgstr "Agree and Participate"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+
+msgid "Allow authorized accounts to view live video in the App. This setting does not enable AI image saving or uploads."
+msgstr "Allow authorized accounts to view live video in the App. This setting does not enable AI image saving or uploads."
+
+msgid "Applied locally. Cloud permission update is pending."
+msgstr "Applied locally. Cloud permission update is pending."
+
+msgid "Applying privacy settings..."
+msgstr "Applying privacy settings..."
+
+msgid "AI image saving, uploads and remote video are off. Text-only incident alerts remain available."
+msgstr "AI image saving, uploads and remote video are off. Text-only incident alerts remain available."
+
+msgid "Enable Remote Monitoring"
+msgstr "Enable Remote Monitoring"
+
+msgid "Loading privacy settings..."
+msgstr "Loading privacy settings..."
+
+msgid "Not Now"
+msgstr "Not Now"
+
+msgid "Participate in AI Improvement"
+msgstr "Participate in AI Improvement"
+
+msgid "Privacy and Remote Access"
+msgstr "Privacy and Remote Access"
+
+msgid "Privacy settings applied."
+msgstr "Privacy settings applied."
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "Privacy settings changed elsewhere. Review the latest settings before trying again."
+
+msgid "Privacy settings could not be applied. Closing media transmission has not been confirmed; retry or check the device service."
+msgstr "Privacy settings could not be applied. Closing media transmission has not been confirmed; retry or check the device service."
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "Privacy settings could not be confirmed. Reloading device state."
+
+msgid "Privacy settings unavailable. Refresh to read the device state."
+msgstr "Privacy settings unavailable. Refresh to read the device state."
+
+msgid "Remote Monitoring"
+msgstr "Remote Monitoring"
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is off."
+msgstr "AI image saving and uploads are allowed for this plan. Remote video is off."
+
+msgid "Retry Closing Media"
+msgstr "Retry Closing Media"
+
+msgid "Stopping media transmission..."
+msgstr "Stopping media transmission..."
+
+msgid "These settings do not change local AI detection, automatic pause or local camera preview."
+msgstr "These settings do not change local AI detection, automatic pause or local camera preview."
+
+msgid "Voluntarily share print images and detection results to improve AI detection."
+msgstr "Voluntarily share print images and detection results to improve AI detection."
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+
+msgid "Participation is optional. This setting takes effect separately from AI detection settings."
+msgstr "Participation is optional. This setting takes effect separately from AI detection settings."
+
+msgid "Refresh Settings"
+msgstr "Refresh Settings"
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is on."
+msgstr "AI image saving and uploads are allowed for this plan. Remote video is on."
+
+msgid "Remote video is on. AI image saving and uploads are off; text-only incident alerts remain available."
+msgstr "Remote video is on. AI image saving and uploads are off; text-only incident alerts remain available."
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+
+msgid "AI Improvement"
+msgstr "AI Improvement"
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "Let authorized accounts view live video in the MINGDA3D app."
+
+msgid "Privacy Terms"
+msgstr "Privacy Terms"
+
+msgid "Device settings unavailable."
+msgstr "Device settings unavailable."
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "Could not confirm that media transmission stopped."
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "Saved on printer. Waiting for cloud sync."
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "Update the SDK to use separate video and image permissions."
+
+msgid "Your choice"
+msgstr "Your choice"
+
+msgid "Terms version: {version}"
+msgstr "Terms version: {version}"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+
+msgid "Camera Privacy"
+msgstr "Camera Privacy"
+
+msgid "Remote Live View"
+msgstr "Remote Live View"
+
+msgid "Share AI Training Images"
+msgstr "Share AI Training Images"
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "Send selected print images and detection results to MINGDA."
+
+msgid "Share AI training images?"
+msgstr "Share AI training images?"
+
+msgid "Allow remote live view?"
+msgstr "Allow remote live view?"
+
+msgid "Authorized accounts can watch this printer live in the MINGDA3D app. This permission covers live video only. You can turn it off at any time."
+msgstr "Authorized accounts can watch this printer live in the MINGDA3D app. This permission covers live video only. You can turn it off at any time."
+
+msgid "Allow Sharing"
+msgstr "Allow Sharing"
+
+msgid "Allow Live View"
+msgstr "Allow Live View"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "The AI improvement program is currently unavailable."
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "Monitors for print defects and can notify you or pause printing."
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "Detects tangled filament caused by failed prints."
+
+msgid "Detects material building up around the nozzle."
+msgstr "Detects material building up around the nozzle."
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "Checks the build plate for foreign objects before printing."
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "Detects gaps caused by insufficient extrusion."
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "Detects excess material caused by too much extrusion."
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "Detects print edges lifting off the build plate."
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "Pauses printing and notifies you about critical defects."
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "Notifies you when a defect is detected. Printing continues."
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "Some detection types use Auto Pause. Change this switch to apply to all."
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "Auto Pause is unavailable. Detections will only send notifications."
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI detection is disabled. Your settings are kept."

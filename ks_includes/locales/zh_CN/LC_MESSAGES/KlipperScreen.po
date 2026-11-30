@@ -665,9 +665,6 @@ msgstr "设定温度"
 msgid "Settings"
 msgstr "设置"
 
-msgid "Default Settings"
-msgstr "默认设置"
-
 msgid "No detection types are available for this printer"
 msgstr "当前打印机暂无可用检测项目"
 
@@ -1841,7 +1838,7 @@ msgid "Spaghetti"
 msgstr "意大利面"
 
 msgid "Spaghetti Detection"
-msgstr "意大利面检测"
+msgstr "炒面检测"
 
 msgid "Unknown"
 msgstr "未知"
@@ -2054,23 +2051,11 @@ msgstr "低"
 msgid "High"
 msgstr "高"
 
-msgid "Action"
-msgstr "处理方式"
-
 msgid "Notify Only"
 msgstr "仅通知"
 
 msgid "Auto Pause"
 msgstr "自动暂停"
-
-msgid "Follow Default"
-msgstr "跟随默认"
-
-msgid "Detection Types"
-msgstr "检测项目"
-
-msgid "Configure"
-msgstr "设置"
 
 msgid "Supported"
 msgstr "支持"
@@ -2126,41 +2111,8 @@ msgstr "已进入安全降级模式。检测继续运行，但自动操作已禁
 msgid "Applying..."
 msgstr "正在应用..."
 
-msgid "Applied"
-msgstr "已生效"
-
-msgid "Applied locally"
-msgstr "本机已生效"
-
-msgid "Applied locally, waiting for cloud sync"
-msgstr "本机已生效，等待云端同步"
-
-msgid "Synced"
-msgstr "已同步"
-
-msgid "Syncing with cloud"
-msgstr "正在同步云端"
-
-msgid "Applied locally, merging cloud settings"
-msgstr "本机已生效，正在合并云端设置"
-
-msgid "Applied locally, cloud settings conflict"
-msgstr "本机已生效，云端设置存在冲突"
-
-msgid "Applied locally, cloud sync failed"
-msgstr "本机已生效，云同步失败"
-
 msgid "Applying on this printer"
 msgstr "正在打印机上应用"
-
-msgid "Waiting for cloud sync"
-msgstr "等待云端同步"
-
-msgid "Sync failed"
-msgstr "同步失败"
-
-msgid "Unsaved changes"
-msgstr "有未保存的更改"
 
 msgid "Reloading current settings"
 msgstr "正在重新加载当前设置"
@@ -2245,9 +2197,6 @@ msgstr "翘边"
 
 msgid "On"
 msgstr "开启"
-
-msgid "Off"
-msgstr "关闭"
 
 msgid "Uses the default sensitivity and action unless overridden below."
 msgstr "默认跟随全局灵敏度和处理方式，可在下方单独覆盖。"
@@ -2703,3 +2652,205 @@ msgstr "已安装的更改未被撤销，恢复文件已保留。使用前请检
 
 msgid "Cancel this failed update? This ends the task without undoing installed changes. Recovery files will be kept. Check the printer before using it."
 msgstr "取消此次失败的更新？这会结束任务，但不会撤销已安装的更改。恢复文件将保留，使用前请检查打印机。"
+
+
+msgid "AI Improvement Plan Details"
+msgstr "AI 改进计划说明"
+
+msgid "When this plan is off, new AI evidence images are neither saved nor uploaded, even when remote monitoring is on."
+msgstr "关闭此计划后，即使远程监控开启，也不再保存或上传新的 AI 证据图片。"
+
+msgid "AI improvement is unavailable until its storage region and retention information are configured. You can still leave the plan."
+msgstr "配置存储地区与保留期限后，才能参与 AI 改进计划。你仍可退出计划。"
+
+msgid "Agree and Enable"
+msgstr "同意并开启"
+
+msgid "Agree and Participate"
+msgstr "同意并参与"
+
+msgid "Allow authorized accounts to view live video from this printer through MINGDA services. This setting does not enable AI image saving or uploads, or authorize AI training. You can turn it off at any time without affecting local AI detection."
+msgstr "允许已授权的账号通过 MINGDA 服务查看这台打印机的实时视频。此设置不会开启 AI 图片保存或上传，也不授权 AI 训练。你可随时关闭，不影响本地 AI 检测。"
+
+msgid "Allow authorized accounts to view live video in the App. This setting does not enable AI image saving or uploads."
+msgstr "允许已授权的账号在 App 中查看实时视频。此设置不会开启 AI 图片保存或上传。"
+
+msgid "Applied locally. Cloud permission update is pending."
+msgstr "本机设置已生效，云端授权更新待同步。"
+
+msgid "Applying privacy settings..."
+msgstr "正在应用隐私设置…"
+
+msgid "AI image saving, uploads and remote video are off. Text-only incident alerts remain available."
+msgstr "AI 图片保存、上传和远程视频均已关闭，仍可接收文字异常通知。"
+
+msgid "Enable Remote Monitoring"
+msgstr "开启远程监控"
+
+msgid "Loading privacy settings..."
+msgstr "正在读取隐私设置…"
+
+msgid "Not Now"
+msgstr "暂不参加"
+
+msgid "Participate in AI Improvement"
+msgstr "参与 AI 改进计划"
+
+msgid "Privacy and Remote Access"
+msgstr "隐私与远程访问"
+
+msgid "Privacy settings applied."
+msgstr "隐私设置已生效。"
+
+msgid "Privacy settings changed elsewhere. Review the latest settings before trying again."
+msgstr "隐私设置已被其他操作修改，请查看最新设置后重试。"
+
+msgid "Privacy settings could not be applied. Closing media transmission has not been confirmed; retry or check the device service."
+msgstr "隐私设置未能生效，尚未确认媒体传输已停止。请重试或检查设备服务。"
+
+msgid "Privacy settings could not be confirmed. Reloading device state."
+msgstr "未能确认隐私设置，正在重新读取设备状态。"
+
+msgid "Privacy settings unavailable. Refresh to read the device state."
+msgstr "隐私设置暂不可用，请刷新读取设备状态。"
+
+msgid "Remote Monitoring"
+msgstr "远程监控"
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is off."
+msgstr "已允许为 AI 改进计划保存和上传图片。远程视频已关闭。"
+
+msgid "Retry Closing Media"
+msgstr "重试关闭媒体传输"
+
+msgid "Stopping media transmission..."
+msgstr "正在停止媒体传输…"
+
+msgid "These settings do not change local AI detection, automatic pause or local camera preview."
+msgstr "这些设置不影响本地 AI 检测、自动暂停和本地摄像头预览。"
+
+msgid "Voluntarily share print images and detection results to improve AI detection."
+msgstr "自愿分享打印图片和检测结果，帮助改进 AI 检测。"
+
+msgid "With your consent, MINGDA will upload selected print images and detection results to train, evaluate and improve print defect detection models. Images may contain your printed models and their surroundings."
+msgstr "经你同意，MINGDA 将上传选定的打印图片及检测结果，用于训练、评估和改进打印缺陷检测模型。图片可能包含打印模型及周边环境。"
+
+msgid "You can leave at any time. Declining or leaving does not affect local AI detection or remote monitoring."
+msgstr "你可以随时退出。不参加或退出，不影响本地 AI 检测和远程监控功能。"
+
+msgid "Participation is optional. This setting takes effect separately from AI detection settings."
+msgstr "自愿参与，此设置与 AI 检测设置分别生效。"
+
+msgid "Refresh Settings"
+msgstr "刷新设置"
+
+msgid "AI image saving and uploads are allowed for this plan. Remote video is on."
+msgstr "已允许为 AI 改进计划保存和上传图片。远程视频已开启。"
+
+msgid "Remote video is on. AI image saving and uploads are off; text-only incident alerts remain available."
+msgstr "远程视频已开启，AI 图片保存和上传已关闭，仍可接收文字异常通知。"
+
+msgid "Update the SDK to separate remote video from AI image saving and uploads. You can still turn off existing permissions."
+msgstr "更新 SDK 后，远程视频与 AI 图片保存、上传才能独立控制。你仍可关闭已有权限。"
+
+msgid "AI Improvement"
+msgstr "AI 改进计划"
+
+msgid "Let authorized accounts view live video in the MINGDA3D app."
+msgstr "允许已授权账号在 MINGDA3D App 中观看实时视频。"
+
+msgid "Privacy Terms"
+msgstr "隐私条款"
+
+msgid "Device settings unavailable."
+msgstr "暂时无法读取设备设置。"
+
+msgid "Could not confirm that media transmission stopped."
+msgstr "无法确认媒体传输是否已停止。"
+
+msgid "Saved on printer. Waiting for cloud sync."
+msgstr "已保存到打印机，正在等待云端同步。"
+
+msgid "Update the SDK to use separate video and image permissions."
+msgstr "更新 SDK 后即可分别设置视频和图片权限。"
+
+msgid "Your choice"
+msgstr "你的选择"
+
+msgid "Terms version: {version}"
+msgstr "条款版本：{version}"
+
+msgid "Authorized accounts can view live video from this printer in the MINGDA3D app. Remote monitoring does not authorize AI training. You can turn it off at any time."
+msgstr "已授权账号可以在 MINGDA3D App 中观看这台打印机的实时视频。开启远程监控不会授权 AI 训练。你可以随时关闭远程监控。"
+
+msgid "Camera Privacy"
+msgstr "摄像头隐私"
+
+msgid "Remote Live View"
+msgstr "远程实时画面"
+
+msgid "Share AI Training Images"
+msgstr "共享图像用于 AI 训练"
+
+msgid "Send selected print images and detection results to MINGDA."
+msgstr "将选定的打印图片和检测结果发送给 MINGDA。"
+
+msgid "Share AI training images?"
+msgstr "共享 AI 训练图像？"
+
+msgid "Allow remote live view?"
+msgstr "允许远程查看实时画面？"
+
+msgid "Authorized accounts can watch this printer live in the MINGDA3D app. This permission covers live video only. You can turn it off at any time."
+msgstr "已授权账号可以在 MINGDA3D App 中观看这台打印机的实时画面。此授权仅限实时视频，你可以随时关闭。"
+
+msgid "Allow Sharing"
+msgstr "允许共享"
+
+msgid "Allow Live View"
+msgstr "允许实时查看"
+
+msgid "On this printer software, new incident photos are available in the app only when both AI improvement and remote live view are enabled."
+msgstr "在当前版本中，只有同时开启「参与 AI 改进计划」和「远程实时画面」，才能在 App 中查看新的异常照片。"
+
+msgid "If you join, your printer will upload selected print images and detection results to the MINGDA cloud to train and evaluate print defect detection models. You can leave at any time."
+msgstr "加入后，打印机会将选定的打印图像和检测结果上传至 MINGDA 云平台，用于训练和评估打印缺陷检测模型。你可以随时退出。"
+
+msgid "The AI improvement program is currently unavailable."
+msgstr "暂时无法参与 AI 改进计划。"
+
+msgid "Monitors for print defects and can notify you or pause printing."
+msgstr "监测打印异常，发现问题时可发送通知或暂停打印。"
+
+msgid "Detects tangled filament caused by failed prints."
+msgstr "检测打印失败时产生的散乱、缠绕耗材。"
+
+msgid "Detects material building up around the nozzle."
+msgstr "检测喷嘴周围堆积、粘附的耗材。"
+
+msgid "Checks the build plate for foreign objects before printing."
+msgstr "打印前检查打印平台上是否有异物。"
+
+msgid "Detects gaps caused by insufficient extrusion."
+msgstr "检测挤出不足造成的缺料和空隙。"
+
+msgid "Detects excess material caused by too much extrusion."
+msgstr "检测挤出过量造成的材料堆积。"
+
+msgid "Detects print edges lifting off the build plate."
+msgstr "检测模型边缘是否翘起、脱离打印平台。"
+
+msgid "Pauses printing and notifies you about critical defects."
+msgstr "检测到严重异常时，暂停打印并通知。"
+
+msgid "Notifies you when a defect is detected. Printing continues."
+msgstr "检测到异常时仅发送通知，打印继续。"
+
+msgid "Some detection types use Auto Pause. Change this switch to apply to all."
+msgstr "部分检测项会自动暂停，切换此开关可统一设置。"
+
+msgid "Auto Pause is unavailable. Detections will only send notifications."
+msgstr "自动暂停当前不可用，检测到异常时仅发送通知。"
+
+msgid "AI detection is disabled. Your settings are kept."
+msgstr "AI 检测已关闭，当前设置已保留。"
