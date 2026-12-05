@@ -16,12 +16,15 @@ class Panel(ScreenPanel):
         manual_path = os.path.join(
             klipperscreendir, "ks_includes", "locales", "en", "manual"
         )
-        self.image_path = resolve_foam_image_path(
-            manual_path,
-            self._printer,
-            self._screen,
-            "remove_foam1.jpg",
-        )
+        if self._printer.use_bed_move():
+            self.image_path = os.path.join(manual_path, "remove_foam_bed_overview.jpg")
+        else:
+            self.image_path = resolve_foam_image_path(
+                manual_path,
+                self._printer,
+                self._screen,
+                "remove_foam1.jpg",
+            )
         self.init_ui()
 
     def init_ui(self):
@@ -80,6 +83,10 @@ class Panel(ScreenPanel):
             self.image.set_from_icon_name("image-missing", Gtk.IconSize.DIALOG)
     
     def scale_image(self, filename, new_width, new_height):
+        if self._printer.use_bed_move():
+            # Show the complete bed-moving printer photo without stretching it.
+            return GdkPixbuf.Pixbuf.new_from_file_at_scale(filename, new_width, new_height, True)
+
         # Load the image from the file
         pixbuf = GdkPixbuf.Pixbuf.new_from_file(filename)
         
