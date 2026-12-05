@@ -3,9 +3,9 @@ import logging
 import gi
 
 gi.require_version("Gtk", "3.0")
-from gi.repository import Gtk, Pango
-from ks_includes.KlippyGcodes import KlippyGcodes
+from gi.repository import Gtk, GLib, Pango
 from ks_includes.screen_panel import ScreenPanel
+from ks_includes.z_move import build_z_move, get_z_move_operation
 
 
 class Panel(ScreenPanel):
@@ -23,6 +23,7 @@ class Panel(ScreenPanel):
 
     def __init__(self, screen, title):
         super().__init__(screen, title)
+        self.move_operation = get_z_move_operation(screen, GLib.timeout_add_seconds, GLib.source_remove)
 
         if self.ks_printer_cfg is not None:
             dis = self.ks_printer_cfg.get("move_distances", '0.02, 0.1, 0.2, 0.5, 1, 5, 10')
@@ -33,7 +34,10 @@ class Panel(ScreenPanel):
                     self.distance = self.distances[0]
 
         macros = self._printer.get_config_section_list("gcode_macro ")
-        self.force_move = any("FORCE_MOVE" in macro.upper() for macro in macros)
+        force_macro = next((name for name in macros if name.upper() == "GCODE_MACRO FORCE_MOVE"), None)
+        self.native_force_move = "FORCE_MOVE"
+        if force_macro:
+            self.native_force_move = self._printer.get_config_section(force_macro).get("rename_existing", "")
 
         self.settings = {}
         self.menu = ['move_menu']
@@ -67,6 +71,8 @@ class Panel(ScreenPanel):
             homed_axes = toolhead_status.get("homed_axes", "").upper()
             enable_commands_on_init = []
             for axis_char_loop, axis_cfg_loop in self.AXIS_SETTINGS.items():
+                if axis_char_loop == "Z":
+                    continue  # Enable all Z motors together only when a Z move is requested.
                 current_axis_char = axis_char_loop.upper()
                 if current_axis_char not in homed_axes:
                     stepper_name = axis_cfg_loop['stepper']
@@ -145,6 +151,8 @@ class Panel(ScreenPanel):
         for p in ('pos_x', 'pos_y', 'pos_z'):
             self.labels[p] = Gtk.Label()
         self.labels['move_dist'] = Gtk.Label(_("Move Distance (mm)"))
+        self.labels['move_dist'].set_line_wrap(True)
+        self.labels['move_dist'].set_line_wrap_mode(Pango.WrapMode.WORD_CHAR)
 
         bottomgrid = self._gtk.HomogeneousGrid()
         bottomgrid.set_direction(Gtk.TextDirection.LTR)
@@ -186,6 +194,7 @@ class Panel(ScreenPanel):
         for option in configurable_options:
             name = list(option)[0]
             self.add_option('options', self.settings, name, option[name])
+        self.activate()
 
     def change_distance(self, widget, distance):
         logging.info(f"### Distance {distance}")
@@ -193,15 +202,37 @@ class Panel(ScreenPanel):
         self.labels[f"{distance}"].get_style_context().add_class("distbutton_active")
         self.distance = distance
 
-    def _build_z_movement_script(self, axis, dist, speed):
-        """构建Z轴移动的G代码脚本"""
-        return [
-            f"SET_KINEMATIC_POSITION_Z Z=10.0",
-            f"{KlippyGcodes.MOVE_RELATIVE}",
-            f"G1 {axis}{dist} F{speed * 60}",
-            "M400",
-            f"{KlippyGcodes.MOVE_ABSOLUTE}"
-        ]
+    def activate(self):
+        self.move_operation.listener = self._move_status_changed
+        self._move_status_changed()
+
+    def deactivate(self):
+        if self.move_operation.listener == self._move_status_changed:
+            self.move_operation.listener = None
+
+    def _move_status_changed(self):
+        operation = self.move_operation
+        for button in self.buttons.values():
+            button.set_sensitive(not operation.locked)
+        status = {
+            "moving": _("Moving. Please wait."),
+            "recovering": _("Restoring movement state. Please wait."),
+            "unknown": _("Movement result is unknown. Do not repeat the move; check the printer."),
+            "failed": _("Move failed. Check the printer position before retrying."),
+        }.get(operation.state, _("Move Distance (mm)"))
+        self.labels['move_dist'].set_text(status)
+        if operation.message and operation.state in ("failed", "unknown"):
+            self._screen.show_popup_message(_(operation.message))
+
+    def _move_z(self, distance):
+        if self.move_operation.locked:
+            return
+        try:
+            plan = build_z_move(self._printer, distance)
+        except ValueError as error:
+            self._screen.show_popup_message(_(str(error)))
+            return
+        self.move_operation.start(plan)
 
     def _execute_movement(self, widget, axis, script, distance, show_confirm=True):
         """执行移动命令，根据距离决定是否需要确认"""
@@ -248,6 +279,11 @@ class Panel(ScreenPanel):
         self._gtk.remove_dialog(dialog)
         try:
             if response_id == Gtk.ResponseType.OK:
+                if self.move_operation.locked:
+                    return
+                if "_z_distance" in script_data:
+                    self._move_z(script_data["_z_distance"])
+                    return
                 self._screen._send_action(
                     None,
                     "printer.gcode.script",
@@ -258,6 +294,8 @@ class Panel(ScreenPanel):
 
     def move(self, widget, axis, direction):
         """处理轴移动请求"""
+        if self.move_operation.locked:
+            return
         try:
             # 检查轴反转设置
             if self._config.get_config()['main'].getboolean(f"invert_{axis.lower()}", False):
@@ -269,26 +307,23 @@ class Panel(ScreenPanel):
             if not axis_config:
                 logging.error(f"Invalid axis: {axis}")
                 return
+            if axis == 'Z':
+                if abs(float(dist)) > self.LARGE_MOVE_THRESHOLD:
+                    self._show_move_confirmation(axis, dist, {"_z_distance": dist})
+                else:
+                    self._move_z(dist)
+                return
             
             # 构建主要的移动命令
             # main_movement_script_list 将包含一个或多个G-code命令字符串
             main_movement_script_list = []
-            if self.force_move:
-                if axis == 'Z':
-                    # _build_z_movement_script 返回一个命令列表
-                    main_movement_script_list = self._build_z_movement_script(axis, dist, 2)
-                else:
-                    # 对于 X/Y 轴，这是一个单独的命令字符串，将其放入列表中
-                    main_movement_script_list = [
-                        f"FORCE_MOVE_BACE STEPPER={axis_config['stepper']} DISTANCE={dist} "
-                        f"VELOCITY={axis_config['speed']} ACCEL={self.DEFAULT_ACCEL}"
-                    ]
-            else:
-                # 这是一个单独的命令字符串，将其放入列表中
-                main_movement_script_list = [
-                    f"FORCE_MOVE STEPPER={axis_config['stepper']} DISTANCE={dist} "
-                    f"VELOCITY={axis_config['speed']} ACCEL={self.DEFAULT_ACCEL}"
-                ]
+            if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", self.native_force_move):
+                self._screen.show_popup_message(_("Native force move command is unavailable."))
+                return
+            main_movement_script_list = [
+                f"{self.native_force_move} STEPPER={axis_config['stepper']} DISTANCE={dist} "
+                f"VELOCITY={axis_config['speed']} ACCEL={self.DEFAULT_ACCEL}"
+            ]
             
             # _execute_movement 方法可以处理命令列表，它会在内部将列表连接成一个脚本字符串
             self._execute_movement(widget, axis, main_movement_script_list, dist)

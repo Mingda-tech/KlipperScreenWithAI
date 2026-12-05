@@ -4,9 +4,10 @@ import os
 import pathlib
 
 gi.require_version("Gtk", "3.0")
-from gi.repository import Gtk, GdkPixbuf, Pango
+from gi.repository import Gtk, GdkPixbuf, GLib, Pango
 from ks_includes.foam_images import printer_matches_model, resolve_foam_image_path
 from ks_includes.screen_panel import ScreenPanel
+from ks_includes.z_move import build_z_move, get_z_move_operation
 
 klipperscreendir = pathlib.Path(__file__).parent.resolve().parent
 
@@ -17,14 +18,7 @@ class Panel(ScreenPanel):
     def __init__(self, screen, title):
         super().__init__(screen, title)
 
-        # Enable Z stepper if not homed
-        toolhead_status = self._printer.get_stat("toolhead")
-        if toolhead_status:
-            homed_axes = toolhead_status.get("homed_axes", "").upper()
-            if "Z" not in homed_axes:
-                logging.info("Setup Force Move: Z axis is not homed. Enabling stepper_z.")
-                self._screen._send_action(None, "printer.gcode.script", {"script": "SET_STEPPER_ENABLE STEPPER=stepper_z ENABLE=1"})
-                self._screen._send_action(None, "printer.gcode.script", {"script": "G4 P2000"})
+        self.move_operation = get_z_move_operation(screen, GLib.timeout_add_seconds, GLib.source_remove)
         manual_path = os.path.join(
             klipperscreendir, "ks_includes", "locales", "en", "manual"
         )
@@ -46,6 +40,7 @@ class Panel(ScreenPanel):
         prev_btn = self._gtk.Button("arrow-left", None, "color1", .66)
         prev_btn.connect("clicked", self.on_previous_click)
         grid.attach(prev_btn, 0, 0, 1, 1)
+        self.prev_btn = prev_btn
         
         z_up_image = "z-farther"
         z_up_label = _("Z Raise")
@@ -75,6 +70,8 @@ class Panel(ScreenPanel):
         )
             
         tip_label = Gtk.Label()
+        self.tip_label = tip_label
+        self.instruction_text = instruction_text
         tip_label.set_markup(f'<span foreground="red">{instruction_text}</span>')
         # 设置自动换行以防止文字越界
         tip_label.set_line_wrap(True)
@@ -85,12 +82,7 @@ class Panel(ScreenPanel):
         # Center the text using columns 2-3 (2/6 width)
         grid.attach(tip_label, 0, 5, 5, 1)
         
-        if self._screen.setup_init == 3:
-            self.next_btn.set_sensitive(False)
-            self.z_raise_btn.set_sensitive(True)
-        else:
-            self.next_btn.set_sensitive(True)
-            self.z_raise_btn.set_sensitive(False)
+        self.activate()
         
         self.content.add(grid)
 
@@ -101,40 +93,55 @@ class Panel(ScreenPanel):
         self.distance = dist
 
     def move_z_up(self, widget):
+        if self.move_operation.locked or self.move_operation.setup_complete or self._screen.setup_init >= 4:
+            return
         dist = -70.0 if self._printer.use_bed_move() else 70.0
-        speed = 2  # Z speed in mm/s
-        
-        # Check if Z is homed
-        toolhead_status = self._printer.get_stat("toolhead")
-        if toolhead_status:
-            homed_axes = toolhead_status.get("homed_axes", "").upper()
-            if "Z" in homed_axes:
-                # Use normal G-code if homed
-                logging.info(f"Moving Z up by {dist}mm at {speed}mm/s (homed)")
-                self._screen._send_action(None, "printer.gcode.script", 
-                    {"script": f"G91\nG0 Z{dist} F{speed*60}\nG90"})
-            else:
-                # Use force move if not homed
-                logging.info(f"Force moving Z up by {dist}mm at {speed}mm/s (not homed)")
-                if abs(dist) >= 2:
-                    accel = 60
-                    self._screen._send_action(None, "printer.gcode.script",
-                        {"script": f"FORCE_MOVE STEPPER=stepper_z DISTANCE={dist} VELOCITY={speed} ACCEL={accel}"})
-                else:
-                    self._screen._send_action(None, "printer.gcode.script",
-                        {"script": f"FORCE_MOVE STEPPER=stepper_z DISTANCE={dist} VELOCITY={speed}"})
-        
-        # Disable the z_raise button after clicking
-        self.z_raise_btn.set_sensitive(False)
-        # Enable the next button
-        self.next_btn.set_sensitive(True)
+        try:
+            plan = build_z_move(self._printer, dist)
+        except ValueError as error:
+            self._screen.show_popup_message(_(str(error)))
+            return
+        self.move_operation.start(plan, purpose="setup")
+
+    def activate(self):
+        self.move_operation.listener = self._move_status_changed
+        self._move_status_changed()
+
+    def deactivate(self):
+        if self.move_operation.listener == self._move_status_changed:
+            self.move_operation.listener = None
+
+    def _move_status_changed(self):
+        operation = self.move_operation
+        completed = operation.setup_complete or self._screen.setup_init >= 4
+        self.next_btn.set_sensitive(completed and not operation.locked)
+        self.z_raise_btn.set_sensitive(not completed and not operation.locked)
+        self.prev_btn.set_sensitive(not operation.locked)
+        status = {
+            "moving": _("Moving. Please wait."),
+            "recovering": _("Restoring movement state. Please wait."),
+            "unknown": _("Movement result is unknown. Do not repeat the move; check the printer."),
+            "failed": _("Move failed. Check the printer position before retrying."),
+            "complete": _("Complete"),
+        }.get(operation.state, "")
+        if operation.message and operation.state in ("failed", "unknown"):
+            notice = (operation.serial, operation.state, operation.message)
+            if getattr(self, "_last_move_notice", None) != notice:
+                self._last_move_notice = notice
+                self._screen.show_popup_message(_(operation.message))
+        text = GLib.markup_escape_text(self.instruction_text + ("\n" + status if status else ""))
+        self.tip_label.set_markup(f'<span foreground="red">{text}</span>')
 
     def on_previous_click(self, widget):
+        if self.move_operation.locked:
+            return
         # Go back to the setup image
         self._screen.save_init_step()
         self._screen.show_panel("setup_image", _("Remove Foam"), remove_all=True)
         
     def on_next_click(self, widget):
+        if self.move_operation.locked or not (self.move_operation.setup_complete or self._screen.setup_init >= 4):
+            return
         # Continue to language selection
         if self._screen.setup_init < 4:
             self._screen.setup_init = 4
